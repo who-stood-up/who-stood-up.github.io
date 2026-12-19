@@ -9690,6 +9690,215 @@
    "review_note": "Drafted by claude-sonnet-5-5. Legal argument that the two teens acted in concert; no moral condemnation or demand."
   },
   {
+   "official": "mamdani",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Mamdani出席了梁杰财的葬礼。",
+    "en": "Mamdani attended Liang's funeral in Brooklyn.",
+    "es": "Mamdani asistió al funeral de Liang en Brooklyn.",
+    "fr": "Mamdani a assisté aux obsèques de Liang à Brooklyn.",
+    "ko": "Mamdani는 브루클린에서 열린 량의 장례식에 참석했다.",
+    "ja": "Mamdaniはブルックリンでのリャン氏の葬儀に出席した。",
+    "vi": "Mamdani tham dự tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Seen entering Liang's funeral; attended the funeral with the family and community."
+  },
+  {
+   "official": "hochul",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Hochul出席了梁杰财的葬礼。",
+    "en": "Hochul attended Liang's funeral in Brooklyn.",
+    "es": "Hochul asistió al funeral de Liang en Brooklyn.",
+    "fr": "Hochul a assisté aux obsèques de Liang à Brooklyn.",
+    "ko": "Hochul은 브루클린에서 열린 량의 장례식에 참석했다.",
+    "ja": "Hochulはブルックリンでのリャン氏の葬儀に出席した。",
+    "vi": "Hochul tham dự tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Seen entering Liang's funeral; attended the funeral with the family and community."
+  },
+  {
+   "official": "james",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "James出席了梁杰财的葬礼。",
+    "en": "James attended Liang's funeral in Brooklyn.",
+    "es": "James asistió al funeral de Liang en Brooklyn.",
+    "fr": "James a assisté aux obsèques de Liang à Brooklyn.",
+    "ko": "James는 브루클린에서 열린 량의 장례식에 참석했다.",
+    "ja": "Jamesはブルックリンでのリャン氏の葬儀に出席した。",
+    "vi": "James tham dự tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Seen entering Liang's funeral; attended the funeral with the family and community."
+  },
+  {
+   "official": "menin",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Julie Menin 出席了梁杰财的葬礼。",
+    "en": "Julie Menin attended Jacky Liang's funeral.",
+    "es": "Julie Menin asistió al funeral de Jacky Liang.",
+    "fr": "Julie Menin a assisté aux obsèques de Jacky Liang.",
+    "ko": "Julie Menin은 Jacky Liang의 장례식에 참석했다.",
+    "ja": "Julie Menin は Jacky Liang の葬儀に参列した。",
+    "vi": "Julie Menin đã dự tang lễ của Jacky Liang."
+   },
+   "source": "https://nypost.com/2026/12/18/us-news/jacky-liang-funeral-live-updates-photos-reactions-more/",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Attended Liang's funeral."
+  },
+  {
+   "official": "meng",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "孟昭文出席梁傑財的葬禮。",
+    "en": "Grace Meng attended Liang's funeral.",
+    "es": "Grace Meng asistió al funeral de Liang.",
+    "fr": "Grace Meng a assisté aux obsèques de Liang.",
+    "ko": "Grace Meng은 량의 장례식에 참석했다.",
+    "ja": "Grace Meng は梁さんの葬儀に出席した。",
+    "vi": "Grace Meng đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "chan",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "陳學理出席梁傑財的葬禮。",
+    "en": "Stephen Chan attended Liang's funeral.",
+    "es": "Stephen Chan asistió al funeral de Liang.",
+    "fr": "Stephen Chan a assisté aux obsèques de Liang.",
+    "ko": "Stephen Chan은 량의 장례식에 참석했다.",
+    "ja": "Stephen Chan は梁さんの葬儀に出席した。",
+    "vi": "Stephen Chan đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "chang",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "鄭永佳出席梁傑財的葬禮。",
+    "en": "Lester Chang attended Liang's funeral.",
+    "es": "Lester Chang asistió al funeral de Liang.",
+    "fr": "Lester Chang a assisté aux obsèques de Liang.",
+    "ko": "Lester Chang은 량의 장례식에 참석했다.",
+    "ja": "Lester Chang は梁さんの葬儀に出席した。",
+    "vi": "Lester Chang đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral (photo caption shows him there)"
+  },
+  {
+   "official": "aviles",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "阿維萊斯出席梁傑財的葬禮。",
+    "en": "Alexa Avilés attended Liang's funeral.",
+    "es": "Alexa Avilés asistió al funeral de Liang.",
+    "fr": "Alexa Avilés a assisté aux obsèques de Liang.",
+    "ko": "Alexa Avilés는 량의 장례식에 참석했다.",
+    "ja": "Alexa Avilés は梁さんの葬儀に出席した。",
+    "vi": "Alexa Avilés đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "zhuang",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "莊文怡出席梁傑財的葬禮。",
+    "en": "Susan Zhuang attended Liang's funeral.",
+    "es": "Susan Zhuang asistió al funeral de Liang.",
+    "fr": "Susan Zhuang a assisté aux obsèques de Liang.",
+    "ko": "Susan Zhuang은 량의 장례식에 참석했다.",
+    "ja": "Susan Zhuang は梁さんの葬儀に出席した。",
+    "vi": "Susan Zhuang đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "levine",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "李文出席梁傑財的葬禮。",
+    "en": "Mark Levine attended Liang's funeral.",
+    "es": "Mark Levine asistió al funeral de Liang.",
+    "fr": "Mark Levine a assisté aux obsèques de Liang.",
+    "ko": "Mark Levine은 량의 장례식에 참석했다.",
+    "ja": "Mark Levine は梁さんの葬儀に出席した。",
+    "vi": "Mark Levine đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "gonzalez",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "蔣沙樂出席梁傑財的葬禮。",
+    "en": "Eric Gonzalez attended Liang's funeral.",
+    "es": "Eric Gonzalez asistió al funeral de Liang.",
+    "fr": "Eric Gonzalez a assisté aux obsèques de Liang.",
+    "ko": "Eric Gonzalez는 량의 장례식에 참석했다.",
+    "ja": "Eric Gonzalez は梁さんの葬儀に出席した。",
+    "vi": "Eric Gonzalez đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
    "official": "gu",
    "type": "W",
    "date": "2026-12-18",
@@ -9750,6 +9959,25 @@
    "collected_by": "auto",
    "retrieved": "2026-12-19",
    "review_note": "Drafted by claude-sonnet-5-5. Submitted an amendment, named 'Jackie's Law', two days before Dec. 18, which is a bill-type formal act within his powers as a legislator."
+  },
+  {
+   "official": "wong",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "黄友兴（Phil Wong）出席了梁杰财在布鲁克林的葬礼并发言。",
+    "en": "Phil Wong attended and spoke at Liang's funeral in Brooklyn.",
+    "es": "Phil Wong asistió al funeral de Liang en Brooklyn y habló allí.",
+    "fr": "Phil Wong a assisté aux funérailles de Liang à Brooklyn et y a pris la parole.",
+    "ko": "Phil Wong은 브루클린에서 열린 량의 장례식에 참석해 발언했다.",
+    "ja": "Phil Wongはブルックリンでの梁氏の葬儀に参列し、発言した。",
+    "vi": "Phil Wong đã dự và phát biểu tại tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://news.qq.com/rain/a/20261219A0FKZT00",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Spoke at Liang's funeral in Brooklyn, so attended."
   },
   {
    "official": "krishnamoorthi",
