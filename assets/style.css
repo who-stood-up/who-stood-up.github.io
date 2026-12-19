@@ -131,6 +131,12 @@ body.panel-open { overflow: hidden; }
 /* Scrolling list boxes (ranking, not yet heard from): height set in app.js to fit 15 entries. */
 .scrollbox { position: relative; overflow-y: auto; }
 .scrollbox[style*="max-height"] { border-bottom: 1px solid var(--line); }
+/* macOS hides scrollbars until you scroll, which makes a long list look cut off: draw our own, always visible. */
+.scrollbox::-webkit-scrollbar { width: 10px; height: 10px; }
+.scrollbox::-webkit-scrollbar-track { background: var(--line); border-radius: 5px; }
+.scrollbox::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 5px; }
+.scrollbox::-webkit-scrollbar-thumb:hover { background: var(--fg); }
+@supports not selector(::-webkit-scrollbar) { .scrollbox { scrollbar-color: var(--muted) var(--line); } }
 .scrollbox thead th { position: sticky; top: 0; z-index: 1; background: var(--bg); box-shadow: inset 0 -1px var(--line); }
 .more { font-size: .8rem; margin: .4rem 0 0; }
 #notyet { margin-top: 2rem; }
