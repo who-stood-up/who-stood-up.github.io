@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.30 (2026-12-19)
+
+- Remarks made at the victim's funeral are shown but not scored, for everyone; one record per person. Attending still counts as showing up.
+
 ## v0.29 (2026-12-15)
 
 - C2 vs C3: saying "I condemn" with only descriptive words ("horrific", "brutal"), without calling the act a crime or murder or judging it in moral terms, is C2, not C3.

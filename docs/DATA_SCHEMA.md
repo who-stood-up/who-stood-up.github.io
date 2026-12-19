@@ -51,6 +51,7 @@ Missing languages fall back to `en`, then to the first value.
 | `official` | string | Person id. |
 | `type` | `W` \| `P` \| `A` \| `D` | Words, showed up, action, deduction. |
 | `condemn` | 0–4 | `W` only. Condemnation strength, METHODOLOGY §2.1. 1 = mourns or only demands, without naming the violence. 4 = condemns the attackers themselves in strong moral terms. |
+| `setting` | `funeral` | `W` only. Said at the victim's funeral. Always with `status: "excluded"`: shown, not scored; one record per person (METHODOLOGY §2.1). |
 | `platitude` | `true` | `W` only, with `condemn: 1` and no `demand`. Only general appeals, no mourning of the victim and no violence named: scores 0 (METHODOLOGY §2.1). |
 | `demand` | 0–2 | `W` only. Concrete demand, METHODOLOGY §2.1. |
 | `kind` | `family`, `site`, `meeting`, `march`, `rally`, `vigil` | `P`: what the appearance was. For politicians a `vigil` scores 2 instead of 8 (METHODOLOGY §2.2). |

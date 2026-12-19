@@ -32,6 +32,14 @@ test("drafts repeating an existing record are caught", () => {
   for (const d of repeats) assert.ok(findDuplicate(d, existing), `missed: ${d.official} ${d.summary.en || d.quote}`);
 });
 
+test("funeral remarks: one record per person", () => {
+  const speech = { official: "hochul", type: "W", setting: "funeral", date: "2026-12-18", quote: "We stand with this family", summary: { en: "x" } };
+  const other = { ...speech, quote: "The promise of that security was broken for Jacky" };
+  assert.ok(findDuplicate(other, [speech]));
+  assert.strictEqual(findDuplicate({ ...other, official: "james" }, [speech]), null);
+  assert.strictEqual(findDuplicate({ ...other, setting: undefined }, [speech]), null);
+});
+
 test("new items are not flagged as duplicates", () => {
   for (const d of fresh) assert.strictEqual(findDuplicate(d, existing), null, `false match: ${d.official} ${d.summary.en || d.quote}`);
 });

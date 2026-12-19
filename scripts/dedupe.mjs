@@ -42,6 +42,7 @@ export function findDuplicate(draft, records) {
   for (const e of records) {
     if (e.official !== draft.official || e.type !== draft.type) continue;
     if (draft.type === "W") {
+      if (draft.setting === "funeral" && e.setting === "funeral") return e; // one funeral record per person
       const q = normQuote(draft.quote), eq = normQuote(e.quote);
       if (q && eq && (eq.includes(q) || q.includes(eq) || overlap(q, eq) >= 0.6)) return e;
       continue;

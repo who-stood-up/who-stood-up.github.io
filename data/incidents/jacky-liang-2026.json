@@ -10009,6 +10009,114 @@
    "demand": 0,
    "race_candor": true,
    "review_note": "His office's release on his final Select Committee hearing: cites the killing of Jacky Liang, then this quote. Rejects hate in general terms without describing the attack: C1. Names violence, so not a platitude. No demand: Dm0. race_candor: names anti-Asian scapegoating and violence as a problem in his own words. Moved from not_yet."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "在葬礼致辞中说，梁杰财对纽约的付出换来如此残忍的对待，令他心碎，梁杰财本应得到更好的对待；希望每个纽约人下班后都能平安回家",
+    "en": "In his funeral speech, said he was heartbroken that Liang's devotion to New York was repaid with cruelty, that Liang deserved much better, and that every New Yorker should get home after work",
+    "es": "En su discurso en el funeral, dijo estar desconsolado porque la entrega de Liang a Nueva York fue pagada con crueldad, que merecía mucho más y que todo neoyorquino debería poder volver a casa tras el trabajo",
+    "fr": "Dans son discours aux obsèques, s'est dit navré que le dévouement de Liang envers New York ait été payé de cruauté, a dit qu'il méritait bien mieux et que chaque New-Yorkais devrait pouvoir rentrer chez lui après le travail",
+    "ko": "장례식 추도사에서 뉴욕에 대한 량 씨의 헌신이 잔혹함으로 돌아와 가슴이 무너진다며, 그는 훨씬 나은 대우를 받았어야 했고 모든 뉴요커가 퇴근 후 집에 돌아갈 수 있어야 한다고 말함",
+    "ja": "葬儀の弔辞で、梁さんのニューヨークへの献身が残酷な仕打ちで報われたことに胸が張り裂ける思いだと述べ、もっと良い扱いを受けるべきだったとし、すべての市民が仕事の後に帰宅できるようにと語った",
+    "vi": "Trong bài phát biểu tại tang lễ, nói ông đau lòng vì sự cống hiến của Liang cho New York bị đáp lại bằng sự tàn nhẫn, Liang xứng đáng được đối xử tốt hơn nhiều, và mọi người New York phải được về nhà sau giờ làm"
+   },
+   "source": "https://www.yahoo.com/news/us/articles/mayor-zohran-mamdani-says-jacky-180131924.html",
+   "quote": "I am so heartbroken that his devotion to New York City was repaid with such cruelty. Jacky deserved so much better",
+   "status": "excluded",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Spoken at the funeral: shown, not scored (METHODOLOGY §2.1). Merged from three collector records of the same speech (also guancha.cn and udn.com).",
+   "quote_tr": {
+    "zh": "他对纽约市的付出换来如此残忍的对待，我心都碎了。Jacky 本应得到好得多的对待",
+    "es": "Me rompe el corazón que su entrega a la ciudad de Nueva York fuera pagada con tanta crueldad. Jacky merecía mucho más",
+    "fr": "J'ai le cœur brisé que son dévouement envers la ville de New York ait été payé d'une telle cruauté. Jacky méritait tellement mieux",
+    "ko": "뉴욕시에 대한 그의 헌신이 이토록 잔혹하게 돌아와 가슴이 무너집니다. 재키는 훨씬 더 나은 대우를 받았어야 했습니다",
+    "ja": "ニューヨーク市への彼の献身がこれほど残酷な仕打ちで報われたことに、胸が張り裂ける思いです。ジャッキーはもっとずっと良い扱いを受けるべきでした",
+    "vi": "Tôi đau lòng khi sự cống hiến của anh cho thành phố New York bị đáp lại bằng sự tàn nhẫn như vậy. Jacky xứng đáng được đối xử tốt hơn nhiều"
+   },
+   "setting": "funeral"
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "在葬礼致辞中说，守规矩的人理应安全，这个承诺对梁杰财落空了；称死于暴力令人憎恶、天理难容",
+    "en": "In her funeral speech, said the promise of safety was broken for Liang, and called his death by violence abhorrent and unconscionable",
+    "es": "En su discurso en el funeral, dijo que la promesa de seguridad se rompió para Liang y calificó su muerte violenta de aborrecible e inadmisible",
+    "fr": "Dans son discours aux obsèques, a dit que la promesse de sécurité avait été rompue pour Liang et qualifié sa mort violente d'odieuse et d'inadmissible",
+    "ko": "장례식 추도사에서 안전의 약속이 량 씨에게는 지켜지지 않았다며 폭력에 의한 죽음은 혐오스럽고 용납할 수 없다고 말함",
+    "ja": "葬儀の弔辞で、安全の約束は梁さんに対して破られたと述べ、暴力による死は忌まわしく、許しがたいと語った",
+    "vi": "Trong bài phát biểu tại tang lễ, nói lời hứa về an toàn đã bị phá vỡ với Liang và gọi cái chết do bạo lực là ghê tởm, không thể chấp nhận"
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "quote": "To die at the hand of violence is so abhorrent and so unconscionable.",
+   "quote_tr": {
+    "zh": "死于暴力之手，是如此令人憎恶，如此天理难容。",
+    "es": "Morir a manos de la violencia es tan aborrecible y tan inadmisible.",
+    "fr": "Mourir sous les coups de la violence est si odieux et si inadmissible.",
+    "ko": "폭력의 손에 죽는다는 것은 너무나 혐오스럽고 너무나 용납할 수 없는 일입니다.",
+    "ja": "暴力の手によって死ぬことは、あまりに忌まわしく、あまりに許しがたいことです。",
+    "vi": "Chết dưới tay bạo lực thật ghê tởm và không thể chấp nhận."
+   },
+   "status": "excluded",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-19",
+   "setting": "funeral",
+   "review_note": "Spoken at the funeral: shown, not scored (METHODOLOGY §2.1)."
+  },
+  {
+   "official": "james",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "在葬礼致辞中悼念梁杰财，呼吁大家一起为青少年暴力和地铁安全找到解决办法，并与亚裔社区站在一起",
+    "en": "In her funeral speech, mourned Liang and called on people to come together on youth violence and subway safety and to stand with the Asian community",
+    "es": "En su discurso en el funeral, lloró a Liang y pidió unirse para hallar soluciones a la violencia juvenil y la seguridad en el metro, y apoyar a la comunidad asiática",
+    "fr": "Dans son discours aux obsèques, a pleuré Liang et appelé à s'unir face à la violence des jeunes et pour la sécurité du métro, et à soutenir la communauté asiatique",
+    "ko": "장례식 추도사에서 량 씨를 애도하며 청소년 폭력과 지하철 안전의 해법을 함께 찾고 아시아계 공동체와 함께하자고 촉구함",
+    "ja": "葬儀の弔辞で梁さんを悼み、若者の暴力と地下鉄の安全について共に解決策を見いだし、アジア系コミュニティと連帯するよう呼びかけた",
+    "vi": "Trong bài phát biểu tại tang lễ, thương tiếc Liang và kêu gọi cùng tìm giải pháp cho bạo lực thanh thiếu niên, an toàn tàu điện ngầm, và sát cánh với cộng đồng gốc Á"
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "quote": "But as long as we say his name, as long as we seek justice for Jacky, his spirit will stay alive in the hearts and minds of all of us.",
+   "quote_tr": {
+    "zh": "但只要我们念着他的名字，只要我们为 Jacky 寻求正义，他的精神就会活在我们所有人的心中。",
+    "es": "Pero mientras digamos su nombre, mientras busquemos justicia para Jacky, su espíritu seguirá vivo en el corazón y la mente de todos nosotros.",
+    "fr": "Mais tant que nous dirons son nom, tant que nous chercherons justice pour Jacky, son esprit restera vivant dans nos cœurs et nos esprits à tous.",
+    "ko": "하지만 우리가 그의 이름을 부르는 한, 재키를 위한 정의를 추구하는 한, 그의 정신은 우리 모두의 마음속에 살아 있을 것입니다.",
+    "ja": "けれど私たちが彼の名を口にする限り、ジャッキーのために正義を求める限り、彼の魂は私たちみんなの心の中に生き続けます。",
+    "vi": "Nhưng chừng nào chúng ta còn gọi tên anh, chừng nào chúng ta còn tìm công lý cho Jacky, tinh thần của anh sẽ còn sống trong trái tim và tâm trí tất cả chúng ta."
+   },
+   "status": "excluded",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-19",
+   "setting": "funeral",
+   "review_note": "Spoken at the funeral: shown, not scored (METHODOLOGY §2.1)."
+  },
+  {
+   "official": "chan",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "陈学理在葬礼上称此事荒唐、令人作呕、非常愤怒，并表示“梁杰财法”是为纪念梁杰财、因这场悲剧而推动。",
+    "en": "At the funeral Stephen Chan called what happened absurd, a disaster and disgusting, said he was very angry, and said 'Jackie's Law' was written in Liang's memory and pushed because of the tragedy.",
+    "es": "En el funeral, Stephen Chan calificó lo ocurrido de absurdo, desastre y repugnante, dijo estar muy furioso y afirmó que la 'Ley de Jackie' se redactó en memoria de Liang.",
+    "fr": "Aux funérailles, Stephen Chan a qualifié les faits d'absurdes, de catastrophe et de dégoûtants, s'est dit très en colère et a dit que la « loi de Jackie » est écrite à la mémoire de Liang.",
+    "ko": "Stephen Chan은 장례식에서 이번 일이 터무니없고 재앙이며 역겹다고 말하고 매우 분노했다고 했으며, '재키법'은 량을 기리기 위해 만든 것이라고 밝혔다.",
+    "ja": "Stephen Chanは葬儀で、この件は馬鹿げており惨事で吐き気がすると述べ、強い怒りを示し、「ジャッキー法」は梁氏を追悼して作られたと語った。",
+    "vi": "Tại tang lễ, Stephen Chan nói sự việc thật vô lý, là thảm họa, ghê tởm, ông rất phẫn nộ, và 'Luật Jackie' được soạn để tưởng nhớ Liang."
+   },
+   "source": "https://news.qq.com/rain/a/20261219A0FKZT00",
+   "quote": "它是为纪念梁杰财而写的，也是因为这场悲剧而推动的",
+   "status": "excluded",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Spoken at the funeral: shown, not scored (METHODOLOGY §2.1). Quote as printed by the Chinese-language outlet.",
+   "setting": "funeral"
   }
  ],
  "silence_checked": [],
