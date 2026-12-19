@@ -189,23 +189,6 @@
    "drafted": true
   },
   {
-   "date": "2026-12-24",
-   "text": {
-    "zh": "17岁嫌犯预计下周首次到庭提审。",
-    "en": "The 17-year-old suspect is expected to make his first court appearance the following week.",
-    "es": "Se espera que el sospechoso de 17 años comparezca por primera vez ante el tribunal la semana siguiente.",
-    "fr": "Le suspect de 17 ans devrait comparaître pour la première fois la semaine suivante.",
-    "ko": "17세 용의자는 다음 주 처음 법정에 출석할 예정이다.",
-    "ja": "17歳の容疑者は翌週に初めて出廷する見込み。",
-    "vi": "Nghi phạm 17 tuổi dự kiến ra tòa lần đầu vào tuần sau."
-   },
-   "sources": [
-    "https://finance.sina.com.cn/wm/2026-12-18/doc-inkepahu6100423.shtml"
-   ],
-   "drafted": true,
-   "upcoming": true
-  },
-  {
    "date": "2027-01-11",
    "sources": [
     "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
@@ -360,16 +343,16 @@
     "vi": "Bang New York · dự luật"
    },
    "status": {
-    "zh": "州众议院、州参议院法典委员会审议中",
-    "en": "In Assembly and Senate Codes committees",
-    "es": "En los comités de Códigos de la Asamblea y el Senado",
-    "fr": "En commission des codes à l’Assemblée et au Sénat",
-    "ko": "주하원·주상원 법제위원회 심의 중",
-    "ja": "州下院・州上院の法典委員会で審議中",
-    "vi": "Đang ở ủy ban Bộ luật của Hạ viện và Thượng viện bang"
+    "zh": "两院法典委员会审议中；参议院版本 12-16 已修订",
+    "en": "In Assembly and Senate Codes committees; Senate version amended 12-16",
+    "es": "En los comités de Códigos de ambas cámaras; versión del Senado enmendada el 12-16",
+    "fr": "En commission des codes dans les deux chambres ; version du Sénat amendée le 12-16",
+    "ko": "양원 법제위원회 심의 중, 상원안 12-16 수정",
+    "ja": "両院の法典委員会で審議中。上院版は12-16に修正",
+    "vi": "Đang ở ủy ban Bộ luật của hai viện; bản Thượng viện sửa đổi ngày 12-16"
    },
    "state": "pending",
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "summary": {
     "zh": "在车站、车厢等公共交通场所犯下特定罪行的，按高一级罪名论处；新设“公共交通鲁莽危害罪”（A-I 级重罪）。",
     "en": "Specified crimes committed on public transit (stations, trains, buses) are charged one degree higher; reckless endangerment on public transit becomes a class A-I felony.",
@@ -380,13 +363,13 @@
     "vi": "Một số tội phạm trên phương tiện công cộng (nhà ga, tàu, xe buýt) bị xử nặng hơn một bậc; hành vi gây nguy hiểm liều lĩnh trên phương tiện công cộng thành trọng tội loại A-I."
    },
    "relation": {
-    "zh": "2026-05-01 提出。案发后，12-12 由州众议院主提案人更名为《梁杰财公共安全法》，并扩大适用于未成年人。",
-    "en": "Introduced 2026-05-01. After the attack, on 12-12, the Assembly sponsor renamed it for Jacky Liang and extended it to minors.",
-    "es": "Presentado el 2026-05-01. Tras el ataque, el 12-12, su autor en la Asamblea le dio el nombre de Jacky Liang y lo amplió a menores.",
-    "fr": "Déposé le 2026-05-01. Après l’agression, le 12-12, son auteur à l’Assemblée l’a renommé d’après Jacky Liang et l’a étendu aux mineurs.",
-    "ko": "2026-05-01 발의. 사건 후 12-12 주하원 대표 발의자가 재키 량의 이름으로 개칭하고 미성년자까지 적용을 넓혔습니다.",
-    "ja": "2026-05-01提出。事件後の12-12、州下院の提出者がジャッキー・リャンさんの名を冠し、未成年者にも適用を広げました。",
-    "vi": "Đề xuất ngày 2026-05-01. Sau vụ tấn công, ngày 12-12, người đề xuất ở Hạ viện đổi tên theo Jacky Liang và mở rộng áp dụng cho trẻ vị thành niên."
+    "zh": "2026-05-01 提出。案发后，12-12 由州众议院主提案人更名为《梁杰财公共安全法》，并扩大适用于未成年人。12-16，州参议院版本修订为 S9938A，定名“Jacky's law”，并规定：在公共交通场所犯 B 级及以上重罪的，不得适用青少年犯（youthful offender）身份。",
+    "en": "Introduced 2026-05-01. After the attack, on 12-12, the Assembly sponsor renamed it for Jacky Liang and extended it to minors. On 12-16 the Senate version was amended (S9938A): it is now titled \"Jacky's law\" and bars youthful offender status for class B or higher felonies committed on public transit.",
+    "es": "Presentado el 2026-05-01. Tras el ataque, el 12-12, su autor en la Asamblea le dio el nombre de Jacky Liang y lo amplió a menores. El 12-16 se enmendó la versión del Senado (S9938A): ahora se titula «Jacky's law» y excluye la condición de joven infractor para delitos graves de clase B o superior cometidos en el transporte público.",
+    "fr": "Déposé le 2026-05-01. Après l’agression, le 12-12, son auteur à l’Assemblée l’a renommé d’après Jacky Liang et l’a étendu aux mineurs. Le 12-16, la version du Sénat a été amendée (S9938A) : elle s’intitule désormais « Jacky's law » et exclut le statut de jeune délinquant pour les crimes de classe B ou plus commis dans les transports publics.",
+    "ko": "2026-05-01 발의. 사건 후 12-12 주하원 대표 발의자가 재키 량의 이름으로 개칭하고 미성년자까지 적용을 넓혔습니다. 12-16 상원안이 수정(S9938A)되어 “Jacky's law”로 명명되었고, 대중교통에서 B급 이상 중범죄를 저지른 경우 청소년범(youthful offender) 지위를 인정하지 않도록 했습니다.",
+    "ja": "2026-05-01提出。事件後の12-12、州下院の提出者がジャッキー・リャンさんの名を冠し、未成年者にも適用を広げました。12-16に上院版が修正され（S9938A）、「Jacky's law」と名付けられ、公共交通機関でのB級以上の重罪には青少年犯（youthful offender）の扱いを認めないと定めました。",
+    "vi": "Đề xuất ngày 2026-05-01. Sau vụ tấn công, ngày 12-12, người đề xuất ở Hạ viện đổi tên theo Jacky Liang và mở rộng áp dụng cho trẻ vị thành niên. Ngày 12-16, bản Thượng viện được sửa đổi (S9938A): nay mang tên “Jacky's law” và không cho hưởng quy chế phạm nhân trẻ (youthful offender) với trọng tội loại B trở lên trên phương tiện công cộng."
    },
    "people": [
     {
@@ -417,7 +400,8 @@
    "match": [
     "A11222",
     "S9938",
-    "Jacky Liang Public Safety"
+    "Jacky Liang Public Safety",
+    "Jacky's law"
    ],
    "links": [
     {
@@ -442,6 +426,18 @@
       "ko": "주상원 법안 S9938",
       "ja": "州上院法案 S9938",
       "vi": "Dự luật Thượng viện S9938"
+     }
+    },
+    {
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S9938/amendment/A",
+     "label": {
+      "zh": "参议院修订版 S9938A",
+      "en": "Amended Senate bill S9938A",
+      "es": "Proyecto enmendado S9938A",
+      "fr": "Projet amendé S9938A",
+      "ko": "상원 수정안 S9938A",
+      "ja": "上院修正案 S9938A",
+      "vi": "Bản sửa đổi S9938A"
      }
     }
    ],
@@ -478,15 +474,15 @@
     "vi": "Ký ngày 2026-12-10"
    },
    "state": "done",
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "summary": {
-    "zh": "要求司法部在 45 天内起草示范州法，各州自愿加入，加入的州在联邦拨款等方面优先。示范法包括：犯下严重暴力罪行的未成年人按成年人起诉，部分暴力重罪最低刑期 30 年，第三次严重重罪判终身监禁不得假释。行政令本身不改变任何州法。",
-    "en": "Directs the Justice Department to draft model state laws within 45 days; states may join and get priority for some federal grants. The model laws include trying minors who commit serious violent crimes as adults, a 30-year minimum for some violent felonies, and life without parole for a third serious felony. The order itself changes no state law.",
-    "es": "Ordena al Departamento de Justicia redactar en 45 días leyes estatales modelo; los estados pueden sumarse y tener prioridad en algunas subvenciones federales. Incluyen juzgar como adultos a menores que cometan delitos violentos graves, un mínimo de 30 años para ciertos delitos violentos y cadena perpetua sin libertad condicional por un tercer delito grave. La orden no cambia por sí sola ninguna ley estatal.",
-    "fr": "Charge le ministère de la Justice de rédiger sous 45 jours des lois types pour les États ; ceux qui y adhèrent sont prioritaires pour certaines subventions fédérales. Elles prévoient de juger comme des adultes les mineurs auteurs de crimes violents graves, un minimum de 30 ans pour certains crimes violents et la perpétuité sans libération conditionnelle au troisième crime grave. Le décret ne modifie lui-même aucune loi d’État.",
-    "ko": "법무부에 45일 안에 주(州) 모범 법안을 마련하도록 지시하며, 참여하는 주는 일부 연방 보조금에서 우선권을 받습니다. 모범 법안에는 중대한 폭력 범죄를 저지른 미성년자를 성인으로 기소, 일부 폭력 중범죄 최저 30년형, 세 번째 중범죄 시 가석방 없는 종신형이 포함됩니다. 행정명령 자체는 주법을 바꾸지 않습니다.",
-    "ja": "司法省に45日以内に州のモデル法案を作るよう指示し、参加した州は一部の連邦補助金で優先されます。モデル法には、重大な暴力犯罪を犯した未成年者を成人として起訴すること、一部の暴力重罪で最低30年の刑、3度目の重罪で仮釈放なしの終身刑が含まれます。大統領令自体は州法を変えません。",
-    "vi": "Yêu cầu Bộ Tư pháp soạn luật mẫu cho các bang trong 45 ngày; bang nào tham gia được ưu tiên một số khoản tài trợ liên bang. Luật mẫu gồm: xét xử như người lớn với trẻ vị thành niên phạm tội bạo lực nghiêm trọng, án tối thiểu 30 năm cho một số trọng tội bạo lực, và chung thân không ân xá cho trọng tội nghiêm trọng lần thứ ba. Bản thân sắc lệnh không thay đổi luật bang nào."
+    "zh": "要求司法部在 45 天内起草示范州法，各州自愿加入，加入的州在联邦拨款等方面优先。示范法包括：犯下严重暴力罪行的未成年人按成年人起诉，部分暴力重罪最低刑期 30 年，第三次严重重罪判终身监禁不得假释。行政令本身不改变任何州法。截至 12-16，11 个州的 10 位州长和 4 位候任州长已联名致信支持，其中没有纽约州。",
+    "en": "Directs the Justice Department to draft model state laws within 45 days; states may join and get priority for some federal grants. The model laws include trying minors who commit serious violent crimes as adults, a 30-year minimum for some violent felonies, and life without parole for a third serious felony. The order itself changes no state law. By 12-16, 10 governors and 4 governors-elect from 11 states had signed a letter of support; New York was not among them.",
+    "es": "Ordena al Departamento de Justicia redactar en 45 días leyes estatales modelo; los estados pueden sumarse y tener prioridad en algunas subvenciones federales. Incluyen juzgar como adultos a menores que cometan delitos violentos graves, un mínimo de 30 años para ciertos delitos violentos y cadena perpetua sin libertad condicional por un tercer delito grave. La orden no cambia por sí sola ninguna ley estatal. Hasta el 12-16, 10 gobernadores y 4 gobernadores electos de 11 estados habían firmado una carta de apoyo; Nueva York no figura entre ellos.",
+    "fr": "Charge le ministère de la Justice de rédiger sous 45 jours des lois types pour les États ; ceux qui y adhèrent sont prioritaires pour certaines subventions fédérales. Elles prévoient de juger comme des adultes les mineurs auteurs de crimes violents graves, un minimum de 30 ans pour certains crimes violents et la perpétuité sans libération conditionnelle au troisième crime grave. Le décret ne modifie lui-même aucune loi d’État. Au 12-16, 10 gouverneurs et 4 gouverneurs élus de 11 États avaient signé une lettre de soutien ; New York n’en fait pas partie.",
+    "ko": "법무부에 45일 안에 주(州) 모범 법안을 마련하도록 지시하며, 참여하는 주는 일부 연방 보조금에서 우선권을 받습니다. 모범 법안에는 중대한 폭력 범죄를 저지른 미성년자를 성인으로 기소, 일부 폭력 중범죄 최저 30년형, 세 번째 중범죄 시 가석방 없는 종신형이 포함됩니다. 행정명령 자체는 주법을 바꾸지 않습니다. 12-16 기준 11개 주의 주지사 10명과 주지사 당선인 4명이 지지 서한에 서명했으며, 뉴욕주는 포함되지 않았습니다.",
+    "ja": "司法省に45日以内に州のモデル法案を作るよう指示し、参加した州は一部の連邦補助金で優先されます。モデル法には、重大な暴力犯罪を犯した未成年者を成人として起訴すること、一部の暴力重罪で最低30年の刑、3度目の重罪で仮釈放なしの終身刑が含まれます。大統領令自体は州法を変えません。12-16時点で、11州の知事10人と次期知事4人が支持の書簡に署名しました。ニューヨーク州は含まれていません。",
+    "vi": "Yêu cầu Bộ Tư pháp soạn luật mẫu cho các bang trong 45 ngày; bang nào tham gia được ưu tiên một số khoản tài trợ liên bang. Luật mẫu gồm: xét xử như người lớn với trẻ vị thành niên phạm tội bạo lực nghiêm trọng, án tối thiểu 30 năm cho một số trọng tội bạo lực, và chung thân không ân xá cho trọng tội nghiêm trọng lần thứ ba. Bản thân sắc lệnh không thay đổi luật bang nào. Tính đến 12-16, 10 thống đốc và 4 thống đốc đắc cử của 11 bang đã ký thư ủng hộ; không có New York."
    },
    "relation": {
     "zh": "Trump 签署时以本案为例，呼吁改革少年司法：“正如纽约地铁上的惨剧所示，我们还必须改革少年司法，允许对少年暴徒和恶人判处终身监禁。”",
@@ -518,6 +514,18 @@
       "ko": "행정명령 원문(백악관)",
       "ja": "大統領令の原文（ホワイトハウス）",
       "vi": "Văn bản sắc lệnh (Nhà Trắng)"
+     }
+    },
+    {
+     "url": "https://www.yahoo.com/news/us/articles/governors-sign-pact-combat-violent-195328736.html",
+     "label": {
+      "zh": "联名州长名单（新闻）",
+      "en": "Governors who signed (news)",
+      "es": "Gobernadores firmantes (noticia)",
+      "fr": "Gouverneurs signataires (presse)",
+      "ko": "서명한 주지사 명단(뉴스)",
+      "ja": "署名した知事の一覧（報道）",
+      "vi": "Các thống đốc đã ký (tin tức)"
      }
     }
    ],
@@ -554,7 +562,7 @@
     "vi": "Đang có hiệu lực"
    },
    "state": "done",
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "summary": {
     "zh": "把成人刑事责任年龄提高到 18 岁：2018 年 10 月起适用于 16 岁，2019 年 10 月起适用于 17 岁。多数 16、17 岁被告的案件改由家事法庭或刑事法院的青少年庭审理。",
     "en": "Raised the age of criminal responsibility to 18: from October 2018 for 16-year-olds and October 2019 for 17-year-olds. Most cases against 16- and 17-year-olds go to Family Court or a youth part of criminal court.",
@@ -623,7 +631,7 @@
     "vi": "Đang có hiệu lực; sửa đổi năm 2020, 2022, 2023"
    },
    "state": "done",
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "summary": {
     "zh": "2020 年 1 月起，多数轻罪和非暴力重罪的被告不能再被判处现金保释，通常在等待审判期间获释，可附带条件。之后三次修订扩大了可以保释的罪名，并给法官更多裁量权。",
     "en": "From January 2020, judges can no longer set cash bail for most misdemeanors and non-violent felonies; those defendants are usually released before trial, sometimes with conditions. Three later amendments widened the charges that allow bail and gave judges more discretion.",
@@ -693,7 +701,7 @@
     "vi": "Thống đốc ký tháng 11/2026"
    },
    "state": "done",
-   "checked": "2026-12-15",
+   "checked": "2026-12-19",
    "summary": {
     "zh": "法官、检察官和被告三方同意、且符合“司法利益”时，法院可以接受低于法定最低刑期的认罪协议。",
     "en": "When the judge, the prosecutor and the defendant all agree and it serves the interest of justice, a court may accept a plea below the statutory minimum.",
@@ -746,7 +754,7 @@
    ]
   }
  ],
- "similar_checked": "2026-12-16",
+ "similar_checked": "2026-12-19",
  "similar_attacks": [
   {
    "id": "iqbal-ahmed",
@@ -4778,6 +4786,47 @@
      "ko": "가슴 아프다. 조지 플로이드는 오늘 살아 있어야 했다. \"숨을 쉴 수 없다.\" 에릭 가너 때와 똑같다. 아무것도 변하지 않았다.",
      "ja": "胸が張り裂ける。ジョージ・フロイド氏は今日も生きているべきだった。「息ができない」。エリック・ガーナー氏の時とまったく同じだ。何も変わっていない。",
      "vi": "Đau lòng – George Floyd lẽ ra hôm nay vẫn còn sống. \"Tôi không thở được.\" Giống hệt Eric Garner – không có gì thay đổi."
+    }
+   }
+  },
+  {
+   "id": "krishnamoorthi",
+   "name": "Raja Krishnamoorthi",
+   "role": "us_rep",
+   "district": "IL-8",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Raja_Krishnamoorthi_official_photo.jpg/250px-Raja_Krishnamoorthi_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Raja_Krishnamoorthi_official_photo.jpg",
+    "author": "Eric Connolly",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Raja_Krishnamoorthi"
+   },
+   "floyd": {
+    "date": "2020-06-03",
+    "source": "https://x.com/CongressmanRaja/status/1268238531882868736",
+    "quote": "I’m proud to cosponsor the Police Training and Independent Review Act to support mandatory training for  fair and impartial policing as well as insuring independent investigations into the use of deadly force by police officers.",
+    "text": {
+     "zh": "Floyd 案后，时任联邦众议员，联署警察培训和独立调查法案",
+     "en": "After Floyd’s killing, as a U.S. Representative, cosponsored a bill on police training and independent investigations of deadly force",
+     "es": "Tras la muerte de Floyd, como representante federal, copatrocinó un proyecto sobre formación policial e investigaciones independientes del uso de fuerza letal",
+     "fr": "Après la mort de Floyd, représentant fédéral, a coparrainé un projet de loi sur la formation policière et les enquêtes indépendantes",
+     "ko": "플로이드 사건 후 연방 하원의원으로서 경찰 훈련과 치명적 무력 사용의 독립 조사 법안을 공동 발의",
+     "ja": "フロイド氏の事件後、連邦下院議員として警察研修と致死的武力行使の独立調査に関する法案を共同提出",
+     "vi": "Sau vụ Floyd, khi là Hạ nghị sĩ, đồng bảo trợ dự luật về đào tạo cảnh sát và điều tra độc lập việc dùng vũ lực chết người"
+    },
+    "quote_tr": {
+     "zh": "我很自豪联署《警察培训与独立审查法案》，支持强制培训以实现公平公正的执法，并确保对警察使用致命武力进行独立调查。",
+     "es": "Me enorgullece copatrocinar la Ley de Formación Policial y Revisión Independiente, que apoya la formación obligatoria para una policía justa e imparcial y garantiza investigaciones independientes del uso de fuerza letal.",
+     "fr": "Je suis fier de coparrainer la loi sur la formation policière et l’examen indépendant, pour une formation obligatoire à un maintien de l’ordre juste et impartial et des enquêtes indépendantes sur l’usage de la force létale.",
+     "ko": "공정한 치안을 위한 의무 훈련과 경찰의 치명적 무력 사용에 대한 독립 조사를 보장하는 경찰훈련·독립검토법을 공동 발의해 자랑스럽다.",
+     "ja": "公正で偏りのない警察活動のための義務研修と、警官による致死的武力行使の独立調査を保障する法案を共同提出したことを誇りに思う。",
+     "vi": "Tôi tự hào đồng bảo trợ Đạo luật Đào tạo Cảnh sát và Xem xét Độc lập, hỗ trợ đào tạo bắt buộc và bảo đảm điều tra độc lập việc cảnh sát dùng vũ lực chết người."
     }
    }
   }
@@ -10014,6 +10063,37 @@
    "collected_by": "auto",
    "retrieved": "2026-12-19",
    "review_note": "Drafted by claude-sonnet-5-5. Funeral eulogy that mourns Liang and names no violence or demand, so C1 mourning. Calling for everyone to get home safely is a general appeal, not a specific demand."
+  },
+  {
+   "official": "krishnamoorthi",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-19",
+   "type": "W",
+   "date": "2026-12-16",
+   "source": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-calls-accountability-chip-smuggling-condemns-anti-asian-hate",
+   "quote": "We must ensure rhetoric against the CCP never fuels anti-Asian scapegoating or violence. We reject hate in all its forms.",
+   "summary": {
+    "zh": "在众议院中国问题特别委员会听证会上提到梁杰财遇害，表示必须确保针对中共的言论不会助长对亚裔的迁怒或暴力",
+    "en": "Citing Liang's killing at a House China committee hearing, said rhetoric against the CCP must never fuel anti-Asian scapegoating or violence",
+    "es": "Al citar el asesinato de Liang en una audiencia del comité de la Cámara sobre China, dijo que la retórica contra el PCCh nunca debe alimentar que se culpe o agreda a los asiáticos",
+    "fr": "Citant le meurtre de Liang lors d'une audition de la commission de la Chambre sur la Chine, a dit que la rhétorique contre le PCC ne doit jamais alimenter la stigmatisation ou la violence anti-asiatique",
+    "ko": "하원 중국특위 청문회에서 량 씨 피살을 언급하며 중국공산당을 겨냥한 발언이 아시아계에 대한 책임 전가나 폭력을 부추겨서는 안 된다고 말함",
+    "ja": "下院中国特別委員会の公聴会で梁さんの殺害に触れ、中国共産党への批判がアジア系への責任転嫁や暴力をあおってはならないと述べた",
+    "vi": "Nhắc đến vụ sát hại Liang tại phiên điều trần của ủy ban Hạ viện về Trung Quốc, nói rằng lời lẽ chống ĐCSTQ không bao giờ được kích động đổ lỗi hay bạo lực với người gốc Á"
+   },
+   "quote_tr": {
+    "zh": "我们必须确保针对中共的言论绝不会助长对亚裔的迁怒或暴力。我们反对一切形式的仇恨。",
+    "es": "Debemos garantizar que la retórica contra el PCCh nunca alimente la búsqueda de chivos expiatorios ni la violencia contra los asiáticos. Rechazamos el odio en todas sus formas.",
+    "fr": "Nous devons veiller à ce que la rhétorique contre le PCC n'alimente jamais la stigmatisation ou la violence anti-asiatique. Nous rejetons la haine sous toutes ses formes.",
+    "ko": "중국공산당을 겨냥한 발언이 아시아계에 대한 책임 전가나 폭력을 결코 부추기지 않도록 해야 합니다. 우리는 모든 형태의 증오를 거부합니다.",
+    "ja": "中国共産党への批判が、アジア系への責任転嫁や暴力を決してあおらないようにしなければならない。私たちはあらゆる形の憎悪を拒む。",
+    "vi": "Chúng ta phải bảo đảm lời lẽ chống ĐCSTQ không bao giờ kích động việc đổ lỗi hay bạo lực với người gốc Á. Chúng tôi bác bỏ mọi hình thức thù ghét."
+   },
+   "condemn": 1,
+   "demand": 0,
+   "race_candor": true,
+   "review_note": "His office's release on his final Select Committee hearing: cites the killing of Jacky Liang, then this quote. Rejects hate in general terms without describing the attack: C1. Names violence, so not a platitude. No demand: Dm0. race_candor: names anti-Asian scapegoating and violence as a problem in his own words. Moved from not_yet."
   }
  ],
  "silence_checked": [],
@@ -10028,7 +10108,7 @@
   "梁杰财 发文"
  ],
  "not_yet": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-19",
   "people": [
    {
     "id": "obama",
@@ -10076,7 +10156,7 @@
     },
     "x": {
      "handle": "BarackObama",
-     "followers": 118494552
+     "followers": 118487628
     }
    },
    {
@@ -10123,7 +10203,7 @@
     },
     "x": {
      "handle": "MichelleObama",
-     "followers": 20597194
+     "followers": 20595613
     }
    },
    {
@@ -10171,7 +10251,7 @@
     },
     "x": {
      "handle": "JoeBiden",
-     "followers": 37682780
+     "followers": 37680037
     }
    },
    {
@@ -10218,7 +10298,7 @@
     },
     "x": {
      "handle": "KamalaHarris",
-     "followers": 20903586
+     "followers": 20902566
     },
     "heritage": {
      "group": "asian",
@@ -10314,7 +10394,7 @@
     },
     "x": {
      "handle": "BillClinton",
-     "followers": 12322217
+     "followers": 12321658
     }
    },
    {
@@ -10361,7 +10441,7 @@
     },
     "x": {
      "handle": "HillaryClinton",
-     "followers": 29218828
+     "followers": 29217527
     }
    },
    {
@@ -10401,7 +10481,7 @@
     },
     "x": {
      "handle": "ChuckGrassley",
-     "followers": 996818
+     "followers": 996934
     }
    },
    {
@@ -10442,7 +10522,7 @@
     },
     "x": {
      "handle": "IlhanMN",
-     "followers": 2818255
+     "followers": 2818084
     }
    },
    {
@@ -10482,7 +10562,7 @@
     },
     "x": {
      "handle": "SenWarren",
-     "followers": 6747829
+     "followers": 6747701
     }
    },
    {
@@ -10522,7 +10602,7 @@
     },
     "x": {
      "handle": "SpeakerPelosi",
-     "followers": 8161334
+     "followers": 8160484
     }
    },
    {
@@ -10562,7 +10642,7 @@
     },
     "x": {
      "handle": "BernieSanders",
-     "followers": 14975064
+     "followers": 14975336
     }
    },
    {
@@ -10602,7 +10682,7 @@
     },
     "x": {
      "handle": "CoryBooker",
-     "followers": 4334329
+     "followers": 4334140
     }
    },
    {
@@ -10642,7 +10722,7 @@
     },
     "x": {
      "handle": "RashidaTlaib",
-     "followers": 1403617
+     "followers": 1403549
     }
    },
    {
@@ -10682,7 +10762,7 @@
     },
     "x": {
      "handle": "RepMaxineWaters",
-     "followers": 1424929
+     "followers": 1424883
     }
    },
    {
@@ -10729,7 +10809,7 @@
     },
     "x": {
      "handle": "MittRomney",
-     "followers": 2095366
+     "followers": 2095057
     }
    },
    {
@@ -10769,7 +10849,7 @@
     },
     "x": {
      "handle": "SenatorTimScott",
-     "followers": 831513
+     "followers": 831418
     }
    },
    {
@@ -10816,7 +10896,7 @@
     },
     "x": {
      "handle": "BilldeBlasio",
-     "followers": 196050
+     "followers": 196038
     }
    },
    {
@@ -10863,7 +10943,7 @@
     },
     "x": {
      "handle": "andrewcuomo",
-     "followers": 113630
+     "followers": 113610
     }
    },
    {
@@ -10910,7 +10990,7 @@
     },
     "x": {
      "handle": "KarenBassLA",
-     "followers": 63934
+     "followers": 63926
     }
    },
    {
@@ -10957,7 +11037,7 @@
     },
     "x": {
      "handle": "Tim_Walz",
-     "followers": 1123473
+     "followers": 1123209
     }
    },
    {
@@ -11004,7 +11084,7 @@
     },
     "x": {
      "handle": "keithellison",
-     "followers": 289443
+     "followers": 289462
     }
    },
    {
@@ -11044,7 +11124,7 @@
     },
     "x": {
      "handle": "RepJamesClyburn",
-     "followers": 169453
+     "followers": 169483
     }
    },
    {
@@ -11091,7 +11171,7 @@
     },
     "x": {
      "handle": "GovWhitmer",
-     "followers": 509561
+     "followers": 509544
     }
    },
    {
@@ -11138,7 +11218,7 @@
     },
     "x": {
      "handle": "GovPritzker",
-     "followers": 374094
+     "followers": 374169
     }
    },
    {
@@ -11178,7 +11258,7 @@
     },
     "x": {
      "handle": "ChrisMurphyCT",
-     "followers": 1119006
+     "followers": 1119040
     }
    },
    {
@@ -11225,7 +11305,7 @@
     },
     "x": {
      "handle": "Mike_Pence",
-     "followers": 5752410
+     "followers": 5751738
     }
    },
    {
@@ -11265,7 +11345,7 @@
     },
     "x": {
      "handle": "lisamurkowski",
-     "followers": 336288
+     "followers": 336267
     }
    },
    {
@@ -11303,7 +11383,7 @@
     },
     "x": {
      "handle": "KingJames",
-     "followers": 55235190
+     "followers": 55236365
     }
    },
    {
@@ -11341,7 +11421,7 @@
     },
     "x": {
      "handle": "Kaepernick7",
-     "followers": 1952541
+     "followers": 1952307
     }
    },
    {
@@ -11379,7 +11459,7 @@
     },
     "x": {
      "handle": "Beyonce",
-     "followers": 15217343
+     "followers": 15230052
     }
    },
    {
@@ -11417,7 +11497,7 @@
     },
     "x": {
      "handle": "taylorswift13",
-     "followers": 83887918
+     "followers": 83894818
     }
    },
    {
@@ -11489,7 +11569,7 @@
     },
     "x": {
      "handle": "iamcardib",
-     "followers": 37486174
+     "followers": 37483934
     }
    },
    {
@@ -11569,7 +11649,7 @@
     },
     "x": {
      "handle": "Oprah",
-     "followers": 34991125
+     "followers": 34994505
     }
    },
    {
@@ -11641,7 +11721,7 @@
     },
     "x": {
      "handle": "rihanna",
-     "followers": 98658327
+     "followers": 98668898
     }
    },
    {
@@ -11679,7 +11759,7 @@
     },
     "x": {
      "handle": "ladygaga",
-     "followers": 75430127
+     "followers": 75437888
     }
    },
    {
@@ -11725,7 +11805,7 @@
     },
     "x": {
      "handle": "KimKardashian",
-     "followers": 70782340
+     "followers": 70791449
     }
    },
    {
@@ -11763,7 +11843,7 @@
     },
     "x": {
      "handle": "tim_cook",
-     "followers": 20416087
+     "followers": 20422932
     }
    },
    {
@@ -11801,7 +11881,7 @@
     },
     "x": {
      "handle": "JeffBezos",
-     "followers": 10280107
+     "followers": 10281107
     }
    },
    {
@@ -11839,7 +11919,7 @@
     },
     "x": {
      "handle": "finkd",
-     "followers": 2543780
+     "followers": 2567570
     }
    },
    {
@@ -11885,7 +11965,7 @@
     },
     "x": {
      "handle": "TheEllenShow",
-     "followers": 62044567
+     "followers": 62040878
     }
    },
    {
@@ -11923,7 +12003,7 @@
     },
     "x": {
      "handle": "johnlegend",
-     "followers": 11753154
+     "followers": 11752354
     }
    },
    {
@@ -11961,7 +12041,7 @@
     },
     "x": {
      "handle": "StephenCurry30",
-     "followers": 24638330
+     "followers": 24642884
     }
    },
    {
@@ -11999,7 +12079,7 @@
     },
     "x": {
      "handle": "billieeilish",
-     "followers": 11418883
+     "followers": 11429126
     }
    },
    {
@@ -12017,7 +12097,7 @@
     },
     "x": {
      "handle": "RepBera",
-     "followers": 47876
+     "followers": 47962
     },
     "heritage": {
      "group": "asian",
@@ -12061,7 +12141,7 @@
     },
     "x": {
      "handle": "RoKhanna",
-     "followers": 492403
+     "followers": 492967
     },
     "heritage": {
      "group": "asian",
@@ -12091,50 +12171,6 @@
     }
    },
    {
-    "id": "krishnamoorthi",
-    "name": "Raja Krishnamoorthi",
-    "role": "us_rep",
-    "district": "IL-8",
-    "category": "politician",
-    "party": "D",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Raja_Krishnamoorthi_official_photo.jpg/250px-Raja_Krishnamoorthi_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "source": "https://commons.wikimedia.org/wiki/File:Raja_Krishnamoorthi_official_photo.jpg",
-     "author": "Eric Connolly",
-     "license": "Public domain"
-    },
-    "x": {
-     "handle": "CongressmanRaja",
-     "followers": 160951
-    },
-    "heritage": {
-     "group": "asian",
-     "source": "https://en.wikipedia.org/wiki/Raja_Krishnamoorthi"
-    },
-    "floyd": {
-     "date": "2020-06-03",
-     "source": "https://x.com/CongressmanRaja/status/1268238531882868736",
-     "quote": "I’m proud to cosponsor the Police Training and Independent Review Act to support mandatory training for  fair and impartial policing as well as insuring independent investigations into the use of deadly force by police officers.",
-     "text": {
-      "zh": "Floyd 案后，时任联邦众议员，联署警察培训和独立调查法案",
-      "en": "After Floyd’s killing, as a U.S. Representative, cosponsored a bill on police training and independent investigations of deadly force",
-      "es": "Tras la muerte de Floyd, como representante federal, copatrocinó un proyecto sobre formación policial e investigaciones independientes del uso de fuerza letal",
-      "fr": "Après la mort de Floyd, représentant fédéral, a coparrainé un projet de loi sur la formation policière et les enquêtes indépendantes",
-      "ko": "플로이드 사건 후 연방 하원의원으로서 경찰 훈련과 치명적 무력 사용의 독립 조사 법안을 공동 발의",
-      "ja": "フロイド氏の事件後、連邦下院議員として警察研修と致死的武力行使の独立調査に関する法案を共同提出",
-      "vi": "Sau vụ Floyd, khi là Hạ nghị sĩ, đồng bảo trợ dự luật về đào tạo cảnh sát và điều tra độc lập việc dùng vũ lực chết người"
-     },
-     "quote_tr": {
-      "zh": "我很自豪联署《警察培训与独立审查法案》，支持强制培训以实现公平公正的执法，并确保对警察使用致命武力进行独立调查。",
-      "es": "Me enorgullece copatrocinar la Ley de Formación Policial y Revisión Independiente, que apoya la formación obligatoria para una policía justa e imparcial y garantiza investigaciones independientes del uso de fuerza letal.",
-      "fr": "Je suis fier de coparrainer la loi sur la formation policière et l’examen indépendant, pour une formation obligatoire à un maintien de l’ordre juste et impartial et des enquêtes indépendantes sur l’usage de la force létale.",
-      "ko": "공정한 치안을 위한 의무 훈련과 경찰의 치명적 무력 사용에 대한 독립 조사를 보장하는 경찰훈련·독립검토법을 공동 발의해 자랑스럽다.",
-      "ja": "公正で偏りのない警察活動のための義務研修と、警官による致死的武力行使の独立調査を保障する法案を共同提出したことを誇りに思う。",
-      "vi": "Tôi tự hào đồng bảo trợ Đạo luật Đào tạo Cảnh sát và Xem xét Độc lập, hỗ trợ đào tạo bắt buộc và bảo đảm điều tra độc lập việc cảnh sát dùng vũ lực chết người."
-     }
-    }
-   },
-   {
     "id": "takano",
     "name": "Mark Takano",
     "role": "us_rep",
@@ -12149,7 +12185,7 @@
     },
     "x": {
      "handle": "RepMarkTakano",
-     "followers": 52840
+     "followers": 52855
     },
     "heritage": {
      "group": "asian",
@@ -12193,7 +12229,7 @@
     },
     "x": {
      "handle": "RepYoungKim",
-     "followers": 60010
+     "followers": 60152
     },
     "heritage": {
      "group": "asian",
@@ -12215,7 +12251,7 @@
     },
     "x": {
      "handle": "DaveMinCA",
-     "followers": 12024
+     "followers": 12021
     },
     "heritage": {
      "group": "asian",
@@ -12259,7 +12295,7 @@
     },
     "x": {
      "handle": "RepSuhas",
-     "followers": 21027
+     "followers": 21054
     },
     "heritage": {
      "group": "asian",
@@ -12303,7 +12339,7 @@
     },
     "x": {
      "handle": "BobbyScott",
-     "followers": 42328
+     "followers": 42333
     },
     "heritage": {
      "group": "asian",
@@ -12347,7 +12383,7 @@
     },
     "x": {
      "handle": "RepVinceFong",
-     "followers": 3576
+     "followers": 3596
     },
     "heritage": {
      "group": "asian",
@@ -12355,9 +12391,9 @@
     }
    }
   ],
-  "followers_checked": "2026-12-15"
+  "followers_checked": "2026-12-19"
  },
- "floyd_checked": "2026-12-15",
+ "floyd_checked": "2026-12-19",
  "other_incidents": [
   {
    "id": "michelle-go",
@@ -12401,7 +12437,7 @@
  ],
  "other_checked": "2026-12-15",
  "judges": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "list": [
    {
     "id": "judge-ramseur-usher",

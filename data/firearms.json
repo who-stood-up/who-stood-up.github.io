@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-19",
   "federal": {
     "who": {
       "en": "US citizens and lawful permanent residents (green card holders) may buy and possess guns and ammunition if they are not in a prohibited category. People unlawfully in the US, and people admitted on a nonimmigrant visa (such as H-1B or F-1), are generally prohibited under 18 U.S.C. 922(g)(5) unless an exception applies. State and local law can add more requirements.",
@@ -137,8 +137,8 @@
         "zh": "须持有隐蔽持枪许可证；纽约州不允许无证持枪，也不承认任何外州持枪证。申请人须年满 21 岁、品行良好，完成 16 小时课堂和 2 小时实弹训练，提供四位品格推荐人，列出过去三年的社交媒体账号，并参加面谈。法律规定发证机关须在六个月内作出决定；纽约市收费 $340 外加指纹费 $89.75，其他县收费 $3 至 $10，另加培训和指纹费用。"
       },
       "weapons": {
-        "en": "New York bans assault weapons (semi-automatic guns with a detachable magazine and certain features, such as a pistol grip or folding stock) and magazines holding more than 10 rounds. Every ammunition purchase requires a State Police background check and a fee, and ammunition must be bought from a registered seller. There is no handgun roster, but body armor sales are restricted.",
-        "zh": "纽约州禁止攻击性武器（可装可拆卸弹匣并带有手枪式握把、折叠枪托等特定特征的半自动枪支），并禁止容量超过 10 发的弹匣。每次购买弹药都须经 State Police 背景调查并缴费，且只能向登记的卖家购买。纽约州没有手枪型号名录，但限制防弹衣销售。"
+        "en": "New York bans assault weapons (semi-automatic guns with a detachable magazine and certain features, such as a pistol grip or folding stock) and magazines holding more than 10 rounds. Every ammunition purchase requires a State Police background check and a fee, and ammunition must be bought from a registered seller. There is no handgun roster, but body armor sales are restricted. From January 19, 2027 (Francesco's Law), any gun not under your immediate control must be locked in a safe storage depository or fitted with a locking device.",
+        "zh": "纽约州禁止攻击性武器（可装可拆卸弹匣并带有手枪式握把、折叠枪托等特定特征的半自动枪支），并禁止容量超过 10 发的弹匣。每次购买弹药都须经 State Police 背景调查并缴费，且只能向登记的卖家购买。纽约州没有手枪型号名录，但限制防弹衣销售。自 2027 年 1 月 19 日起（Francesco's Law），不在本人直接控制下的枪支必须锁入安全存放装置或加装枪锁。"
       },
       "places": {
         "en": "Carry is banned even with a license in 'sensitive places', including government buildings, schools and colleges, public transit and stations, airports, places of worship, parks, libraries, health facilities, bars and restaurants serving alcohol, theaters and stadiums, polling places, protests and Times Square. New York's rule banning carry on private property open to the public without the owner's consent has been permanently blocked in court, so owners must post signs or say so. Private property not open to the public still requires the owner's consent.",
@@ -172,6 +172,10 @@
         {
           "label": "US Supreme Court docket 26-374, Christian v. James",
           "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-374.html"
+        },
+        {
+          "label": "NY Senate – Francesco's Law (A1962-B, chapter 315 of 2026)",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A1962/amendment/B"
         }
       ],
       "uncertain": "Concealed Carry Improvement Act litigation is ongoing: the Second Circuit (Christian v. James, May 18, 2026) affirmed the block on the private-property-open-to-the-public default rule and upheld the public parks ban against a facial challenge; a cert petition on the parks ban (No. 26-374) is pending at the Supreme Court (state's opposition filed Dec 3, 2026). A Sept 30, 2026 N.D.N.Y. ruling in Antonyuk v. James was found but its outcome could not be confirmed. Wolford v. Lopez (June 25, 2026) struck down Hawaii's similar private-property rule. Exact ammunition/firearm background check fees ($2.50 / $9 per news reports) and the pending challenge to them were not confirmed on an official page. Nonresident license availability varies by county; the state says officers may accept nonresident applications. NYC rifle/shotgun permit fee, NYC purchase authorization steps and any NYC-only magazine/weapon rules were not confirmed."
@@ -448,8 +452,8 @@
         "zh": "必须持有 Permit to Carry；向当地警察局长或 NJSP 网上申请（年满 21 岁）。须由新泽西认证教官完成线下 CCARE 射击考核，提供四位非亲属推荐人，总费用 226 美元；法律规定申请完整后 90 天内应作出决定。许可有效 2 年；非居民可向 NJSP 申请，但须满足同样的新泽西培训要求，且新泽西不承认任何外州许可。"
       },
       "weapons": {
-        "en": "NJ bans 'assault firearms' and magazines over 10 rounds; a federal appeals court ruled both bans unconstitutional in July 2026, but that ruling is stayed while the state appeals to the US Supreme Court, so the bans are still enforced. Buying handgun ammunition requires showing an FPIC or permit plus photo ID. Hollow-point ammunition may not be used for concealed carry.",
-        "zh": "新泽西禁止“攻击性枪支”和超过 10 发的弹匣；联邦上诉法院于 2026 年 7 月裁定这两项禁令违宪，但在州政府向美国最高法院上诉期间该裁决被暂缓执行，因此禁令仍然有效。购买手枪弹药须出示 FPIC 或许可证及带照片证件。空尖弹不得用于隐蔽携带。"
+        "en": "NJ bans 'assault firearms' and magazines over 10 rounds; a federal appeals court ruled both bans unconstitutional in July 2026, but that ruling is stayed, so the bans are still enforced. On December 16, 2026 the US Supreme Court agreed to hear the magazine case. Buying handgun ammunition requires showing an FPIC or permit plus photo ID. Hollow-point ammunition may not be used for concealed carry.",
+        "zh": "新泽西禁止“攻击性枪支”和超过 10 发的弹匣；联邦上诉法院于 2026 年 7 月裁定这两项禁令违宪，但该裁决被暂缓执行，因此禁令仍然有效。2026 年 12 月 16 日，美国最高法院同意审理其中的弹匣案。购买手枪弹药须出示 FPIC 或许可证及带照片证件。空尖弹不得用于隐蔽携带。"
       },
       "places": {
         "en": "Even with a permit, carry is banned in government buildings, courts, schools, child care, polling places, parks designated gun-free, bars and restaurants serving alcohol, entertainment venues, casinos, hospitals, airports and public transportation hubs. Private property that is not open to the public is off-limits unless the owner consents. Open carry is not allowed.",
@@ -483,9 +487,13 @@
         {
           "label": "NJ Attorney General statement on stay in assault weapons/magazine case (Aug 2026)",
           "url": "https://www.njoag.gov/statement-from-attorney-general-jennifer-davenport-on-third-circuits-grant-of-a-stay-in-assault-weapons-large-capacity-magazines-case/"
+        },
+        {
+          "label": "Law Commentary – Supreme Court takes New Jersey magazine case (Dec. 16, 2026)",
+          "url": "https://www.lawcommentary.com/articles/supreme-court-high-capacity-magazine-ban-second-amendment"
         }
       ],
-      "uncertain": "Sensitive-places law (2C:58-4.6, Koons/Siegel case) is still on appeal; NJSP list is current as of 12/11/2025 and the private-property-open-to-public rule, film-set rule and loaded-in-vehicle rule are not enforced. Assault firearm and 10-round magazine bans: en banc Third Circuit struck them down July 2026 but stayed the ruling; state cert petition No. 26-452 pending, Supreme Court action not confirmed. Could not confirm whether NJ Transit vehicles themselves (not just hubs) bar permit holders, or any separate waiting period after a purchase permit is issued. Pending 2026 bills would raise FPIC age to 21; not confirmed enacted. FPIC fee $50 and handgun permit $25 are from NJSP instructions; municipal departments collect them and processing times vary widely in practice."
+      "uncertain": "Sensitive-places law (2C:58-4.6, Koons/Siegel case) is still on appeal; NJSP list is current as of 12/11/2025 and the private-property-open-to-public rule, film-set rule and loaded-in-vehicle rule are not enforced. Assault firearm and 10-round magazine bans: en banc Third Circuit struck them down July 2026 but stayed the ruling; magazine case granted Dec 16, 2026 (news sources; docket not read); action on the assault-firearm part not confirmed. Could not confirm whether NJ Transit vehicles themselves (not just hubs) bar permit holders, or any separate waiting period after a purchase permit is issued. Pending 2026 bills would raise FPIC age to 21; not confirmed enacted. FPIC fee $50 and handgun permit $25 are from NJSP instructions; municipal departments collect them and processing times vary widely in practice."
     },
     {
       "id": "il",
