@@ -1296,7 +1296,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-19",
+ "last_collected": "2026-12-20",
  "officials": [
   {
    "id": "mamdani",
@@ -10117,6 +10117,69 @@
    "retrieved": "2026-12-19",
    "review_note": "Spoken at the funeral: shown, not scored (METHODOLOGY §2.1). Quote as printed by the Chinese-language outlet.",
    "setting": "funeral"
+  },
+  {
+   "official": "aoc",
+   "type": "W",
+   "date": "2026-12-14",
+   "summary": {
+    "zh": "Ocasio-Cortez在被问及此案是否为仇恨犯罪时表示，她还需要查看监控录像，暂不表态。",
+    "en": "Asked whether the killing was a hate crime, Ocasio-Cortez said she still had to review the security footage and did not give an answer.",
+    "es": "Preguntada si el asesinato fue un crimen de odio, Ocasio-Cortez dijo que aún debía revisar las imágenes de seguridad y no respondió.",
+    "fr": "Interrogée sur le caractère haineux du meurtre, Ocasio-Cortez a dit devoir encore examiner les images de vidéosurveillance et n'a pas répondu.",
+    "ko": "Ocasio-Cortez는 이번 사건이 증오범죄인지 묻는 질문에 보안 영상을 아직 검토해야 한다며 답하지 않았다.",
+    "ja": "Ocasio-Cortezはヘイトクライムかどうかを問われ、防犯映像をまだ確認する必要があるとして回答しなかった。",
+    "vi": "Khi được hỏi vụ giết người có phải tội ác thù ghét hay không, Ocasio-Cortez nói bà vẫn phải xem lại video an ninh và không đưa ra câu trả lời."
+   },
+   "source": "https://twitchy.com/dougp/2026/12/18/heres-aoc-getting-emotional-at-services-for-both-jordan-neely-and-jacky-liang-wait-never-mind-n2435526",
+   "quote": "I have to still review the security footage",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-20",
+   "review_note": "Drafted by claude-sonnet-5-5; article reports public pressure before this response, check under_pressure. Declined to say whether it was a hate crime, citing unreviewed footage. No violence named, no mourning, no demand, so a platitude. Date is approximate: the article says 'about a week after' her Dec. 7"
+  },
+  {
+   "official": "wang",
+   "type": "A",
+   "date": "2026-12-19",
+   "summary": {
+    "zh": "據報導，王力宏將紐約布魯克林巴克萊中心演唱會的收益全數捐出，以聲援梁傑財事件。",
+    "en": "Wang Leehom is reported to be donating all proceeds from his Barclays Center concert in Brooklyn in connection with the Liang case.",
+    "es": "Según el artículo, Wang Leehom donará todos los ingresos de su concierto en el Barclays Center de Brooklyn en relación con el caso de Liang.",
+    "fr": "Selon l'article, Wang Leehom reverse l'intégralité des recettes de son concert au Barclays Center de Brooklyn en lien avec l'affaire Liang.",
+    "ko": "보도에 따르면 왕리홍은 브루클린 바클레이스 센터 콘서트 수익금 전액을 량 사건과 관련해 기부한다.",
+    "ja": "報道によると、ワン・リーホンはブルックリンのバークレイズ・センターでのコンサート収益の全額をリャン氏の事件に関連して寄付する。",
+    "vi": "Theo bài báo, Wang Leehom quyên toàn bộ doanh thu buổi hòa nhạc tại Barclays Center ở Brooklyn liên quan đến vụ Liang."
+   },
+   "source": "https://udn.com/news/story/7314/9951599",
+   "kind": "aid",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-20",
+   "review_note": "Drafted by claude-sonnet-5-5. The article says Wang Leehom will donate all proceeds of his Barclays Center concert in Brooklyn, but gives no date and does not name the recipient, so the date defaults to 2026-12-19 and the kind is"
+  },
+  {
+   "official": "paladino",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Paladino在Liang下葬当天对全国新闻台表示，问题根源在于证据开示法、提高刑责年龄法和保释改革，增派警力和增设闸机无法解决核心问题。",
+    "en": "On the day of Liang's funeral, Paladino told the National News Desk the root problem is the discovery, Raise the Age and bail reform laws, and that more subway officers and fare gates will not solve it.",
+    "es": "El día del funeral de Liang, Paladino dijo al National News Desk que la raíz del problema son las leyes de descubrimiento de pruebas, Raise the Age y la reforma de fianzas, y que más agentes y torniquetes no lo resolverán.",
+    "fr": "Le jour des funérailles de Liang, Paladino a déclaré au National News Desk que la racine du problème réside dans les lois sur la communication des preuves, Raise the Age et la réforme de la caution, et que plus de policiers et de portiques ne la résoudront pas.",
+    "ko": "Paladino는 Liang의 장례일에 National News Desk에 문제의 근본 원인은 증거개시법, 연령 상향법, 보석 개혁이며 경찰 증원과 개찰구 확대로는 해결되지 않는다고 말했다.",
+    "ja": "PaladinoはLiangの葬儀の日にNational News Deskに対し、問題の根本は証拠開示法、Raise the Age法、保釈改革にあり、警官の増員や改札ゲートでは解決しないと述べた。",
+    "vi": "Vào ngày tang lễ của Liang, Paladino nói với National News Desk rằng gốc rễ vấn đề là các luật về tiết lộ chứng cứ, Raise the Age và cải cách tại ngoại, và việc tăng cảnh sát cùng cổng soát vé sẽ không giải quyết được."
+   },
+   "source": "https://wgxa.tv/news/nation-world/fixing-nyc-crime-councilmember-paladino-says-root-problem-not-being-addressed-kathy-hochul",
+   "quote": "The root of the problem is the discovery laws, the raise the age law, the bail reform",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-20",
+   "review_note": "Drafted by claude-sonnet-5-5. Names no violence and does not condemn the act, but demands changes to the discovery, Raise the Age and bail reform laws (specific demand); graded C1 because of the demand."
   }
  ],
  "silence_checked": [],
