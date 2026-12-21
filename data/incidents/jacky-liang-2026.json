@@ -1296,7 +1296,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-20",
+ "last_collected": "2026-12-21",
  "officials": [
   {
    "id": "mamdani",
@@ -10180,6 +10180,69 @@
    "collected_by": "auto",
    "retrieved": "2026-12-20",
    "review_note": "Drafted by claude-sonnet-5-5. Names no violence and does not condemn the act, but demands changes to the discovery, Raise the Age and bail reform laws (specific demand); graded C1 because of the demand."
+  },
+  {
+   "official": "sun",
+   "type": "W",
+   "date": "2026-12-20",
+   "summary": {
+    "zh": "Justin Sun 在给《新闻周刊》的邮件声明中表示,Liang 应当能平安回家,并已致信其家人,表示可随时联系他。",
+    "en": "In an emailed statement to Newsweek, Justin Sun said Liang deserved to make it home and that he had written to the family offering support.",
+    "es": "En una declaración por correo a Newsweek, Justin Sun dijo que Liang merecía llegar a casa y que escribió a la familia para ofrecerle apoyo.",
+    "fr": "Dans une déclaration envoyée par courriel à Newsweek, Justin Sun a dit que Liang méritait de rentrer chez lui et qu'il avait écrit à la famille pour lui offrir son soutien.",
+    "ko": "Justin Sun은 뉴스위크에 보낸 이메일 성명에서 Liang이 무사히 집에 돌아갈 자격이 있었다며 유가족에게 편지를 써 지원 의사를 전했다고 밝혔다.",
+    "ja": "Justin Sunはニューズウィークへのメール声明で、Liangは無事に帰宅できるはずだったと述べ、遺族に手紙を送り支援を申し出たと語った。",
+    "vi": "Trong tuyên bố qua email gửi Newsweek, Justin Sun nói Liang xứng đáng được về nhà an toàn và ông đã viết thư cho gia đình để đề nghị hỗ trợ."
+   },
+   "source": "https://www.newsweek.com/billionaire-behind-biggest-jacky-liang-donation-says-hes-written-to-family-12844904",
+   "quote": "I hope my contribution, along with everyone who donated, reminds Jacky's family they are not alone in their search for justice.",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-21",
+   "review_note": "Drafted by claude-sonnet-5-5. Emailed statement to Newsweek mourns Liang and mentions justice, but names no violence and does not call it a crime. Date uses the fallback 2026-12-20 because the article gives no day for the email."
+  },
+  {
+   "official": "rm",
+   "type": "W",
+   "date": "2026-12-19",
+   "summary": {
+    "zh": "RM 轉發 BTS 哀悼聲明並附上「Rest in peace, Jacky」。",
+    "en": "RM shared the BTS mourning statement with the words 'Rest in peace, Jacky'.",
+    "es": "RM compartió el comunicado de duelo de BTS con las palabras 'Rest in peace, Jacky'.",
+    "fr": "RM a partagé le message de deuil de BTS avec les mots 'Rest in peace, Jacky'.",
+    "ko": "RM은 BTS 애도 성명을 공유하며 'Rest in peace, Jacky'라는 문구를 덧붙였다.",
+    "ja": "RMはBTSの追悼声明を共有し、「Rest in peace, Jacky」と書き添えた。",
+    "vi": "RM chia sẻ thông điệp tưởng niệm của BTS kèm dòng chữ 'Rest in peace, Jacky'."
+   },
+   "source": "https://www.singtaousa.com/2026/12/19/entertainment/jacky-leong-funeral-bts-michelle-yeoh-tribute/",
+   "quote": "Rest in peace, Jacky",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-21",
+   "review_note": "Drafted by claude-sonnet-5-5. RM added 'Rest in peace, Jacky' when sharing the BTS statement. This is mourning with no violence named, so C1. It is separate from his Dec. 9 post, and the exact date is not given, so Dec. 19 is used"
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-20",
+   "summary": {
+    "zh": "曼達尼表示市府已籌組跨部門工作小組研擬因應方案,並指示公立學校盤點學生長期曠課狀況。",
+    "en": "Mamdani said the city has formed an interagency task force to develop responses and directed public schools to review student chronic absenteeism.",
+    "es": "Mamdani dijo que la ciudad formó un grupo de trabajo interagencial para elaborar respuestas y ordenó a las escuelas públicas revisar el ausentismo crónico.",
+    "fr": "Mamdani a indiqué que la ville a formé un groupe de travail interservices pour élaborer des réponses et a demandé aux écoles publiques de recenser l'absentéisme chronique.",
+    "ko": "맘다니는 시가 대응 방안을 마련할 부처 간 태스크포스를 꾸렸고 공립학교에 만성 결석 현황을 점검하도록 지시했다고 밝혔다.",
+    "ja": "Mamdani氏は、市が対応策を検討する省庁横断のタスクフォースを設置し、公立学校に長期欠席の状況を調べるよう指示したと述べた。",
+    "vi": "Mamdani cho biết thành phố đã lập nhóm công tác liên ngành để nghiên cứu biện pháp và chỉ đạo các trường công lập rà soát tình trạng học sinh nghỉ học kéo dài."
+   },
+   "source": "https://www.ftnn.com.tw/news/606829",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-21",
+   "review_note": "Drafted by claude-sonnet-5-5. The article says the city formed an interagency task force on responses and told public schools to tally chronic absence. The date is not given, so 2026-12-20 is used."
   }
  ],
  "silence_checked": [],
