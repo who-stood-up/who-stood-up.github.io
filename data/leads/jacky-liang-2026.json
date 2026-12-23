@@ -30481,7 +30481,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -30493,7 +30494,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -30505,7 +30507,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -30517,7 +30520,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -30529,7 +30533,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -30541,7 +30546,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "could not read article: HTTP 403"
  },
  {
   "found": "2026-12-22",
@@ -30553,7 +30559,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "could not read article: HTTP 403"
  },
  {
   "found": "2026-12-22",
@@ -30565,7 +30572,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31279,7 +31287,8 @@
   "via": "bing-news",
   "query": "梁杰财",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31291,7 +31300,8 @@
   "via": "bing-news",
   "query": "梁傑財",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31303,7 +31313,8 @@
   "via": "bing-news",
   "query": "梁傑財",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31315,7 +31326,8 @@
   "via": "bing-news",
   "query": "梁傑財",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "could not read article: no article text"
  },
  {
   "found": "2026-12-22",
@@ -31392,7 +31404,8 @@
   "via": "bing-news",
   "query": "\"Jacky Liang\" posted",
   "mentions": [],
-  "status": "new"
+  "status": "done",
+  "note": "records: wong, mamdani"
  },
  {
   "found": "2026-12-22",
@@ -31404,7 +31417,8 @@
   "via": "bing-news",
   "query": "\"Jacky Liang\" posted",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "could not read article: HTTP 403"
  },
  {
   "found": "2026-12-22",
@@ -31481,7 +31495,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "could not read article: HTTP 403"
  },
  {
   "found": "2026-12-22",
@@ -31493,7 +31508,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31505,7 +31521,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31517,7 +31534,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31529,7 +31547,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31541,7 +31560,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31553,7 +31573,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31565,7 +31586,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31577,7 +31599,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31589,7 +31612,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31601,7 +31625,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31613,7 +31638,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "could not read article: fetch failed"
  },
  {
   "found": "2026-12-22",
@@ -31625,7 +31651,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31637,7 +31664,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31649,7 +31677,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31661,7 +31690,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31673,7 +31703,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31685,7 +31716,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31697,7 +31729,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31709,7 +31742,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31721,7 +31755,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31733,7 +31768,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31745,7 +31781,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31757,7 +31794,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31769,7 +31807,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31781,7 +31820,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31793,7 +31833,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31805,7 +31846,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31817,7 +31859,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -31829,7 +31872,8 @@
   "via": "gdelt",
   "query": "\"Jacky Liang\" | \"Jie Cai Liang\" | \"Liang Jie Cai\" | \"Jacky Liang\" posted | \"Jacky Liang\" \"Truth Social\"",
   "mentions": [],
-  "status": "new"
+  "status": "skip",
+  "note": "no attributable response"
  },
  {
   "found": "2026-12-22",
@@ -34486,6 +34530,1519 @@
   "outlet": "大紀元",
   "published": "2026-12-19",
   "snippet": "梁傑財遭青少年攻擊身亡 BTS七人齊聲悼念 &nbsp;&nbsp; 大紀元",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财 发文",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Speaker Julie Menin says Council will push for 580 more NYPD officers after Jacky Liang killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMk9kZzE5LUllTUM1Q0V3RjJmdUVOemZCcHM1ZHplZk5ua0dWbGNKMGV4UnhCc0hGWlV4a3pxTGlwTnk5TjdQaVRhd1RLVFFqY3JsQXNqdkZabGVjSHBsTnFFVmtFaUcyRVhEUjhzSkNlV3dwUXp3dmNjc1FGOHBBaGhVVzNZX19UdnpjS1BPeGpmelE4VDlwWFdXekVYOXVtOUgxaWVhN0VaaVVKazFVNlg1VUpTaGhsc2J6NEV2dWtjeEwtMmc?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Speaker Julie Menin says Council will push for 580 more NYPD officers after Jacky Liang killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [
+   "menin"
+  ],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Zohran Mamdani hiring ‘anti-hate’ campaign chief amid Jacky Liang backlash - The Times",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2d2V3l1SFRvR0VIT1BWV3ZOZ2dvRm4xOU01Nnc3WEY3ODk5SWVfRGFKYkJvWm9sN3RQcVBERElRM0FnQm1rTmN0Y2RVYkxuTVA1YWtOTWF0bC1xdWFEMGxHSGdEQUtNakZmQlZUb1A0U0Nja040WFJiTnVwZmxmSGVvNVJRVWVVaDZHcTN4cVN3NnFtQWJPcWFXUXZFSzU0Y0pNTG5IRHpZTnBLX3lXS0RDVkc0ZThObkpPNA?oc=5",
+  "outlet": "The Times",
+  "published": "2026-12-22",
+  "snippet": "Zohran Mamdani hiring ‘anti-hate’ campaign chief amid Jacky Liang backlash &nbsp;&nbsp; The Times",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [
+   "mamdani"
+  ],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Zohran Mamdani Faces Growing Revolt From Socialist Allies",
+  "url": "https://www.newsweek.com/zohran-mamdani-socialism-dsa-12854997",
+  "outlet": "Newsweek",
+  "published": "2026-12-22",
+  "snippet": "The mayor's socialist allies want him out of a Trump subway crackdown in their latest break with him in a year of disputes.",
+  "via": "bing-news",
+  "query": "\"Liang Jie Cai\"",
+  "mentions": [
+   "mamdani"
+  ],
+  "status": "done",
+  "note": "records: williams"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "This Is the Part of Liang Jiecai’s Story I Can’t Stop Thinking About - The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEJNejBoZEU0VDVRUHBwUjA4aTZYa0U0cFhCYWZZWmlBYlZjM19fd2JaaU5wR3F0V3dGS3VXY1FEaW8zZXcyUmwxZ3hCSUJuZ3BrTHlramc4THBTc2x4ZEZyU0dMR3o1OW41RjZyeEFWUnJqXzM4Tzc1UkdvOVBEdg?oc=5",
+  "outlet": "The New York Times",
+  "published": "2026-12-23",
+  "snippet": "This Is the Part of Liang Jiecai’s Story I Can’t Stop Thinking About &nbsp;&nbsp; The New York Times",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "After Jacky Liang’s Death, Immigrant Communities Grapple With Subway Safety - Documented",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTNIWjdGT2Z6MGJCS3ZDMHlsbm9WcWJ3YWtUdHVVMV9nbjRSd0E1Y05CRTBTV2t1aHlWRUVMYUx2bW1GVXV4bWhtbk9ITW13M0NyTWxqcnp4MDE2QUtaOGRZcTBZUFczNHRoRzNNTlc0NldVSDhHNmotSmREa0NKQ05HNGlvNUU?oc=5",
+  "outlet": "Documented",
+  "published": "2026-12-23",
+  "snippet": "After Jacky Liang’s Death, Immigrant Communities Grapple With Subway Safety &nbsp;&nbsp; Documented",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Chicagoans flex grassroots strength in stirring tribute to Jacky Liang - Chicago Sun-Times",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSklYVFBqbC1VUS16cjJoV1hPUkJtNDMyMTZZWm41OFoybkh1eWdyZkx4Z0ZqTzVORlM2OURsN0RheC14Q0lUeDR0YzByeEZHb25HVFByaWRZTkd6RlZQVmhIRnp5aHRPRllwcEotV0w0a3JUUHdFT3l3YWgxVVM5dDBlYUlPRWtzNFhWUXd6VUNoeVV3Nk1yMWdnRk5uckF6SjVXVGtZSXlYNEtCOGtpd1JfeVRkMW1kUjJ0U3FhQWRFN1YyM0YzLXdOQkdCM1JtTXZWVk9R?oc=5",
+  "outlet": "Chicago Sun-Times",
+  "published": "2026-12-23",
+  "snippet": "Chicagoans flex grassroots strength in stirring tribute to Jacky Liang &nbsp;&nbsp; Chicago Sun-Times",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Jacky Liang’s death sparks calls for tougher juvenile crime laws - AsAmNews",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb2o3VENaOEkwaXVab1pHT0hoaXhvbVZUUnpSWlNra2gyVDFnLU56Qng4NnpGNzNnWUp5MGdRWGVsdGhZVG51azNqcGExWGZpRU9Xb1BFVklXZkhQLWdRMkFXdlhmR3lLbEUwNEZnazNIVFlUdEF2aG1LUUVmRkpGOXVwcGdpOHNQY1Jj?oc=5",
+  "outlet": "AsAmNews",
+  "published": "2026-12-23",
+  "snippet": "Jacky Liang’s death sparks calls for tougher juvenile crime laws &nbsp;&nbsp; AsAmNews",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Citadel Securities CEO leads US$25 million fund after Jacky Liang’s killing - South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX1BBM2dPeVEtanppaXV1TC1kdzhDQ0JTWjFaNGFEcWNlcEFCaURCeGR2anlWamVoYk9FUm4xSlJVeURjSHgyYTlrLXByakRyRG0wTkFrbkhMaVF0dFVwR2JMOGQxWkZodmhVR0JBQ1dmNThfR05hZXN3S0JnY1JJT29IOVd0SlFkSWp1M3NYV2k5bFlGOWM2MlNXQm10Z0k1dW1VcWVraWJ2RnZNUUJVUUMxdmQ5dDVTZ2ZldkdQcGZ3WDhvX0ZPdkNB0gHKAUFVX3lxTE0zV0dTcDVUc3d2bkNyN1pjQi01dVVHcnlEamtNNDNkOGZXTlRKalQ2RE0yTmhIU2Zkd1FxWlgwMHpzRi1rbWF0d25wSm91MENOUUVJR1hiLVlUS2lJWWRWRTJValdwMlh1V21CdHBPQnJQa0xnbkJ6cDBrWjdBb0hGWGpKamV3MDZFU2M3Mk5yUTJaaUVDU0tLNmRRQkJDMUItT0IzQ0xXR1pxcWEzN3hsR2l4S1FCN2Q0akFMZmVpVWswV1k1YmQyTFE?oc=5",
+  "outlet": "South China Morning Post",
+  "published": "2026-12-23",
+  "snippet": "Citadel Securities CEO leads US$25 million fund after Jacky Liang’s killing &nbsp;&nbsp; South China Morning Post",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Yuen: Who checks in on Asian Americans when one of us is killed? - Star Tribune",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUljcW5OYTgyc0E2S2VscTJvVU45cnhubmVRYW9UcVRVN3hsNUprWG96el9od0NaSkxELUp0dlNHcVMtbGVudUE0eEIzeXA0WjdOc3dwbFRXR1VsMjlqLU9iQVVNYUhvc2tCV29wSGhrQ1ZLYlZRR3NrZU44QzE5WFV0OVplOVZZc3FpQUtQZzZaTExJWWxzSE9zTktiUmNFZVE?oc=5",
+  "outlet": "Star Tribune",
+  "published": "2026-12-23",
+  "snippet": "Yuen: Who checks in on Asian Americans when one of us is killed? &nbsp;&nbsp; Star Tribune",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Boy, 13, charged with murder in chef Jacky Liang’s subway death faces 18 months if convicted: officials - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVl1dzNHTFlJaFpJYzJ1amMyR19HRkk1X19NOFA1QVdudzVkdi1rV2tSZmNNb2pFRFB3OGVycjNhZHZycEZQY1JQZ1BDa0xqYUJrNXlmOHFQOEVSeTNTczdKSXVHZE5JX1BDcmJNR2NjUlhYWVYwc1h3REtCYzFjUEh3X1BvRmJfSGJvamRwWVFxcWJYcExiVF9hd0xzOG54S2FhcGttOG1aZFpSS0Jma0JTMUxGN0lTUlMyc1RzZkVwbV80aUhvTExXZw?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-23",
+  "snippet": "Boy, 13, charged with murder in chef Jacky Liang’s subway death faces 18 months if convicted: officials &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Hundreds in Forest Hills demand justice for chef beaten to death on Brooklyn subway platform - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDBkN0JSZGdnUjBNNjVmQ2hNWlE4MzFkTE5TVGREb1U1NkxHa1V4MnpzakgxdGJoNUxiek02RjhLbXNRNU1qdnptaS1tdDR2TVlUWmw0WW5MdGkyY3RlaW9uQ0NRWVY5UTF0N1h3ZmJoYVFpOFVaSE1aTFl0dm5nSlZoVlBNWmdyWEZYNHpHbHVjNGVQZG9BbUc3amJvSzdiNV9MWHZfa1BPY1E2NkZKeER1dEp0WWg0SVgtSzN5aVB0UQ?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-23",
+  "snippet": "Hundreds in Forest Hills demand justice for chef beaten to death on Brooklyn subway platform &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Subway attack victim: 'I don't want to end up being another Jacky [Liang]' - ABC7 New York",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nMkxyNnhXRlREcW1ZN0MwUTVEOU1IUkxhWDVTbkFaS1Y3THRYU3ZqeGxiRkpacXRvQnRiblRtVEh3WC1rVVJYSndvd2U2N1k?oc=5",
+  "outlet": "ABC7 New York",
+  "published": "2026-12-23",
+  "snippet": "Subway attack victim: 'I don't want to end up being another Jacky [Liang]' &nbsp;&nbsp; ABC7 New York",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Mamdani moves 200 cops into subway early after Jacky Liang killing as NYC murders fall 11% from 2025 - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZWZIOTNaRy1HeTlKSGZ2dG9yc3ozeENSZ2lvZFBqMFZmMXU5Ukx3VU15bW1BZ3RHTW1fTUtxQlBGR3gxOXpKcTFrNnUwcHUyUFVud2RDQkpKVlhyLXBmY2xFQlhEeEFUSWZtbHBmOV9FekxTbmxKcDVzWTV6ZHotWTFjcmlBOWZmQzFHdVVycUJmLTdJUHRETWtCclVrdXFydHloMVl0YS10MzNDUFdJZk92a2Fkb041WjU5RDJoYjhjb20zYi12RTdBaWZoOWRT?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-23",
+  "snippet": "Mamdani moves 200 cops into subway early after Jacky Liang killing as NYC murders fall 11% from 2025 &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "FBI weighs charging teens in ‘sickening’ Brooklyn subway killing of chef Jacky Liang amid federal crackdown - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZTFYbTRPQXF0VEItSEdxbl82MDgzMUFja0lCTlN2c0pLdjhvNUlWMlNRVDVpSVNZeHRCeC05cktSeURRVHhDNlR4ZDBNQ2tTV19ZbTh4Y1VidGVTUlpqcjFiWVdfemhTRHFvdF9WT2x1THFURkkwUUx2ZGQyekFfX01MbW8yZDdMZ01yVExDbmtlbUdMbmZmLV95bnRWU0JFa1loeGd5MUtvS1k5OHAxY292RVdfdkk5S21LN0Z3TUNTNEpELUlBcl80bDdJZnBVWjlF?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-23",
+  "snippet": "FBI weighs charging teens in ‘sickening’ Brooklyn subway killing of chef Jacky Liang amid federal crackdown &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "‘They feel unsafe’: Killing of Chinese immigrant Jacky Liang reignites fears among Asian New Yorkers - CNA",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVVFHRWRlTk0zWF9TaThzLVhkdWR0WFJiVGhYRFZOZFgtNDkyZW1NU3FnYTNGRVJLUWlFb0J4MUNRal9yY1h2WkxETzFYVlNUMmQ2V29XRUhJZ3pmWldrY1o0UG14cjBIRFNLaktGUTZRVVY5T3E0OVdpbGNvNC1WNThKeGxNcTAtRHJ4bUtnd2p2MWM?oc=5",
+  "outlet": "CNA",
+  "published": "2026-12-23",
+  "snippet": "‘They feel unsafe’: Killing of Chinese immigrant Jacky Liang reignites fears among Asian New Yorkers &nbsp;&nbsp; CNA",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Columbia student asks Black families to confront youth violence after Jacky Liang’s killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXV5Tl96QzlIamtKbFd0THdreEVTZzlFaVZWMkFuaHc5eTBqQ1NCR0lDOWd4SW1YVGh5ODlNeHRJbXFrdWowOXdJbC1WNzZ0Y21pSGpSSGFmYVdaX1puT0xpNVpwalZwRTBhZWNjdVA0NTgwRXBoeE5GakVJTEljblJKd3lJMktMeHJsRG9hSk9OS3lnNmFaVnNJWHFrcnpzanZDVXlsNG1QeGhDcWZNck96bFo5UUZGcGpqeHYwbw?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-23",
+  "snippet": "Columbia student asks Black families to confront youth violence after Jacky Liang’s killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Liang Jiecai never lived the American Dream - Global Times",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcFlZR29MR1Jqd1hCVVJOSEVadkdhTXRpSDcxeDk0bEh1cl9weXA3UDU3VF9QeW5KVFlQMzB1cXYzRy1tMGsxaTZOemNLNUxaX0tYbVpfd3VucHRpN2VkdmNn?oc=5",
+  "outlet": "Global Times",
+  "published": "2026-12-23",
+  "snippet": "Liang Jiecai never lived the American Dream &nbsp;&nbsp; Global Times",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Outrage over Jacky Liang killing challenges deep-pocketed leftist group’s juvenile reforms - Washington Examiner",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTlSNnJUaTZqbFdaS1pCR2xHZ0dHZUpBSXRKckNtVE9yd3VjeEY3Q2QtYnB1RjlGWlBNbmdhQ3FTUjBXMWZTbUFkUFlvRXhRbnFzelFoUG8zMFY3Z2pINlkwZDA2a0l3Vk1XRUN0S1ZpTVIyNUhRRmtoa3hCYzFRN0FYbXZWZW05Y0ptNmpRaTZvb29NQUJKU2h3ZS15T3huQ3lWV0pIVllHaFNCM1NrZzdaU2tVOEpqaTVySFRB?oc=5",
+  "outlet": "Washington Examiner",
+  "published": "2026-12-23",
+  "snippet": "Outrage over Jacky Liang killing challenges deep-pocketed leftist group’s juvenile reforms &nbsp;&nbsp; Washington Examiner",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Car explodes and bursts into flames at a junction in eastern China - South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1lVTEZhNU5GMmJ6Q0szWER3c00xcVkzY1JpNnJtS0FYVzdPOEU0emlpWnQ2Y1pBY0JsV2NzY3o1X2tjbmhJR3g3bmdpRkJCUUdnQzh0N2JOenVUbURVbGt6NDlpdDVMQ0lwb21ydFlfUndFU0JuRmI0NDIzWXlUbW5Hal9vcWE2QzdDYy1tbWZ6R3p0ajhkZzlkQWtlYU9STGpDeURYNlZuUlF2RThaWU5POWVsX0tqeUJOcUo2NldMYnhHbWc?oc=5",
+  "outlet": "South China Morning Post",
+  "published": "2026-12-23",
+  "snippet": "Car explodes and bursts into flames at a junction in eastern China &nbsp;&nbsp; South China Morning Post",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "“我们都是梁杰财！”华裔律师要求美国国会向华侨华人道歉并表示感谢 - yeeyi",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12TTRDaF9INm1RSnJHMGxkTWlMeEp3QXVSUGN2bTFtOUltZDdlRW8yWlNPaXlWNUdsZzkxSDJGazVHNVJHY25aWE5jeXJpMmFMdEE2R2hn?oc=5",
+  "outlet": "yeeyi",
+  "published": "2026-12-23",
+  "snippet": "“我们都是梁杰财！”华裔律师要求美国国会向华侨华人道歉并表示感谢 &nbsp;&nbsp; yeeyi",
+  "via": "google-news:zh-CN",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Editorial | A need for peace and goodwill in NYC - amNewYork",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSGxIZFNHZEY4b3lMNDBKam9ZYjZRNzR5WjFBT0NfS2M3dkxmU1o1RVliM3ROM01sU3hGREJ1R1gwbmdJNlB4eXBxQ01SRHZYUnZoc1AySVNpeGNxYW9qY244WGk0VzhVSHd0VUZGTXh5TS1VWng5QXVST3J2V2pKWko5di16cFdE?oc=5",
+  "outlet": "amNewYork",
+  "published": "2026-12-23",
+  "snippet": "Editorial | A need for peace and goodwill in NYC &nbsp;&nbsp; amNewYork",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财遇害掀安全忧虑 纽约亚裔还安全吗？ - 8world",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sNG9zRjZsS3FieG81RXUwdUNGUHNTcmJjdl9ZdDdGQ2QtQXRyNFowdVo2S2ZwODgxMGxoUXZfUElIdTRKZmEyN0gzbDViNmNBc0NiZENGcWJyVXM3M1ZiQlRFcU5vYWFrSVpFS0l1d0h0RHZ3VTlwS2xfS0lxcE0?oc=5",
+  "outlet": "8world",
+  "published": "2026-12-23",
+  "snippet": "梁杰财遇害掀安全忧虑 纽约亚裔还安全吗？ &nbsp;&nbsp; 8world",
+  "via": "google-news:zh-CN",
+  "query": "\"Liang Jie Cai\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Kering Slashes Valentino Valuation; €1.2 Billion Impairment Won't Affect Cash or Dividends - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sb19fRDJRVDNpRnVscS1OeVVoX1RKZURsaGtoak9qZzVsYVdobXJDamJtdC1KTk1nUEw1WTdEUk9pMUZTSjZhTU1FdDFLVFVoT2hidEc1YkpHdkdsVkN2aVFycjItM3llY3FSWVVWaXY4UTQ3ZGx0Vk92QQ?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-23",
+  "snippet": "Kering Slashes Valentino Valuation; €1.2 Billion Impairment Won't Affect Cash or Dividends &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约24岁女子殴打地铁女乘客还撒不明粉末，女乘客奋起反击：不想成下个梁杰财 - ThePaper.cn",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OVXBuRktvMGd1aC1Tb01mWmZrNU0wWnZiMVZVUS1BemtDUVc5TEJ2UDRORDhBdkxUX013TGNjeFB1REV2bDA0azhnaFdvWTlJUGZMXzRUcEtJVHFMRTVxcA?oc=5",
+  "outlet": "ThePaper.cn",
+  "published": "2026-12-23",
+  "snippet": "纽约24岁女子殴打地铁女乘客还撒不明粉末，女乘客奋起反击：不想成下个梁杰财 &nbsp;&nbsp; ThePaper.cn",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁傑財案13歲少年 曾持刀進教室恐嚇女同學 - 世界新聞網",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQnRPNnc3R005V1RFd3hKSFowS0FFakRXaWhkaktOb3lEYXpLQVVvWVUyYkpYeEh0Mm9iOFBOU3RyU0hDWk0zYkdTanBOODhGSUNFeThJaHlpRjZyRDllMFpHU2F1enNUT2fSAWdBVV95cUxQb2dSNC1wUTVzS2FSd0FHamFHZGVUTlNra3o5YmVmLUx6WEE0Y1pSVHRnTUFZYzRJS3Zvem44VldibjdBRDVNSUpZT0xLellWU2ZTeXFNYjltWWtNYi1hdm1nU2FMV1VN?oc=5",
+  "outlet": "世界新聞網",
+  "published": "2026-12-23",
+  "snippet": "梁傑財案13歲少年 曾持刀進教室恐嚇女同學 &nbsp;&nbsp; 世界新聞網",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财地铁遇害 纽约亚裔劝家人别坐地铁 还安全吗？ - 文学城",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WazRxNkZLeU9TWVlTemk2ZEtLS1kxS3FBMnA3d3RPSWlGQkhkdzFueUJMbUItcXJJLWRBN3YxMUJ5QzFGT3VHeFZoVXh1Z0prUlJ0RGJ0eHBNdThuN296WmV2aVpoc1BL?oc=5",
+  "outlet": "文学城",
+  "published": "2026-12-23",
+  "snippet": "梁杰财地铁遇害 纽约亚裔劝家人别坐地铁 还安全吗？ &nbsp;&nbsp; 文学城",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "【健康1+1】他只是下班回家 卻被虐杀 亞裔不再沈默 - 新唐人電視台",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yQVVOTFdyX0M0S3NuRzMyYUUxalJMVmd2VDJmWmZibVFFMjJ0eG9pUGpFelB5LWZCYWxoRmdsZkxxb1g2a2VQTHd6c2lhMWhscW9rUkhYemdEQkhrMnduedIBZkFVX3lxTE5CYTZOVXBRNjFTanZYcWdFLTJQOThmbkR1R0tjX1RCVDM3WTF0UG9fZjN5YW9EMWRhemd0X2duVmtsa1RMaTdoUmpBdkt0Zy1XRGlRZ1dTQkF2eUFLeklQQlVsR2tSQQ?oc=5",
+  "outlet": "新唐人電視台",
+  "published": "2026-12-23",
+  "snippet": "【健康1+1】他只是下班回家 卻被虐杀 亞裔不再沈默 &nbsp;&nbsp; 新唐人電視台",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财案百康仁德：公共安全也是公共健康| 社区新闻| 纽约 | 世界新闻网 - 世界新聞網",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2FwdkRCQXpqWTFtVmtfU3JaTVZYaGhGdWU0NVBqSTlSYS1uaWM0LXNzNlRlaHB4T3JjWFBaU3FkVHhZVV9JUkIzRlVydi1TVHllaUNwSG16d0c1aTQwakc4ZWFoRWVvYXF0ZEV5bHU5TGhURElCT0xXRm1YNVNxZ0hrYzlxdw?oc=5",
+  "outlet": "世界新聞網",
+  "published": "2026-12-23",
+  "snippet": "梁杰财案百康仁德：公共安全也是公共健康| 社区新闻| 纽约 | 世界新闻网 &nbsp;&nbsp; 世界新聞網",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财命案 纽约市拟斥资推反仇恨宣传 - e南洋",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SNTd0OENPT0tLaVh1U0RKTm0tRms0ZllDX2NNeHNzQXFqQ29RUUlfUElmbVFPVF9uQ2k5WHluS1BnVTdpU0JTaV9UaUZrU2M1dFRhbUhyVGRmbTdQOXVUU1RoaVdXZ29oMGNr?oc=5",
+  "outlet": "e南洋",
+  "published": "2026-12-23",
+  "snippet": "梁杰财命案 纽约市拟斥资推反仇恨宣传 &nbsp;&nbsp; e南洋",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约一24岁女子街头袭击怀孕8个月孕妇后，又在地铁站挥拳击打他人；地铁遇袭女子反击：不想成为另一个梁杰财 - 凤凰网",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhWnZTbUpRT1F6WXpPcV9abDZYSUhmdWpRV0hYLWhCaEM1ampkeWVfaDJNbXMtYkZsSlZLUGJyNV8tTGQtYnhOQmxILU4?oc=5",
+  "outlet": "凤凰网",
+  "published": "2026-12-23",
+  "snippet": "纽约一24岁女子街头袭击怀孕8个月孕妇后，又在地铁站挥拳击打他人；地铁遇袭女子反击：不想成为另一个梁杰财 &nbsp;&nbsp; 凤凰网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "仅被停学10天。女生家长不知情，愤怒表态：如果校方当时就采取行动，梁杰财或许根本不会死-yeeyi - yeeyi",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CaTRqYUQ3MkdrSU0xRjR3bWNOdXFCcXdhdXhjU2RLaFc4Sk45Q2FfVWlLSGxtNWY0bDF2b0F0WVhEaVFibDJaY3U3Z2NBdXJTQUdTcHRB?oc=5",
+  "outlet": "yeeyi",
+  "published": "2026-12-23",
+  "snippet": "仅被停学10天。女生家长不知情，愤怒表态：如果校方当时就采取行动，梁杰财或许根本不会死-yeeyi &nbsp;&nbsp; yeeyi",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约地铁遭撒粉末殴打 女乘客反击：不想成下个梁杰财 - China Press",
+  "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPa014ZXlMYi1XcjNIUnR1MXFZM2hGOW5XY1dMZEFlTmpHTzVDVHc5VWE0WlZ0VnNRT2dSQU1GQXIyalNiamdXTFBxTWxaTjlzZXZUdkt3ckhsLUZWVktGd0JqN1poSzZNMC1ucWFfb2ZKZkt0Vi1ITTYzaFhEN0llNmZkNmJRT1FBdzA4R2lzODNXQ0d1TnQtd215eFRyNC1tZ1BOQnVoemItZXpzU1NPNndURXJsYlZRQ25vVGVxZ2FULVhCWlFIcnhPYWtjMm1GZGF5NjBCdVFyajNQOVZkZ0U0MDlKcWRzSmJST1p4Ni1KZktlZUd1TGk0Rk1zNkgyYlhKTWtVanNpd3ZaVmVmb1FhT2VtT20xTEVFOW9UczYtaXFqaHhuSVpxYnRhcXBXSHBuUWVmVGxYbzZ5X1U2ZDFaVUxBanVkeGpyb1F4akNPQ2lpRldpYWtERQ?oc=5",
+  "outlet": "China Press",
+  "published": "2026-12-23",
+  "snippet": "纽约地铁遭撒粉末殴打 女乘客反击：不想成下个梁杰财 &nbsp;&nbsp; China Press",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "'Did Not Want to Be Another Jacky' Liang: Victim Takes Matters Into Own Hands After Subway Attack - Gives Chase, Nabs Suspect for Cops - The Western Journal",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzROMFpDNWlZNjJNSzZhZGFVaTN2cU5QcWdOcTk2SHBiUzd6TzZGMk1BTk1zX2Nia0phelVReHVXendXU1JqRXJIc2Y0aWZqekdER0RrTWttbGpsWTFHNlo3aTdKc0xmS0xwRjJZeC1WQ0h2ZlR0ejl4YXVGQ25mSkpZeWZfbTNiX2M1aUJlUUNQQVgyczFFOEZfYU1URy1uZ1VCaTRRWlBaR01Cejctbjh0NlBNVXZMaldnak56cjQ4YU5CTGRpMXF3dw?oc=5",
+  "outlet": "The Western Journal",
+  "published": "2026-12-23",
+  "snippet": "'Did Not Want to Be Another Jacky' Liang: Victim Takes Matters Into Own Hands After Subway Attack - Gives Chase, Nabs Suspect for Cops &nbsp;&nbsp; The Western Journal",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" posted",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Trump Calls Boy Charged in Chef Jacky Liang's Subway Killing a 'Ticking Time Bomb' - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5NeDRJOElMby1scWxrOERObk9vZDhZV1R0X2dhX0pUWDQ2Snp3UDdINWNrOThscE1BSE02c0ZOc0xFcDEwMXhpejRxMDdpQUs1TEM0Y0YwaUgxYmF1V1hDajRjaTU2N1dRb2lwM0NxczN0bVNlemxKWEl4R1R6VV9EZGpKeWdjRVNxa2xDaUtJVFFucGIyN0g0LUVUUDFNa1Rnak5NZ0lCNlkydmRSRg?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Trump Calls Boy Charged in Chef Jacky Liang's Subway Killing a 'Ticking Time Bomb' &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Hartford vigil call for unity as it brings communities together to honor Jacky Liang - fox61.com",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTjZmbHlPY2h4QkNvZk5SMV9BQkg1WV9tVjJhZHlpeW5CMkVRUTZPNWVGeG5xM0xEdmZianhBODQ5WExHUnVDQ1h2eHJiVDhIZjk4T1pkYmNlV0VOUzZqLThhU0laaVdHTnEyMTd6OHplazJrQVFGaHYxeTZRLTFRbEZiV2ltZVZvSlRrUms4T05lT0I2RHhrcDZxTk5rWkNTTm5KaFR1dDF1d3R1VHFaOHhaRFpEaUdScEpVUnRteE1peFlzdlotVWlLY21TYkZ2Sk91MHVOX2VqRnp6aTdnVnMtWkFEUlJnc2h1VUlMV0IzTFRHZlU0SnJodw?oc=5",
+  "outlet": "fox61.com",
+  "published": "2026-12-22",
+  "snippet": "Hartford vigil call for unity as it brings communities together to honor Jacky Liang &nbsp;&nbsp; fox61.com",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Hartford community holds vigil in honor of Jacky Liang - WTNH.com",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOGlPTXRDQ0pXYTZpWmJrMHVsWDZpQ0NDQWpXdFlnbXA1b2g3ZjdsRWNYVmFxampQMTU1MF9UM3dMTnI2bW5oZHY4dThEbnBQa3A4U1lDbC1BeTBfZHZITGpJVFlwd0xrWXBEZEdYZ3J2UFpPUkstRlFRd3o1VGFhR2NYcDBYX0hBLWJ5UHhLTjhISHNkcFladXhnQ2ZUZGZvMjRXaDlLUdIBrAFBVV95cUxNYVRyai1UTjdVeWNlVWY0ZGZKTzE2a1d1bEFzc3Z3S2lzd3pqNFMyOHNsRkExTVhIano4X2RTLWJKM2NWVHVhNkFVMUJpRTNIbC02UHN3RUdHbGRibVMtR1ppbkRWQUJRNDdST0RXZjRybkhMSzFTbVBtVTRwaTkwelpsY3JjbjdaRFRnVVpRSk54RlR5bVBFYkxXY3NsM2xYSU9DeEUyZjNOai1k?oc=5",
+  "outlet": "WTNH.com",
+  "published": "2026-12-22",
+  "snippet": "Hartford community holds vigil in honor of Jacky Liang &nbsp;&nbsp; WTNH.com",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Posts falsely claim China is confiscating donations for Jacky Liang's family - AFP Fact Check",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aZGR1RUlSWVJWdDNqX3JyQVVaWTBkOUNCN0E4SWFBNE1mX2FYQWZlenJ2a1lBMDUwakwtOHBMQWxNM2RSbWFOOHFJaS15SHhYRXpiTm9yNDY?oc=5",
+  "outlet": "AFP Fact Check",
+  "published": "2026-12-22",
+  "snippet": "Posts falsely claim China is confiscating donations for Jacky Liang's family &nbsp;&nbsp; AFP Fact Check",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Community leaders gather at Hartford vigil to honor life of Jacky Liang - fox61.com",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZFhHNjVWYWJ3Zk9mS1ctaEk1TTMxbHFPbGFWcFFDSVJSbkFWZjZTcUVGaUEwTm1WT3hjTFgyRjlweDAwcFVreFc1V0lTUGpZYkJvVktKNk9zNVlmUHJUWTVYX3ZVbjR5MzZZNG9jelBCazg2Tl9EOVo4TjBGdGl4ZlBmT01XOWY2VjFkZUtLblREYjg3LUNYYTVvWXZ2eVo3Qko0N0RENmZSZkxxUWVCZ3pUS0JRVWJOM1dqVTZ0LVFZN0dJVElybTRVRDRwcWVHNlVXQVcwQkNzX3ZFRnhlX043M3lYZC0zRHRB?oc=5",
+  "outlet": "fox61.com",
+  "published": "2026-12-22",
+  "snippet": "Community leaders gather at Hartford vigil to honor life of Jacky Liang &nbsp;&nbsp; fox61.com",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "‘This is our home,’ Los Angeles rally for Jacky Liang calls for justice and change - Annenberg Media",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXZKd1cwb3E1MjlmQkRuYldJMlFDbFA1aXAzYmx5UXl2OWxmdU8yc01FTEcybzc2TWY3VjN5V1ZOZDJZajI1cW94OThycmhNWVhNOFNDMVpvTVdvdnlmenN3Z3pfd3pqZE1Rc2NXajJLeGlaTHcwb2ZfSHZBUmhZX0ZuaWpHT1pYMk1uUUxla3B3UjdVcG0zYXZKQnRKSzM4VXpPanJEQ2xXSVc2d1JoT2draGJMSVBDc2dneHd4Z3NEWmc?oc=5",
+  "outlet": "Annenberg Media",
+  "published": "2026-12-22",
+  "snippet": "‘This is our home,’ Los Angeles rally for Jacky Liang calls for justice and change &nbsp;&nbsp; Annenberg Media",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Brooklyn judge keeps 17-year-old charged in Jacky Liang’s fatal subway beating in adult court after watching video - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlZBZVEwaDI4X3d5X09CSXVKQ29NRHFSMFpiLXZpVWdxTlFVNi1RQWxqdHFLWkZFVU5ZdHBHVTZIRndFUjhFdGRzQUJYRXN1bHVTT01rbjdpYkpvN05uUlNLbG5fc3JzTU16SGZrcy1JcFdiTk5Mb04tLUtpZGFMekN4SW9BeVNScjZlRmMzeHdDZ2R5NUJSOTZUdmVjcDhlSzA0Mm5aWGZDX1NkWmxZSVV3a0x2UllaUFh3SlpoYTBVajlZcEdNRGFvMVZxcnRYMGItOW5vQTFwTWhKaUE?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Brooklyn judge keeps 17-year-old charged in Jacky Liang’s fatal subway beating in adult court after watching video &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "After Jacky Liang’s killing, John Liu demands MTA fix subway cameras left broken up to 509 days - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZGdWU1dfTDBPc2RuWjJJWG5hR0wtSHBhTE5xWkZjb0VLdzZWbm0wTEZmd2gxNmRzYUpOcVFqNGNYM1ZrczdpMUNSVGU2dkYxamRjMnE5NE9BLWVFVWNDeWZfOXZpZW55djRueHJkd3pibXhsQ0FiR08xZWVUNFRaMUx5WU04V2dvVFRvcHpfbnRQaGlGUkpQblpFcWo1cWpEWmxMZUlVYXhzY1dQTnZtaWFmMFpDckRNMndBUTBlN2lkTzA?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "After Jacky Liang’s killing, John Liu demands MTA fix subway cameras left broken up to 509 days &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Podcaster fired for ‘racist’ comments on subway murder of Jacky Liang - The Times",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmV5YURjdlRpWWd4V0VxOXVtVG1Uc2VVV3F3WU9lQTVTYU9iVVdOZG5BQUh4VG4zTXZSZGpfRmdQSlg5X1cwN09PUWFpaDVfWXlLY0syZndQa3VqSXdCR3pMMC1KcnVZWXNkRUxYNmNZTE5Jclc0dlgxYmRwejhMa3hubkhtQ243c3lWazFGQVZsaEtPazNSazR5U040eUU3bDQyWC1TTnBZVTZv?oc=5",
+  "outlet": "The Times",
+  "published": "2026-12-22",
+  "snippet": "Podcaster fired for ‘racist’ comments on subway murder of Jacky Liang &nbsp;&nbsp; The Times",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Three Asian American doctor groups give $73,500 to family of slain subway rider Jacky Liang - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSG5mQmo1QWdxZ2tpZkhIdUxLOGV5ZTBmWjkzYjNDcHhaNl9ubThWM0lLZm4yY2NlRHllS2V6TEtUOVdVbUl5cUl2a3BmSHZtLWZxYy1XV1RIOEJRczZUZ0FzSFc5MnhqRDNRRDdodHFOT1hsMzR2WGlyTWp4bXJlNjdVZFpfOVF6emlJWTRBXzUxSVJOY0RWV3NUY1BjcVdmc3JCQUdWdW1SZk1yS2w0YlB0MUMzeGxBTzFaR2pteVdQQXM?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Three Asian American doctor groups give $73,500 to family of slain subway rider Jacky Liang &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Armed demonstrator at Houston rally for Jacky Liang says Asian Americans have ‘Black fatigue’ - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWdhSVg2YThuZm1hN3RWWnVKb212RmJId0dEaHdZamw3VUFmUWVMNmIxbmg5aUlCNTFEU1RTdlJrOFYyVWxER1BxX2FIRmd5Q0JzcG93ZkRuZW50RWVUeldheE84czdBOF8xbE9oRkZyZGRyYVg5RGVkVkVUZ3lBYnNodkw0aFZYOTZleFplbEt0QllmYU5tUXpYUDZfWmRPY3NpY3hSX2drWjRIbFVCS1kydGR3VmpzSVlWbXBJLU0?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Armed demonstrator at Houston rally for Jacky Liang says Asian Americans have ‘Black fatigue’ &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Yusef Salaam Warns Against Blaming Black Kids After Jacky Liang's Subway Killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcWUtaGR0TTBfMk1PRlBieWZFMDBBM0dIWGIzc1Y1MlZBR09XUzQ2RUFFdmJyaHlDYUlkSzVYVmlFYnVEaVJwYmdEa1VYWVdWdWE1NW5HY0RMSGFaYlZaVExyQXk4N2tEdUg3WEJuWTlhZ25jcEhlaW1DcWdKSlBWczNoZGRpWE1PQUVOZnBna1dReDNuWWowU1Bxb082VExHdnlYdDJmWm5WOXdFV1RfUVE5eS1lLWJTeHdLcFF6UndWWWJ5RkVfV2MtWUxpUV9uaS1ndGx4d21DRU9uU0JxVnlFbnlPdjRTR19Zekt4alJkc0ZG?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Yusef Salaam Warns Against Blaming Black Kids After Jacky Liang's Subway Killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Trump calls boy accused in Brooklyn chef Jacky Liang’s killing an ‘animal’ but not Milwaukee mosque gunman - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3E3cjNCcHFPWVhxMkgxRW1fN1daUmFwM3ZMa2l2VHFnbUFkTHp1OXd0UEoxa0tHdkRJaDM3MURlMVBveUFNRlZ2R2dIUFAzWHloVWNhTDV3MHI4SDNFeEJPUEFiS25xR3EweFJMUmRDeUNYcTFRTEJJc01YNThIYVd3RFZCV2ZiSEVRdmZUZ0xMODRVaWVmVmk5aXRTX1k5UXozeVEyVGh2ZERkdGJCeV9KZy1hSWs1ak84aXNBdDBNR0tfX3IteVJUVTl6aVBD?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Trump calls boy accused in Brooklyn chef Jacky Liang’s killing an ‘animal’ but not Milwaukee mosque gunman &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Mamdani gets Trump to rush visas for slain Jacky Liang’s family but declines federal National Guard for now - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ043V0RUM3YtRnN6YmFIYkstOUlLdDNaWHBjUlZVNEdTZWNrVzZwY2E5VWpsUGowZmUwN0xrS0NaMUZiQl9kRmRtbFVtemNSYjMyV25iOUh4MWtJQkx2M1NkZnlTcDloalZlQVNRcHBNZ1JWUDJiRXZLY2wzdktiM0lSXzJRbUQ5dnRHYmxjYXlJR2IzWi0xQzEya0ZPN1lvNzBBSUlfdy1SZXBrVFR4RnY0YWdGbHo4bWplOXR5MS1FWnlvaXBTeUpRaDZXTjVGV1ZfT01PVGZUZw?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Mamdani gets Trump to rush visas for slain Jacky Liang’s family but declines federal National Guard for now &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Mamdani sends 100 more cops into the subway and $50M to curb repeat offenders after Jacky Liang killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaTFWVGI1aVpmM0ktYW5xRk8xYVEyaFQ0UXVRbWlEd2duRHY3TXg3ajJMNHp1U2IzS1JTR1hzZ0hKT0FTNmZkR1h4ZXVoajB4LWZDS2tzN0ZaOFI3SzJnMWZra2tRVmtHV2l1azFTNFJXc041cDNtSWtzQlN5aXpRd25Jd3VCQkhNMmctcU1GLV9FNjZlSHV5bm1jc2F1Y2VKbHhUR3ByTWwzRFg2YzlxcVhzOTdjUkFrQzRCMEVkdTNsS1FTUnNGSW1ielNBMUxWVnpTeg?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Mamdani sends 100 more cops into the subway and $50M to curb repeat offenders after Jacky Liang killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Luxury tea brand moves its US headquarters out of NYC over chef Jacky Liang’s subway beating death - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLUhmWXFVMk5SZjMzOEJlaElIcVBtcl9KWW9hMlV6R1piSGpSNDIxcjBVMGJLc2NUOHlwOXVnZ0VHbHJrTTdXWDJWZklmSmhsck1SUDZ5LUljbkRKYWtvTzl0SFhsNFVaT0thWDlZNnpySU5pMEZYMWVjVFo3M1JpWnZsUkNaNEY5TmZtSGt3dmttU3FEZVlVa3djTEk2c05rZFd3MkpXajJmNTZCSXpiTjBFQWtrZUhoZm91czBFTDRhREFKdmZzTA?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Luxury tea brand moves its US headquarters out of NYC over chef Jacky Liang’s subway beating death &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Judge keeps 17-year-old in adult court in Brooklyn subway killing of chef Jacky Liang - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2ZOTWhyN3R4WF9sOXJ2MWhzdndjV2JCXzNlaWl1QWs5OVo4dmJ0eG5aaDBYZDY5YU9iYWg4VjZWeGJGLUJfcWJvZGdHWDhGdzIyODRRTGZzMnVjQ2E3TXlTbTlGbjVzY19waWtKU0swaEZfWmxhdy1ZTm1oUlB1eDVkeEtDNWxKZUNUckZtTGwwMWExM29OWF9HRDhaT2NxeWlkX2o0cXZScVA5TjVobWlqMV84UUhP?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Judge keeps 17-year-old in adult court in Brooklyn subway killing of chef Jacky Liang &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Flushing restaurant moms hand out about 600 free meals as thousands mourn slain chef Jacky Liang - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3hEU0Nub18tSFdDTG0wUnVsWDNPeVg5d1RhNHVzRnVGSU91QmJwWDFQT08xZlhzVmM4b0l3dHJpbGFrdDBzNktjUDRocTY5OXo5M1VfLVhqZ0NBQTVpeXAyRVdCSmRfclBWOWdnc2FENmpMTjZKeTdTUVUyRDc1WThxd0huQ1FwdF9YTEYzaGV4c1hUVUVaMUhzOFFnY3NuTTVPVy10RXVOLXBCMU1ZXy12RFRZNVFaSzlEZnh4U29SbG9wZnVR?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Flushing restaurant moms hand out about 600 free meals as thousands mourn slain chef Jacky Liang &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Psychologists Urge Chinese American Families Not to Blame a Whole Community for Jacky Liang's Killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWDdma2hoc29keVFFVVp1dFpTbGNvUkVMb3h2ei14aGlFSDlEVml6OUxZV2dSQzAwbjJISzAzTFJXNVRzb080UGprTmoyX19jbzdORVFONmx2THJ6MUdTSmp2NGR5dGVlX19jNmJpVUp3cVJZV2xLamk4cFVWU3FwN1N3TzV2TmtRcEl3UHFTMnAzS0RKUk1mbE13Q3cyMmtVVm4zOXhBbGIzc1J2ZlluZ2o2MGJLQVZZdHRUZldveEtpaXJndGstd2pnSHRBV2pTMTBvdGc5UW1nVFY3Y1pVYjFB?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Psychologists Urge Chinese American Families Not to Blame a Whole Community for Jacky Liang's Killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Hartford community holding vigil in honor of Jacky Liang - Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamljRTd5XzFSNGMtWWRqZ3RaWEVOcW5vY2VncmtCNmF6QWJEbWtEdm5SOUFXdXlLUTR0R0d3NDBsanEzQ0tqYzcwczRJV2tKU0lLaGhxZGFJbklIeFNVc2E3UmliMXdNa0QyX25CM3NtSVBpUnQyWGRfd0V2UnoxMnhhanlEMHp6cTZBb19Hc2h3ODVZbE9V?oc=5",
+  "outlet": "Yahoo",
+  "published": "2026-12-22",
+  "snippet": "Hartford community holding vigil in honor of Jacky Liang &nbsp;&nbsp; Yahoo",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Azealia Banks Calls Jacky Liang Beating 'So Bad' Despite Past Rant - Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjBEX1gzdDdnSnUtRFp6TnVUR1JlZUZWM1dLOVNwekRkWDEtaFYydHA0MjllbmFSNF9jMkpDVkNFZ1c2Wm5JOHBzQmE1SFo3TWY2SHh3Nkxld2NBaHdxZ05lS0VMV3VJbXI1Rm9lTzRuNVZndXpjNnFXX0YydjRIbWh1S0ZKVE40SUVIc1d4UEE0R19JbjZfNGRQQTUweUJIWHc0?oc=5",
+  "outlet": "Yahoo",
+  "published": "2026-12-22",
+  "snippet": "Azealia Banks Calls Jacky Liang Beating 'So Bad' Despite Past Rant &nbsp;&nbsp; Yahoo",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Feds charge two men under post-9/11 terror law in nonfatal subway attacks after Jacky Liang’s killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcjUzYkVEanNyVnBqRTdBdjZDc096c3paQ2xkUldMVEpXUzhDVmpVRWduWm1VYWJoNnFlNS1lRHVPM0duVy1wRDVfaGVmODlEYWlJdGVOanFYSHJ5VFl3UmtydDFyMjBzUTI0bTktUmE5M2tHc3hVbVI0MS1OZTZQSzVGZzJUcnBDMEtlSUMtTk1XZ3BXc1VQaWRCLWRUN2RlRm9vTnFOWVhrYzNLX3FYMEJnbU50YjRYSGxRQkxFRTM3amVHYTVUbVAwMA?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Feds charge two men under post-9/11 terror law in nonfatal subway attacks after Jacky Liang’s killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "EDITORIAL: Hatred is Learned, and It Lives Here, Too - The Washington Informer",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LQzdvV2Q0Ty1TbnQzTmVabTlrQngzaUdmYkhPMnNwc3g2LUdSV0FXSkFyelZ3Umh5c1NhbWstWDZNWHpZa3VHelM2TFlPMXB4YjNwX0FmOWVOY0lhTlNCZFdod2tabnRJYjdFQ3NKTQ?oc=5",
+  "outlet": "The Washington Informer",
+  "published": "2026-12-22",
+  "snippet": "EDITORIAL: Hatred is Learned, and It Lives Here, Too &nbsp;&nbsp; The Washington Informer",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Naizaya Gaddist, 17, to Be Tried as Adult for Murder of Jacky Liang on Brooklyn Subway - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVkzaElMWmk5ekFqUTVuYy1SZi1CR2ZhZTltdHc4MmtPZzFpTG1rUV9URG5WR3ViZUZfeE5ITjFGUlJpclkyT1d5T3YwWDNFLWEtNWVCeDZGcGNJTEY0LVpBNDFhYmdUUC1VY3o2emItbXFoRks4b01xcGt1YTF2Um5Fc0VYSUxtN1BUZVRWcjJ2QV85T1hYbG9GN29IMU5yUU1jVU16RHB0OU5CckxfbWdIUzM5TUph?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Naizaya Gaddist, 17, to Be Tried as Adult for Murder of Jacky Liang on Brooklyn Subway &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Second Hartford Rally Mourns Jacky Liang, Subway Attack Victim - Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTE3bnlXU0ZGMHBEZzVOOC1TNHVGeVB6dVljLU54M0pMM1J2cUdZU3hHaUczZzM1UHlwZTVZSkNsc2NoVTkzdUpaQlVDZlJaZlc4QTF6Ny1TbWllc1owTURPTGYzdHZSLUduclY2TWE2RlhLYXhzb25iZF94UFhPenJfdlFDWUUxb2pTZDFhdXNzOW9JTDM2U1F3U2JsZi10QkJJU2kyT09oNjFZaTQ1SGRtTQ?oc=5",
+  "outlet": "Hoodline",
+  "published": "2026-12-22",
+  "snippet": "Second Hartford Rally Mourns Jacky Liang, Subway Attack Victim &nbsp;&nbsp; Hoodline",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "At the funeral of Jacky Liang, Mamdani and Hochul offered platitudes - Washington Times",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlc5bHlJNWZYcmg0d1FWRmpfRGhNVmZoZjRvRGR5Q0pfLWZFdm5ydV84VFY3emRmRm5kbDUtM0dGcWtBUVFVbDd4QnFHUU5rVWZCYWNDUksyWnVqUDYtRE82RVBoVmxlVjluVkVRMmR3WVdBQUFiUTRqMzdVeXVkcmV1TmtyblVnZ1RpQ1hYUWxycHVlaFEzcklDRjIxRDlJUHl4Vll3eWM0MzdzdU9yNTBCNA?oc=5",
+  "outlet": "Washington Times",
+  "published": "2026-12-22",
+  "snippet": "At the funeral of Jacky Liang, Mamdani and Hochul offered platitudes &nbsp;&nbsp; Washington Times",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Coney Island Teen Charged as Adult With Murder in Subway Beating of Brooklyn Chef Jacky Liang - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOemtEUWxXUUpZT2dOa21UeFctS0RoVGtaUkV2c3JWcENDZmdwRllUeW1HbThVMTAtU25haHhHdlc5UUtLSVlLbzhtd05OSlFnbnV2ZWhCbHloeVlaeGozTE01T2JnOGdlYWUwaTBiVVF3elE5ekFsT0gyTTN5a3ZkLVBoenFOS1Q3d2pLRWJxUHFwS0Y4SElUR3VrWmYwVFg5SG1lVzdfWVBjLWRnd0VHSVFUTnRlU1M2Y0k2Rk5GUVlSZTZQTVVSRi1WeXYxSFdsQ3FzUGZPYUFkQQ?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Coney Island Teen Charged as Adult With Murder in Subway Beating of Brooklyn Chef Jacky Liang &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "NYC Anti-Hate Campaign Vendor Search After Jacky Liang Death - Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHlyVVhKc1dNdWV5YXhMOFoyc1FMUkxkT0d0MzJQVjg4R0hTLUxZalQzYWx0WndZa2llUVo1R3pucVlQZThnei1kTHlXX0hZNGd4LTV4cVlyVnUwajdsb1AwWG1oOEJ4NjZJcS1aSmRnUEY0NUNSOTNWRzlNbkVKaFFEM1REdTFlMXE2Qy1vb1VhaWNuTUlJMzJOMUlnZ3psZjhpRQ?oc=5",
+  "outlet": "Hoodline",
+  "published": "2026-12-22",
+  "snippet": "NYC Anti-Hate Campaign Vendor Search After Jacky Liang Death &nbsp;&nbsp; Hoodline",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财遇害：为何仅凭种族无法解释此案 - The Straits Times",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXBuS2lEME9PajYzQUl4RGx1UWFXbS1obl9rOUpxbjJCSlZXSmdDcXptbHFJZ0FXb3hJR2JScVI4NXdvQnlNQ2FESUJlMHZ0QU9yd0pTeUw4U3kwN0F6c3dpenV2YkVobmNfaVJOMUdISVNWUUxzVTZsOXRRdHh0NVRIdWYwbG0wQUFDUHhsMDBQOWpnLVhFN0ZNc2RYcEY2RklZNEIzQU56UlV1TEJHNGpXaElrSmVoLW1RZXM0Y3VyejhXVVhN?oc=5",
+  "outlet": "The Straits Times",
+  "published": "2026-12-22",
+  "snippet": "梁杰财遇害：为何仅凭种族无法解释此案 &nbsp;&nbsp; The Straits Times",
+  "via": "google-news:zh-CN",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约地铁再传袭击 被袭女子反击：我不想成为下一个梁杰财｜有片 - 香港01",
+  "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQeEtPR3U5TmZCbnZjck4wMkhLM3UyTC14Mk5hTHE3dWtYcWwySzJqdFJpcVItQjQ0dXF2OFRVZmI0TEZPMTBnYzdyQ0F5Wlg5b1N2a3k1ZzIzZ0N3dGJlUzV2M01Yc1lIRmRYWU56dVM3djlUVWgzTGppVmx0NHhPQ1BMWXNURS1ka0p1aWt0Sy1aVmxDd2UtY3V3QzBlOWIwTXJSZkE3RS0td1VIeERiMUgyQ3p5enhsOUU5RFBXUEFrdHZ1S1VISFk2ckZPcXNCcWlySHh6RHIzNXpBTkppcU16ak52ZzhuTVUxTGE0QjBVeVVQRThIRWhzUEFjTVhHRGRQcEhLcDVKMVY1QU5zZS1VTXFZcVBRUk90M3oxUlo5TGkwX19TTUdYbjFxc0JKM2gxN1FGNXFBRTYyWHdvWnhIN19ESFJsMjdKNGxCWWZZTnItNnljOE1qTmFpVTFuQlp0U0JHY1VRTkpzNHJlRkF5VHd1Ym1NWUxLSVFpMVdDTkI0Z0lXQnV4SXBwYkEyTGdsWTNwWXJXMkNMT2dpbzBsZ0VrZDFYNkRDcFBfT0NwdXRwZnhlcF96SzZsYmd6aXc?oc=5",
+  "outlet": "香港01",
+  "published": "2026-12-22",
+  "snippet": "纽约地铁再传袭击 被袭女子反击：我不想成为下一个梁杰财｜有片 &nbsp;&nbsp; 香港01",
+  "via": "google-news:zh-CN",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "「捅死所有人」！地铁命案17岁嫌犯，9岁就打校长到流血 - https://haiwaiwai.com/",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4TGpaU1hvYjc0OFlpVnhNMkpvTFJhckVOY3pUdGttX19UV0lPRHlVQWNLSDlkRmtvWjBPdHE2MWJ4Y0RpclEzZg?oc=5",
+  "outlet": "https://haiwaiwai.com/",
+  "published": "2026-12-22",
+  "snippet": "「捅死所有人」！地铁命案17岁嫌犯，9岁就打校长到流血 &nbsp;&nbsp; https://haiwaiwai.com/",
+  "via": "google-news:zh-CN",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "NYC subway killings double to eight this year as NYPD sends 200 rookies underground early - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFVrLVlJR1c2blNBd2s0Z2RqZjIxeEZKTHlXTEhjZ1dJb1NMS0h6RXNRQTByY3BLNnNtenE0TFRSMnltcE5RX2FyUjQ0STFHdWlhdGRJOWU2NURoSkhkdUhLbkItME1UOENCRVhfeU02S0FWb1dtZWVta0FQOEJHcEthSEdfRVZudGh5bGcwckFnOEQ4SjBSdHBUWW9xUDNmeEZKVTRkbnlVbEVvT1oxWmQ0RmNoTGNMV01LRkxR?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "NYC subway killings double to eight this year as NYPD sends 200 rookies underground early &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Cal Thomas: No more 'Fun City' - West Central Tribune",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nZE54b0h3Qkt1c0FfWFVaS0c4V1dCSExwZVloWVdFalRqOEhMa2lYTGhHOFg3cFFVQ0U5VDdKd005WEd0ZlZvaGhqMmFXV0U2ODBhVm1zYkZPUXRrZWYtRFVxZTNueVFFNGJ1M1RnY3ZQVVlW?oc=5",
+  "outlet": "West Central Tribune",
+  "published": "2026-12-22",
+  "snippet": "Cal Thomas: No more 'Fun City' &nbsp;&nbsp; West Central Tribune",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Japanese rock star YOSHIKI gives $100,000 in memory of chef who died after NYC subway attack - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY1FndDdlVnFOclNUdmoxNzVKRkJrdXI5cmNPaFBzUFhUeFM5VW9EN0tWMEIyWWJKNTlKX1p1UnBwODlnV05EYUw0WE9La1BxaGotcDRNQTd3TzZKTl83OG9Vcmp1LUptcWZwbmsxNW13M18yV29qUTVTOFBlZXFkUjd2X294SUU1ZmlZa090S250TXUtNF9UT1ZXRkc5MEttS1ZYNXpMOXZJc3NDcldmU2t3SUs3VnpLaGQ2TW9sMA?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Japanese rock star YOSHIKI gives $100,000 in memory of chef who died after NYC subway attack &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Bratton Warns of 'Bad Old Days' After 12-Year-Old Charged in Subway Killing - Bushwick Daily",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOXVKMEVKQXlLMHRtblpuYjd3bnBfanhGYUcwV3pKeXdwQ2ZCZ0YwdTUtQjkxc3ljblFIeUF5Qm5leXJNRng0cGtJT0lwQTgyU0k3dWNqbUx2ZnlyZ2pTNFFMeFJKejVNdVhsbVJXelZVTDJsb3RyazlKLWxvRlc2TVhNMTNHdmtiZ3NQeDBIbURkMDVGZy0yMVRoSmhLSFl6X2JtclhROURxTldON01GX1dMOVk0bTRjMmVTTlAxYmFWNWppUmpHenhLVmp4Vm1oVzgyN2laalJFNWFlSXdzN3dtdUNTcE96Z1NjU0Vxbw?oc=5",
+  "outlet": "Bushwick Daily",
+  "published": "2026-12-22",
+  "snippet": "Bratton Warns of 'Bad Old Days' After 12-Year-Old Charged in Subway Killing &nbsp;&nbsp; Bushwick Daily",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "林子祥与叶倩文在拉斯维加斯演唱会上含泪唱出《每一个晚上》，悼念梁杰财 - 凤凰网",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GQ3p1MDdNNjR3RXFleXdyU1h1amFQS0RLQW5ta2MxUHViUnI5Q3hPbWd2Q2pfRVk0SzFyVHhlMXowRWJkaDlLUmtTYzk?oc=5",
+  "outlet": "凤凰网",
+  "published": "2026-12-22",
+  "snippet": "林子祥与叶倩文在拉斯维加斯演唱会上含泪唱出《每一个晚上》，悼念梁杰财 &nbsp;&nbsp; 凤凰网",
+  "via": "google-news:zh-CN",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "年赚2510万美元的“两边通吃”神话破灭？ 谷爱凌遭中国品牌撤图 | 体育 - 马来西亚东方日报",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tanpsUGNVZTJ1a2sxbHF0ZVlYZjFVZjYtSFhiQ3FTWG90b2tvWVcydFBLb25ocVBlZ3R3c3lITzA3Xy1zc0FqQ0RqWGFKSEtOM2Z4cHM3Nk9iNjVYZTBYdHJYU2UzSDRtODdqNzNXQQ?oc=5",
+  "outlet": "马来西亚东方日报",
+  "published": "2026-12-22",
+  "snippet": "年赚2510万美元的“两边通吃”神话破灭？ 谷爱凌遭中国品牌撤图 | 体育 &nbsp;&nbsp; 马来西亚东方日报",
+  "via": "google-news:zh-CN",
+  "query": "\"Liang Jie Cai\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "SpaceX Achieves Full Starship Recovery! Launch Tower 'Chopsticks' Strike Again - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xeUVOSGI1MV9xbDdncXZLejJKc3ZFMDlFcFhPSGZ3ekJCMkloUkNiUUgzN2xkdEtraXFfdzV3Wm5URGtTUGdUVmpfOHAwQXUzTV9TVFFuS3RYb1h2bE5jU0RneDM?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-22",
+  "snippet": "SpaceX Achieves Full Starship Recovery! Launch Tower 'Chopsticks' Strike Again &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Minji Seeking Acting Agency? ADOR Clarifies Contract Remains Unchanged - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzN2xrbU9CQ1F5dUlOXzZfUFluNkdkT3pwOEpsZVF0UkcxREZIbTZoV2xUY3FXTVRBUVV1VFN2MGhtUHpmdFRheGJJVmRnWkZ5czloNlRrM215XzhOWFhIcjlzU3BLUkNEOTM4YjR1VEluOVJOOFhLeURTYw?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-22",
+  "snippet": "Minji Seeking Acting Agency? ADOR Clarifies Contract Remains Unchanged &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Meta Warns of iOS Vulnerabilities in Older iPhones: Devices Can Be Compromised Without Clicking - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fUWdCZnE3aW5sR19tX1ZHdWNMMV9jclRLOHBXSTFPZGFGS2o1U3N0Z0tBTWJKNDZmMnhndktGUTZJcU40ekFqV1gxWW1VaVdZQmIyU2xLZGMxdmdpNHd5UmxjZTBxNTk2dXRtaDRRQ3M1Y1phcjFRemVaZw?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-22",
+  "snippet": "Meta Warns of iOS Vulnerabilities in Older iPhones: Devices Can Be Compromised Without Clicking &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "US Dollar Holds Near 21-Month High as Market Awaits Inflation Data - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hX3BES2h1VHJSbmZKUkxPM3AzYm04Vy1jZXlWRFZNZXJhYmE5VDhhcTgwUElOUUpoRXFTaTBBcDB0ZV9OSDhtZlZzRWtoc0pFSmVMb0xCTEhtYXlLNmthdVVzU1BOVFZiUnJFRHFSWGtLRFRmRk96X2EzVQ?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-22",
+  "snippet": "US Dollar Holds Near 21-Month High as Market Awaits Inflation Data &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Gold Weakens as Oil Prices Fuel Inflation Expectations - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1idG1NUnNZUWdSOXo4dGZYUDRCNGpCb0lKR3NrMmhlSC1VczhPNUdabFBQUkpySHgzSmNxaUVhQzA0anVrOTZYRnBtbjBrU09nMk9mQksyX29PU3lSZ0J1SXIxS0FVRGcxSDRzOUVnX0xxck5BNHNpNnQwSQ?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-22",
+  "snippet": "Gold Weakens as Oil Prices Fuel Inflation Expectations &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "“不要政治化”可能吗？梁杰财之死，与海外华人的组织困境 - 端傳媒Initium Media",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUVd0VGo1QlM3YnEtcDRGMHdhZ0c2enpRUDBlUjRXTl85RjFhclhiRWRFaWd0T3FtWWt5d2taTTFYdnVtZWpjM3M2WXJHam9lNkhFLS1oRkg3aXBfN2lGMEVQUlJZcVN5aHp2TmdRQVA2MmxHbGhYS0VQOXBOSFlkMEJ0QWI0Tm1TTjhEWHM4X1dxdWtaeGgzV29icGswM1N5U1E?oc=5",
+  "outlet": "端傳媒Initium Media",
+  "published": "2026-12-22",
+  "snippet": "“不要政治化”可能吗？梁杰财之死，与海外华人的组织困境 &nbsp;&nbsp; 端傳媒Initium Media",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "网友探访梁杰财最后工作餐厅，林子祥、叶倩文在美国哽咽献唱《每一个晚上》悼念梁杰财 - QQ News",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZUURidWRTb3VQcXFmMVZEREpuQjRkcnVxZ3RCZ1YwalVseV9Rc21wejlZTW5qTnl1eUo1YzNlQ1p1cDlnczFtcERuMGU3NkJyOFpNd0p3?oc=5",
+  "outlet": "QQ News",
+  "published": "2026-12-22",
+  "snippet": "网友探访梁杰财最后工作餐厅，林子祥、叶倩文在美国哽咽献唱《每一个晚上》悼念梁杰财 &nbsp;&nbsp; QQ News",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约一24岁女子殴打地铁女乘客还撒不明粉末，女乘客奋起反击：不想成下个梁杰财 - 搜狐网",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6elhNejNrczF6ZkRzalZFSXNXeVlVVHd4WnZaVEpaRXN5UjNBOV9tMWFVMnpSRDg0c3gyNmxDMmJQMkl2RHVFelNfTUZWOGRsMkE?oc=5",
+  "outlet": "搜狐网",
+  "published": "2026-12-22",
+  "snippet": "纽约一24岁女子殴打地铁女乘客还撒不明粉末，女乘客奋起反击：不想成下个梁杰财 &nbsp;&nbsp; 搜狐网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "谈起他印象中的梁杰财。Jimmy Wu还说:我想告诉外面的每一个Jacky，请好好照顾自己。【华人头条】 - 华人头条",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzRfZ0JHM1Fvb0p5RWlZRy1STWVJUEt2TXd4aE9CX1QwTnU2T2U4RlBmTnFrbTlqMEdGbGVNa05hdnJyLUpXaVI0ajExbVFuSHIyMm1qdVdBTlBralN2dFJwRzl1aTFvSmxwdnRzMzFtdG5ydXdOQ2laN1Zaajl3VTNfdnVOVDNuMVo1bmtR?oc=5",
+  "outlet": "华人头条",
+  "published": "2026-12-22",
+  "snippet": "谈起他印象中的梁杰财。Jimmy Wu还说:我想告诉外面的每一个Jacky，请好好照顾自己。【华人头条】 &nbsp;&nbsp; 华人头条",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "林子祥淚唱「每一個晚上」悼梁傑財：盼點亮一起走的路 - 世界新聞網",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZ1blExSVM3UXBaeXc3cHZYaHdQdXhNNzVUdHZKWV9IWThHeV9iR3A4UTRmNXhzMnAzREE4cE9BbWFqdXNBM1E2UEFUNTFveUVmUzBLeldONXVxbUtoMTVFV0JNWUQ1ZTJyX25SZ1JlNjFHNTdPV1VVU01PQ1BEcWxlRXhKaVnSAWdBVV95cUxOOUN6NWU4cE14ZnlHUS00bFN3UllRYi1BYl9vUlZjUndoWE1oTTRtdFlmUktGU1ZhbWtib3ZZeXlZa2JmVnJfdDRUa3NvUERkRWxUSGFLZE1DckRnc0NGYUw1OEwyRWQ0?oc=5",
+  "outlet": "世界新聞網",
+  "published": "2026-12-22",
+  "snippet": "林子祥淚唱「每一個晚上」悼梁傑財：盼點亮一起走的路 &nbsp;&nbsp; 世界新聞網",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财遇害案震撼 亚裔基金会将投入2500万元 维护纽约亚裔安全 - 茉莉花新闻网",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tZTQ4Q0JwVnFKNGlRbldPT0JYR2l0TnB1bkVjWmx4OHdKS2Z0Y3drTjFpWFZHdGRjcFlERnVXSWhoZ3lhMHc?oc=5",
+  "outlet": "茉莉花新闻网",
+  "published": "2026-12-22",
+  "snippet": "梁杰财遇害案震撼 亚裔基金会将投入2500万元 维护纽约亚裔安全 &nbsp;&nbsp; 茉莉花新闻网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "林子祥演唱会上唱梁杰财最喜欢的歌 深情悼念引发共鸣 - 中华网",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrbVY2QVJNdmxLLTFsMFpVQzNHdUwwdWxsUFJZWEN5aEtHdm9jRm0waXZkRDVWQ2xQZjBHSExwQ2NNd0dieTkzYVlGWTUyNEQ1UUdSVG5Ea2ZRYnFUYVNuNUV2QW9lRWVNTXJ0ZA?oc=5",
+  "outlet": "中华网",
+  "published": "2026-12-22",
+  "snippet": "林子祥演唱会上唱梁杰财最喜欢的歌 深情悼念引发共鸣 &nbsp;&nbsp; 中华网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "🎙️梁傑財案敲響警鐘：突遇暴力，如何自保、走出恐懼？ - 世界新聞網",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxUnJtYU5nS2JVUjBqaVRMZ05rTEtUd1dLTDFaRUlabVRITkpmRTNaZEdTUFAtYzA4ZzdSRWZTTGtBbU1KMkpVWVVXbUhFbXRYMU5YN1prMW5xaVJkYmJpMDhkd2FSd0drS1HSAWdBVV95cUxNek9NMlphQkEzNVN4aVlPRHFqeTRTWEQzcjBqZ0RaZzZVV09nM2ZSbERzX0JCNlFWaFRPNTJ2aHBJeUk3LUw5Q1VYRmlySDlqcElENFRNT3JITC1rZHZnVU1wWTRHT3dv?oc=5",
+  "outlet": "世界新聞網",
+  "published": "2026-12-22",
+  "snippet": "🎙️梁傑財案敲響警鐘：突遇暴力，如何自保、走出恐懼？ &nbsp;&nbsp; 世界新聞網",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "林子祥叶倩文夫妇演唱会悼念梁杰财 温情献唱触动人心 - 中华网",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oT1Y0Q2l5VDRnWUV1bHZoNm8way1tX2NLZHBOZ3U2c3VYODVNczNpY1lPRW9fbUF1bEhpSXVhbUZMQmVJS1c1bTdyVngzczM4dzdMNmlQYU5fYVVuWHJfSm9XMWNpbm1CRXc4Tg?oc=5",
+  "outlet": "中华网",
+  "published": "2026-12-22",
+  "snippet": "林子祥叶倩文夫妇演唱会悼念梁杰财 温情献唱触动人心 &nbsp;&nbsp; 中华网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "吴俊刚：纽约青少年犯罪与新加坡的镜鉴 - 早晨报",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwNUpvNXp1MWF4MHpZcUV1b0ZwblZHUnJZOGFVV3BpSV8tOVdYdHpsc0hHQXFmYm5jNnh6VERXX2RVeFNteF9HT1p3VFNwZzVObkFWb2R5aWR6V1RFYzZDeDFGMHU2V3dBaVFv?oc=5",
+  "outlet": "早晨报",
+  "published": "2026-12-22",
+  "snippet": "吴俊刚：纽约青少年犯罪与新加坡的镜鉴 &nbsp;&nbsp; 早晨报",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "谁来保护下一个梁杰财？｜我们不做梁杰财｜别把华人维权变成“顺民自证” - 乐活网",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFUDRuMnBJUG5JT0IyZEhCYm1kTkM3S0xOSkJlaTE0dFFSZHcwWHFrYjZzY0N0UXJ1N250dWxSalUwOEVQaWxLWUFn?oc=5",
+  "outlet": "乐活网",
+  "published": "2026-12-22",
+  "snippet": "谁来保护下一个梁杰财？｜我们不做梁杰财｜别把华人维权变成“顺民自证” &nbsp;&nbsp; 乐活网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "网友回应探访梁杰财生前工作餐厅 - 网易新闻客户端",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lY3d5c0VvamhGMl9VQjhpOEs0Y3Nyc1RWdGlPX0JRc2c1emRIMW45RHVVei1fc2ZYNU1ORnBkNUZ2Ry1BUEF4TWZSa2MwbUoxcGpv?oc=5",
+  "outlet": "网易新闻客户端",
+  "published": "2026-12-22",
+  "snippet": "网友回应探访梁杰财生前工作餐厅 &nbsp;&nbsp; 网易新闻客户端",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "馬姆達尼被批評悼念梁傑財流於空洞 促市府提出具體措施防地鐵暴力重演",
+  "url": "https://www.singtaousa.com/2026/12/23/news/usa/mamdani-criticized-tribute-liang/",
+  "outlet": "星島日報",
+  "published": "2026-12-22",
+  "snippet": "紐約市長馬姆達尼在華裔廚師梁傑財的喪禮上致哀，卻遭到批評其悼詞缺乏實質內容。批評者指出，馬姆達尼應該提出具體措施以防止類似暴力事件再次發生，而不是僅僅表達悲痛。此事件反映了紐約地鐵暴力問題的持續惡化，當前情況亟需政府正視並採取行動。 | 星島日報 ...",
+  "via": "bing-news",
+  "query": "梁傑財",
+  "mentions": [],
+  "status": "skip",
+  "note": "no attributable response"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Outraged straphanger lashes out at serial psycho after subway station pummeling: ‘I did not want to be another Jacky’ - New York Post",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcm5vVGJ6RnJlZ3IxYmh1Tmt5cm5VRUxMU3R4YmRXTk9ad2VwdWt1alRTeFlVa2d2NG5RZU9BY1FBM250ZEZ0dG56UjJ0bWxSQXZjS3Y2cnJ5WTJBYklkTm1iZFhTTjNubWQxdVFZWml5ZHZscVRDTTNxTXJLRkcyV0ZiYnZaVEZrNXRoODlSeVlmaFd1X0EtOVFSbUtLNVBwTjN5dUVFWEozRThGNVRIOWNWeUZXN0JxbWkyVThVZDBCSDJpTWFVZTZrRm4xQ2F1a05sNmRYVTNPYk9TU0dndFVJbzlFdw?oc=5",
+  "outlet": "New York Post",
+  "published": "2026-12-22",
+  "snippet": "Outraged straphanger lashes out at serial psycho after subway station pummeling: ‘I did not want to be another Jacky’ &nbsp;&nbsp; New York Post",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" posted",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Liang suspect’s questionable release: Letters to the Editor — Dec. 23, 2026 - New York Post",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX3h2LVNuRlZVZ3pzRFUxbXYybHZyVFA3LWo2akk2akYwZnFNT0JBWjNnNS1rSFVsUGllb2VFMXgtVWgyODl2d1NHYkVZY0JWS3c0V0hrU1FMbFdlaWkteXJPSlF4a2JqbU5UN25OXzl6LVdZWk1jaUk1X0czT0hDalh0Yy0tZzk0V1E?oc=5",
+  "outlet": "New York Post",
+  "published": "2026-12-22",
+  "snippet": "Liang suspect’s questionable release: Letters to the Editor — Dec. 23, 2026 &nbsp;&nbsp; New York Post",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" posted",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Crypto Billionaire Offers Lifelong Support to Jacky Liang’s Family After $150K Donation - globemagazine.com",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVJuY2UwMDB2c1VXamU1Y2tPRWF1V2pRWTBsNWljdkNLTXVKSHNWY2FEcmlqd1psbGsxeU5aV1R4X3BiUmR2ODRKVnhmLVM1alNPMmNJQng2aXlVZ01may00a3Z6V3k3MGpmb2NhaGotZ3hkSS0wYWQ5ZHg3SWtIckpYZm5xNlhJS1NMTGoxSzhUVk1obWxWWW5XUG13TFRERzE0Y2hnRXI3ZjNmblpPRWRn?oc=5",
+  "outlet": "globemagazine.com",
+  "published": "2026-12-22",
+  "snippet": "Crypto Billionaire Offers Lifelong Support to Jacky Liang’s Family After $150K Donation &nbsp;&nbsp; globemagazine.com",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" posted",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Daniel Penny would have 'stepped in' to help Jacky Liang - Daily Mail",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTV2Y19OWnZWM280M3hJMkdhZmNzQmdfenRLYnh0N2pkUFVOdDgzMjdEOXFHV0YtbmZLbFpmWXB0aDEtbUwyZHhDczdJSHR4TmVXZEplY3UzVGpKbUV3ZTdKdk1KeWxEWEUyQnlOZnNIYVJxTWg3Ni0yazVYSERteFVJSGJtXzdGSnUwaFJCSnNIRlBvcEtoVQ?oc=5",
+  "outlet": "Daily Mail",
+  "published": "2026-12-22",
+  "snippet": "Daniel Penny would have 'stepped in' to help Jacky Liang &nbsp;&nbsp; Daily Mail",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" \"Truth Social\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "DSA breaks with Mamdani for teaming with ‘fascist’ Trump to tackle subway crime, cites mass incarceration - Sean Hannity",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYjVFOV9tVWJRRl9sR0JsbEpyQVJpRmlRVzFSN0lWQWZ5Mk8xRXJZdFVqM0JSQzBXdUR6eUZ2UGlrcGhfVUpKWE5wNmtKZHpERndJMGpvcW9uLU1vWE1jc0loTGROMEptay0yNDZMMmpoNmFKNGFpbGVEUUdmTFZ1QUxyWlZZS2NkeXNxSWlzRmJWR3lnY2M1ZGpYQ2JzUW5rS1lvY01zcU5hWFBEZ2c2Qm4xcnZuTWdqWjVOTTBfRVUycVpqbjRPTDZuc084TWs?oc=5",
+  "outlet": "Sean Hannity",
+  "published": "2026-12-22",
+  "snippet": "DSA breaks with Mamdani for teaming with ‘fascist’ Trump to tackle subway crime, cites mass incarceration &nbsp;&nbsp; Sean Hannity",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" \"Truth Social\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Subway Good Samaritan Daniel Penny would have 'stepped in' to stop stomping death of Jacky Liang: Anti-woke blast against Mamdani’s New York... as genius ultimatum exposes ...",
+  "url": "https://www.dailymail.com/news/article-16385953/daniel-penny-jacky-liang-subway-new-york.html",
+  "outlet": "Daily Mail",
+  "published": "2026-12-22",
+  "snippet": "In the eyes of Thomas Kenniff, there is no doubt what Daniel Penny would have done were he on the same train as Jacky Liang, who was brutally beaten to death by a gang of teens on the subway last ...",
+  "via": "bing-news",
+  "query": "\"Jacky Liang\" \"Truth Social\"",
+  "mentions": [],
+  "status": "skip",
+  "note": "could not read article: HTTP 403"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约新闻 : 梁杰财葬礼当天 纽约华人外卖员又遭围殴抢劫 - 加西网",
+  "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPUU9qdGVUZ1BfamZWQTB1dTRyRXlKZDRTNEdBcWZfVjVIM3NPMUdNNkZVWjIzb21DdUtVZGlBSHhYLUpwMlk0TVhvUUQ1aFZoWDNKTGVYT25TUWJQTkxEZkFOaXZRZk9Wc182M2RZb0U4SFlVZENBWWMwNjFiMzVkbVd1WG1MWi12ZHFWcktYSjd2dDBNS3drQXhuc2RkTk16dHRndFByUGlzb2NLVFdrakFsd1NqRENVckpkOF9YM3FpOHhPeGM5R0JZODU1ZWJCSk5uNC16TWJvYlFNeFdoSGhTRjV5dEFudU1uektuVUtLclMxenA3NUNGNmViczlaZ2VrVDBzWkF2dFBnaURsVUlnb0xWSElkWU9YSncwNjNNUVBueWZpYUJBU1lKdGVUQjRJZ0VWZHNaM1drdGpkaTQwTkJobmtWeDZYVFVYREtfNHNaQkt6VUh2WXZ0R19zWUdDUFFvdw?oc=5",
+  "outlet": "加西网",
+  "published": "2026-12-22",
+  "snippet": "纽约新闻 : 梁杰财葬礼当天 纽约华人外卖员又遭围殴抢劫 &nbsp;&nbsp; 加西网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财 发文",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Chicago teens reflect on the death of Jacky Liang and what racial solidarity looks like - NPR",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tV3FNc0tOWC1jWDRVOElDcXZ6X1BFREtYeG9tQUdmMDRTWmtQcTlDaGh0SVlaNGd1d2c1bFo4SlV2NFg0U25WcjRHVUNOUm1mMDA2RnZmbEVKX1A3Q21ORnBuV2dhclZzWk45anhn?oc=5",
+  "outlet": "NPR",
+  "published": "2026-12-21",
+  "snippet": "Chicago teens reflect on the death of Jacky Liang and what racial solidarity looks like &nbsp;&nbsp; NPR",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "社会学者谈美国亚裔的身份困境：既是“模范少数族群”，又是“局外人” - 财新",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5MGFQLUlDRTBFSVJNQ0Z6MnNkWEpIbVhzcnp0eTZuc2FFdmFVYjlHMkU4SE9XRkRLamtTRGFaMnlvYk5TRzU0ZUYyN1ZyZkJSZHJXNFY4ZXVoWEtFcG5rR1JlaXhVNmFkekE?oc=5",
+  "outlet": "财新",
+  "published": "2026-12-21",
+  "snippet": "社会学者谈美国亚裔的身份困境：既是“模范少数族群”，又是“局外人” &nbsp;&nbsp; 财新",
+  "via": "google-news:zh-CN",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Man jailed for life for drugging and raping ex-wife - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nQ2RiaVowWUNLM0ExaFZZOW9HZWxqQllMUjN4amdBek5PTmVweUlSM2EtNDU3Wll1WEdrYUViYmpBUUE2MURtQkN0MTRhakpsYWJXVDVCelo?oc=5",
+  "outlet": "BBC",
+  "published": "2026-12-21",
+  "snippet": "Man jailed for life for drugging and raping ex-wife &nbsp;&nbsp; BBC",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Neither Party Is Home: The Political Identity Crisis of Asian America - www.trillmag.com",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenh5ZG81ZEVGUzlSUUdtQTN6LWF5cTNqdFBDZ2sxLVYweVRaMDJhclpDdzhKbkliNGhMUTBNMldlWm5kYXVxVF85TFFTVzhwOG1VVllJbk9XM1g3UV82bU5qV2w0ZjQ0QnVfT0w2UF82LWZYd3I0YTRSNkZ1Y0tsVTBUcFFHbXp6N1FxMnp1bXl1NWdBWDJPT3pSMA?oc=5",
+  "outlet": "www.trillmag.com",
+  "published": "2026-12-21",
+  "snippet": "Neither Party Is Home: The Political Identity Crisis of Asian America &nbsp;&nbsp; www.trillmag.com",
+  "via": "google-news:en-US",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Liang Jie Cai killing: Key facts, open questions and CT teen’s charges - CT Insider",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTM0MjUwelFna2ZzOERDZlNXZkJxRXpHdlk3R0UyWk56d1duSmkwWU1mUElsd2t0M1c2LUNkQWdXQzFuNEN3OTFzZXEzUmY3aDRhNWhZWjdjMUt4QUtiZlJBT2JkS3U2dkJLcFhkTzF5RmZNS2c1TGlHQ3IxYi01ZVVvLWNZUQ?oc=5",
+  "outlet": "CT Insider",
+  "published": "2026-12-21",
+  "snippet": "Liang Jie Cai killing: Key facts, open questions and CT teen’s charges &nbsp;&nbsp; CT Insider",
+  "via": "google-news:en-US",
+  "query": "\"Liang Jie Cai\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "Connecticut teen ordered held in deadly NYC subway attack of Chinese chef - Stamford Advocate",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEhFd3R4R0tNYlpuZkVnZXo4UGlodUVzMERMV0U5dDQwbEVCekdvV1RUdEZYNy01dVllM1FVcVF6a0dTN0lzY1pDa3VhaDY2dTBwWklDN2I3T3g0V2ptX0MzaTd4X25xU0pjeTI5dldxYWxQR1pOby1jWjJQR1k3UmhITXpoOU9wV1F5RDJlaG0zbEt6b0dqX3I3aHhpajhZRk9tRnhwWQ?oc=5",
+  "outlet": "Stamford Advocate",
+  "published": "2026-12-21",
+  "snippet": "Connecticut teen ordered held in deadly NYC subway attack of Chinese chef &nbsp;&nbsp; Stamford Advocate",
+  "via": "google-news:en-US",
+  "query": "\"Liang Jie Cai\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "消息：蔡奇揣錯上意 習近平惱怒下令急降溫 - 新唐人電視台",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBySS0zTHRXcXVoOXBNTXB1c0J1czRpTDM2SkU1S0pfQVpyeDJkMFdYenFDdVpvcXpjb1QwRU1YUkNoRmhkbllkSWY2akQzTGw3M0tSdjdFNmJXSzY3VDQyX9IBZkFVX3lxTE5kZlBwME9pYnJYSlE2RzA2X1RVYjVaRlY4OHpWVHJnN29KZWV4X01Lc2lubzBfYzVILUFZMkprb3FMek9xQ25kaktWYXQ3dTUyRGk2Qm5qaW1qd1ZjaTN4NXJucnpwQQ?oc=5",
+  "outlet": "新唐人電視台",
+  "published": "2026-12-21",
+  "snippet": "消息：蔡奇揣錯上意 習近平惱怒下令急降溫 &nbsp;&nbsp; 新唐人電視台",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "12月22日12点聆听天下15分钟 | 梁杰财 | 新疆 MERS | 川普之路 - soundofhope.org",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscjhPdV9ZUzFUMW1rRnF2ZjlocFc5WXA5OTR3ZUl3cjduRkdxUFBMM09GOFJpc29zSXdkQnhRa1FMS2ZNMkgwN3VxN0xwVXh2?oc=5",
+  "outlet": "soundofhope.org",
+  "published": "2026-12-21",
+  "snippet": "12月22日12点聆听天下15分钟 | 梁杰财 | 新疆 MERS | 川普之路 &nbsp;&nbsp; soundofhope.org",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财葬礼当天，纽约一华裔外卖员送餐时被多人围堵殴打 - 凤凰网",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqeWVET04zMUlJX2VfX1BJdTBGOFEzaldpNms5VmhfYzJRcWZPZVExOHBQODBqSnN0Ym9yOVdLdWxPMHgwb0tSY2hRcnY?oc=5",
+  "outlet": "凤凰网",
+  "published": "2026-12-21",
+  "snippet": "梁杰财葬礼当天，纽约一华裔外卖员送餐时被多人围堵殴打 &nbsp;&nbsp; 凤凰网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "公共安全也是公共健康 百康仁德首席发展官惠华接受BBC采访 - 美国中文网",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BR05PX2oxU1ZlMF9UNGU5eTZzaTEyT1ZuZ0M2TURpcktqYmJMenBXWDR4bkdHREJXZjVIYkFEMm56TkVWUXI5dFBRZ21scGdDcEJTbl9fRkJ5SW5tbm1tTmdzVERUTUlQUTF1SlUyWTExS05SZWc?oc=5",
+  "outlet": "美国中文网",
+  "published": "2026-12-21",
+  "snippet": "公共安全也是公共健康 百康仁德首席发展官惠华接受BBC采访 &nbsp;&nbsp; 美国中文网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "美国众议员梅斯建议对梁杰财遇害案17岁嫌犯判死刑、13岁嫌犯终身监禁；梁杰财表弟曾表示：对“12岁只能判18个月”规定感到失望",
+  "url": "https://www.sohu.com/a/1118102547_121142220",
+  "outlet": "搜狐",
+  "published": "2026-12-21",
+  "snippet": "这起发生在纽约地铁的悲剧，让所有人都感到震惊和痛心。中国籍厨师梁杰财，在返家的途中遭遇了三名青少年的无情围殴，最终不幸丧生，留下了无法弥补的遗憾。而这起案件的后续处理，也引发了关于青少年犯罪、法律公正和社会责任的深刻讨论。 共和党籍联邦众议员南希&#183;梅斯，对此案表达了强烈的愤慨，她主张对17岁嫌犯处以死刑，13岁嫌犯则判处终身监禁。尽管纽约州以及联邦法律都对未成年犯的死刑判决设置了严格限制，但梅斯坚 ...",
+  "via": "bing-news",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "new"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "15-year-old facing charges for death of Jacky Liang exits court - Daily Mail",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0RGbFdQcWJuYjlSNS11Sk84UG9fNXJNTE01cl9xYzNlQWoyeWdqSFowdXR3eGFVQXFxdjVzU2pLVndQVmJpZWc3QmZSNU1CUlZLczlzakY4NWlCd3ZPLXVHZHRHV2lFUExUd2JlMnhBTEhvUkpzeUo0U3RfRjBIQzR0QVpLM0lfOTRReUFCRzNXN1ZuWlZEcG5vS2NLVC1MRDRudzVpQ3RSQTBqaTBYQkRB?oc=5",
+  "outlet": "Daily Mail",
+  "published": "2026-12-21",
+  "snippet": "15-year-old facing charges for death of Jacky Liang exits court &nbsp;&nbsp; Daily Mail",
+  "via": "google-news:en-US",
+  "query": "\"Jacky Liang\" posted",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "韩媒：谷爱凌被质疑区别对待！中国的骄傲怎么会落得如此下场？ - QQ News",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hWW5Bbmo1eXZuRTU2NGpqUE52ankwS3NKaEktbzM1Vk9YeTlaZ2I4YWVzQ0VzMXlleEhzeTJsM2FFUDQ0bTJCVE9IejBuQUMzQ3lrc1JB?oc=5",
+  "outlet": "QQ News",
+  "published": "2026-12-21",
+  "snippet": "韩媒：谷爱凌被质疑区别对待！中国的骄傲怎么会落得如此下场？ &nbsp;&nbsp; QQ News",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财 发文",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财案17岁嫌犯早期恶行曝光：9岁时要求吃早餐摘口罩殴打校长，尖叫“捅死所有人” - 搜狐网",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrMFp5YVVuWFBZbzZXMGtwQmRYSHRaSWI0akF5VUxvd0NNakZwRVVFT0JQTmpMS3hsODN0eXRTd3ZDQVV6YV9YZm5xbmI2d0lCTy16YVVB?oc=5",
+  "outlet": "搜狐网",
+  "published": "2026-12-21",
+  "snippet": "梁杰财案17岁嫌犯早期恶行曝光：9岁时要求吃早餐摘口罩殴打校长，尖叫“捅死所有人” &nbsp;&nbsp; 搜狐网",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财 发文",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "德国之声| 梁杰财事件唤起美国亚裔集体痛苦记忆 或成民权运动分水岭 - 国际 - 即时国际 - Sin Chew Daily",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PeHlJSkFFYnRZY1VPdlhmaWQ3RThQcEhaUEhJUjU0SE9uQVhTVVZ3NGpORk5FMFdHcnMzNHBRbUh3T2g2NExkNGstWTFrWmVCd0ppaGxoT1lJbEVRX3QyTnlicWlpVFVwaklOdk9Yaw?oc=5",
+  "outlet": "Sin Chew Daily",
+  "published": "2026-12-21",
+  "snippet": "德国之声| 梁杰财事件唤起美国亚裔集体痛苦记忆 或成民权运动分水岭 - 国际 - 即时国际 &nbsp;&nbsp; Sin Chew Daily",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财 发文",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "韩铮：从沈崇到梁杰财，看共产党的“民意”黑手 - 阿波罗新闻网",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUVTVRTzNROVRtbE1EZjVJOHExV2NEMlB4RzlNdkpVMDVyMi1lbFhHT1U0eXU5amgyclMzVnMtOXpkUnVGMU5Vc2JIOWpKSUk2cTFJczItTkZfYXFBVkE?oc=5",
+  "outlet": "阿波罗新闻网",
+  "published": "2026-12-20",
+  "snippet": "韩铮：从沈崇到梁杰财，看共产党的“民意”黑手 &nbsp;&nbsp; 阿波罗新闻网",
+  "via": "google-news:zh-CN",
+  "query": "\"Jacky Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "纽约市议会举行联合听证，就梁杰财案质询市警局地铁治安 - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMYjdmTkxtTjcxUzlldElmSGVKaEhEVGRQaUZ0X3lReGNHSmZHN1A5SGNqLWJaWjZoWnFSZldmWUlodGdMSXNVTEpyUVBkMFZjSkNJOHFYRVNCTHN1U1FtYXdXSE5EUXFsbnlQb3pKbkR1OWhyQ0U4bUtsZnVJTHM?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-20",
+  "snippet": "纽约市议会举行联合听证，就梁杰财案质询市警局地铁治安 &nbsp;&nbsp; VOCO News",
+  "via": "google-news:zh-CN",
+  "query": "\"Jie Cai Liang\"",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "China Resumes Gallium Exports to US After Trump-Xi Meeting; First 505kg Shipped in Over 3 Years - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VTWxzV01kSUUwaVZBUDctOS1Sd05Pdnh4ZU01ejN6UFI0TUdqRklXb3BoTnluUnByOU80VlNVV0l6QjFRclQxU2pxemZiOE5MT3QyWnpVWHl3ck9GY1VMcWdnY2dUVkVUTjA0OENiWG5sVlJfSUdoa1BKaw?oc=5",
+  "outlet": "VOCO News",
+  "published": "2026-12-20",
+  "snippet": "China Resumes Gallium Exports to US After Trump-Xi Meeting; First 505kg Shipped in Over 3 Years &nbsp;&nbsp; VOCO News",
+  "via": "google-news:en-US",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财遇害案涉案15岁女孩获释！法官裁定随母回家，须始终待在康州家中 - QQ News",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlQTRmV0o2NkdCSldzTno3VjlrR0xzYk1JTF91eHVLVnNFNjhOay15QTVuV2MtbmZxbERSZTdHOENYeS03VGlNOU1zMDFHa3IwTGY2NVdn?oc=5",
+  "outlet": "QQ News",
+  "published": "2026-12-20",
+  "snippet": "梁杰财遇害案涉案15岁女孩获释！法官裁定随母回家，须始终待在康州家中 &nbsp;&nbsp; QQ News",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "梁杰财悼念活动上，黑人发言人：不能选择性愤怒，也不能有条件地同情 - QQ News",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83VHVwUHlNLVdVTnpLUDVUUzdjTjA0eXNwdWp4RFZDVnpIUGNfRjlPZ3MxY09hWjN2eFlfVm4zODVtd1JJLWtEN1NpU1ZLUXVCTDVhTlhR?oc=5",
+  "outlet": "QQ News",
+  "published": "2026-12-20",
+  "snippet": "梁杰财悼念活动上，黑人发言人：不能选择性愤怒，也不能有条件地同情 &nbsp;&nbsp; QQ News",
+  "via": "google-news:zh-CN",
+  "query": "梁杰财",
+  "mentions": [],
+  "status": "manual",
+  "note": "Google News link; open by hand"
+ },
+ {
+  "found": "2026-12-23",
+  "title": "华人厨师遭围殴致死BTS全员哀悼 杨紫琼痛惜遗孤 - 文学城",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eU45d2IwdGVBbmZ2dVNUcTR2RWFTd3hsRVRpSy1wM0tMWGJCbUV4THZxRk5mSE5TQ1FfaWxXQ0hkWlBxUkhIckYxZ0Q3UFhNVTVnY0lpTXpkN3RhOHptX21ZLUZCRERx?oc=5",
+  "outlet": "文学城",
+  "published": "2026-12-20",
+  "snippet": "华人厨师遭围殴致死BTS全员哀悼 杨紫琼痛惜遗孤 &nbsp;&nbsp; 文学城",
   "via": "google-news:zh-CN",
   "query": "梁杰财 发文",
   "mentions": [],

@@ -1296,7 +1296,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-22",
+ "last_collected": "2026-12-23",
  "officials": [
   {
    "id": "mamdani",
@@ -10243,6 +10243,70 @@
    "collected_by": "auto",
    "retrieved": "2026-12-21",
    "review_note": "Drafted by claude-sonnet-5-5. The article says the city formed an interagency task force on responses and told public schools to tally chronic absence. The date is not given, so 2026-12-20 is used."
+  },
+  {
+   "official": "wong",
+   "type": "W",
+   "date": "2026-12-21",
+   "summary": {
+    "zh": "Phil Wong表示欢迎打击反亚裔仇恨的努力，但200万美元的广告宣传不会让街道和地铁更安全，并要求增聘警察、追究罪犯责任。",
+    "en": "Phil Wong welcomed efforts against anti-Asian hate but said a $2 million ad campaign would not make streets or subways safer, and called for hiring more police and holding criminals accountable.",
+    "es": "Phil Wong dijo que acoge los esfuerzos contra el odio antiasiático, pero que una campaña publicitaria de 2 millones de dólares no hará más seguras las calles ni el metro, y pidió contratar más policías y responsabilizar a los delincuentes.",
+    "fr": "Phil Wong a salué les efforts contre la haine anti-asiatique, mais a déclaré qu'une campagne publicitaire de 2 millions de dollars ne rendrait pas les rues ni le métro plus sûrs, et a demandé d'embaucher plus de policiers et de tenir les criminels responsables.",
+    "ko": "Phil Wong은 反아시아 혐오 대응 노력을 환영하지만 200만 달러 광고 캠페인으로는 거리와 지하철이 더 안전해지지 않는다며, 경찰 증원과 범죄자 책임 추궁을 촉구했다.",
+    "ja": "Phil Wongは反アジア系ヘイトへの取り組みを歓迎しつつ、200万ドルの広告キャンペーンでは街や地下鉄は安全にならないと述べ、警察官の増員と犯罪者の責任追及を求めた。",
+    "vi": "Phil Wong hoan nghênh nỗ lực chống thù ghét người gốc Á nhưng nói chiến dịch quảng cáo 2 triệu USD không làm đường phố và tàu điện ngầm an toàn hơn, đồng thời kêu gọi tuyển thêm cảnh sát và buộc tội phạm chịu trách nhiệm."
+   },
+   "source": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+   "quote": "I welcome any effort to combat anti-Asian hate and antisemitism, but a $2 million advertising campaign isn't going to make New Yorkers safer on our streets or in our subways",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-23",
+   "review_note": "Drafted by claude-sonnet-5-5. Date is not stated in the article, so the publication date is used. He does not condemn the attack in this quote (C1, no violence named). He demands more police hiring (Dm 2). He also names anti-Asian"
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-21",
+   "summary": {
+    "zh": "Mamdani市政府发布征求书，从2600万美元的预防仇恨犯罪经费中拨出200万美元，启动反仇恨宣传活动。",
+    "en": "Mamdani's administration issued a solicitation for a $2 million anti-hate public awareness campaign, funded from the $26 million hate crimes prevention budget.",
+    "es": "La administración de Mamdani publicó una solicitud para una campaña de concienciación contra el odio de 2 millones de dólares, financiada con los 26 millones destinados a prevención de delitos de odio.",
+    "fr": "L'administration Mamdani a publié un appel d'offres pour une campagne de sensibilisation contre la haine de 2 millions de dollars, financée par le budget de 26 millions consacré à la prévention des crimes haineux.",
+    "ko": "Mamdani 행정부는 증오범죄 예방 예산 2,600만 달러에서 200만 달러를 들여 반증오 인식 캠페인 업체 모집 공고를 냈다.",
+    "ja": "Mamdani市政は、2600万ドルのヘイトクライム防止予算から200万ドルを充て、反ヘイトの啓発キャンペーンの事業者募集を公示した。",
+    "vi": "Chính quyền Mamdani đăng yêu cầu mời thầu chiến dịch nâng cao nhận thức chống thù ghét trị giá 2 triệu USD, lấy từ ngân sách 26 triệu USD phòng chống tội ác thù ghét."
+   },
+   "source": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-23",
+   "review_note": "Drafted by claude-sonnet-5-5. The $2M anti-hate campaign is a solicitation issued via the City Record, funded from the $26M hate crimes prevention budget, in the wake of the Liang killing. The exact date is not given, so the publi"
+  },
+  {
+   "official": "williams",
+   "type": "W",
+   "date": "2026-12-22",
+   "summary": {
+    "zh": "Jumaane Williams对City & State表示，社区安全办公室本应参与城市对梁被杀一案的应对，并称希望看到进展而非倒退。",
+    "en": "Jumaane Williams told City & State the Office of Community Safety should have been part of the city's response to Liang's killing, saying he hoped for progress, not going backwards.",
+    "es": "Jumaane Williams dijo a City & State que la Oficina de Seguridad Comunitaria debió formar parte de la respuesta de la ciudad al asesinato de Liang y que esperaba avances, no retrocesos.",
+    "fr": "Jumaane Williams a déclaré à City & State que le Bureau de la sécurité communautaire aurait dû faire partie de la réponse de la ville au meurtre de Liang, espérant des progrès et non des reculs.",
+    "ko": "Jumaane Williams는 City & State에 지역사회안전국이 량 살해에 대한 시의 대응에 포함됐어야 했다며, 후퇴가 아닌 진전을 바란다고 말했다.",
+    "ja": "Jumaane WilliamsはCity & Stateに対し、地域安全局がリャン殺害への市の対応に加わるべきだったと述べ、後退ではなく前進を望むと語った。",
+    "vi": "Jumaane Williams nói với City & State rằng Văn phòng An toàn Cộng đồng lẽ ra phải tham gia phản ứng của thành phố trước vụ sát hại Liang, và mong thấy tiến triển chứ không phải đi lùi."
+   },
+   "source": "https://www.newsweek.com/zohran-mamdani-socialism-dsa-12854997",
+   "quote": "hoping to see movement forward during these moments",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-23",
+   "review_note": "Drafted by claude-sonnet-5-5. No violence named in the quote; he said the Office of Community Safety should have been part of the response to Liang's killing (specific measure). Exact date unknown, so the default 2026-12-22 is use"
   }
  ],
  "silence_checked": [],
