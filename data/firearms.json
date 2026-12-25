@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-25",
   "federal": {
     "who": {
       "en": "US citizens and lawful permanent residents (green card holders) may buy and possess guns and ammunition if they are not in a prohibited category. People unlawfully in the US, and people admitted on a nonimmigrant visa (such as H-1B or F-1), are generally prohibited under 18 U.S.C. 922(g)(5) unless an exception applies. State and local law can add more requirements.",
@@ -767,8 +767,8 @@
         "zh": "无论隐蔽还是公开携带，都需要州警察局签发的携枪许可证（Wear and Carry Permit），马州没有免证携枪。申请人须年满21岁，完成16小时认证课程并通过射击考核（续期8小时），并在马里兰州做LiveScan指纹。首次申请费125美元、续期75美元，审批最长可达90天；首证有效期约2年，续期3年。马里兰州不承认任何其他州的持枪证。"
       },
       "weapons": {
-        "en": "Maryland bans buying, selling, possessing or bringing in listed assault weapons (those lawfully owned before October 1, 2013 are grandfathered). Selling, buying or receiving magazines over 10 rounds is banned, though possession is not. Dealers may only sell handguns on the state's Handgun Roster; there is no ammunition background check, but handgun ammunition cannot be sold to anyone under 21.",
-        "zh": "马里兰州禁止购买、出售、持有或带入列明的突击武器（2013年10月1日前合法拥有的可保留）。禁止买卖或接收超过10发的弹匣，但不禁止持有。枪店只能出售列入州手枪名单（Handgun Roster）的手枪；没有弹药背景调查，但不得向21岁以下的人出售手枪弹药。"
+        "en": "Maryland bans buying, selling, possessing or bringing in listed assault weapons (those lawfully owned before October 1, 2013 are grandfathered). Selling, buying or receiving magazines over 10 rounds is banned, though possession is not. Dealers may only sell handguns on the state's Handgun Roster; there is no ammunition background check, but handgun ammunition cannot be sold to anyone under 21. From January 1, 2027, buying, selling or transferring \"machine gun convertible pistols\" (certain semi-automatic pistols that can be easily converted to automatic fire) is banned; ones you already lawfully own may be kept.",
+        "zh": "马里兰州禁止购买、出售、持有或带入列明的突击武器（2013年10月1日前合法拥有的可保留）。禁止买卖或接收超过10发的弹匣，但不禁止持有。枪店只能出售列入州手枪名单（Handgun Roster）的手枪；没有弹药背景调查，但不得向21岁以下的人出售手枪弹药。从2027年1月1日起，禁止买卖或转让“可改装为机枪的手枪”（某些容易改成全自动的半自动手枪）；此前合法拥有的可以保留。"
       },
       "places": {
         "en": "Even with a permit you may not carry on mass transit vehicles, in government buildings, schools, colleges, hospitals and health care facilities, museums, stadiums, amusement parks, racetracks, casinos, state parks and forests, polling places, or places licensed to serve alcohol or cannabis for on-site use, and within 1,000 feet of a public demonstration after police notice. The rule that you need the owner's express permission to carry on private property open to the public was struck down, so stores and other businesses allow carry unless the owner says no.",
@@ -802,6 +802,10 @@
         {
           "label": "Kipke v. Moore, 4th Cir. Jan. 20, 2026 (opinion)",
           "url": "https://caselaw.findlaw.com/court/us-4th-circuit/118113804.html"
+        },
+        {
+          "label": "Maryland SB 334 (2026), convertible pistols",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0334"
         }
       ],
       "uncertain": "Kipke v. Moore: the 4th Circuit (Jan 20, 2026) upheld the SB 1 sensitive-place bans including mass transit (Transp. 7-705), alcohol-serving places and the 1,000-foot demonstration rule, and struck the private-property-open-to-public default rule; MSP says cert was denied and the mandate issued Nov 18, 2026, but I did not find the cert-denial date. Whether the consent rule still applies to private property NOT open to the public (e.g. someone's home) is unclear (plaintiffs lacked standing). Whether Maryland's transit carry ban (Transp. 7-705) covers WMATA Metro in Maryland, not only MTA vehicles, is not confirmed; older news says WMATA follows local law, and carry is banned on Metro in DC. Nonresident Wear and Carry permits: MSP requires Maryland LiveScan fingerprints; I did not find an MSP page detailing the nonresident process. Handgun Roster and the under-21 handgun ammunition rule are from statute (Public Safety 5-134 for ammo); I did not read the roster page. One-handgun-per-30-days rule (Public Safety 5-128) not verified, so omitted."
@@ -1015,8 +1019,8 @@
         "zh": "执照是自愿的，但向县 sheriff 申请的 Concealed Handgun License（CHL）在外州、酒吧以及开车进入学校区域时仍有用。须年满21岁并完成8小时培训（其中2小时为现场靶场实弹）；在俄亥俄州居住满5年者费用为$67（否则另加 FBI 背景调查费），sheriff 须在45天内作出决定。非居民仅在俄亥俄州工作时可申请；执照有效期5年。"
       },
       "weapons": {
-        "en": "Ohio has no state assault weapons ban, no magazine limit, no ammunition background check and no handgun roster. Machine guns, suppressors and similar items are 'dangerous ordnance' under state law and follow federal NFA rules.",
-        "zh": "俄亥俄州没有州级攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名册。机枪、消音器等属于州法中的“dangerous ordnance”，须遵守联邦 NFA 规定。"
+        "en": "Ohio has no state assault weapons ban, no magazine limit, no ammunition background check and no handgun roster. Machine guns, suppressors and similar items are 'dangerous ordnance' under state law and follow federal NFA rules. From February 23, 2027 (SB 214), Ohio takes suppressors and sawed-off firearms off its dangerous ordnance list; federal NFA rules still apply.",
+        "zh": "俄亥俄州没有州级攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名册。机枪、消音器等属于州法中的“dangerous ordnance”，须遵守联邦 NFA 规定。从2027年2月23日起（SB 214），俄亥俄州把消音器和锯短枪管的枪支移出“dangerous ordnance”名单；联邦 NFA 规定仍然适用。"
       },
       "places": {
         "en": "With or without a license you may not carry in police stations, jails, airport areas past security, courthouses, school safety zones, college property (except locked in your car), places of worship that do not allow it, and most government buildings. In bars only CHL holders may carry, and only if not drinking; only CHL holders may keep a gun locked in a car in a school zone. Private owners may post no-gun signs, and ignoring one is criminal trespass.",
@@ -1050,6 +1054,10 @@
         {
           "label": "ORC 2923.21 - Age limits on selling firearms",
           "url": "https://codes.ohio.gov/ohio-revised-code/section-2923.21"
+        },
+        {
+          "label": "Ohio SB 214 (136th General Assembly), suppressors",
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb214"
         }
       ],
       "uncertain": "No state waiting period or purchase permit is stated from the absence of such provisions in ORC Chapter 2923, not from a single official page; the AG concealed carry manual PDF could not be read. Not confirmed: whether an Ohio CHL currently counts with ATF as a NICS alternative (the AG newsletter says it exempts holders from the purchase background check; ATF chart was not reachable); local transit agency rules (no state transit ban found); city ordinances (e.g. Columbus) that conflict with state preemption and have been in litigation. A pending bill (S.B. 278, 136th GA) would lower the carry age to 18; it was not confirmed enacted."

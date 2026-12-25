@@ -21,13 +21,13 @@
   "vi": "Ga Fort Hamilton Parkway (tuyến D), Brooklyn, New York"
  },
  "summary": {
-  "zh": "2026 年 11 月 25 日晚，42 岁的厨师梁杰财在布鲁克林 D 线 Fort Hamilton Parkway 站站台遭一群青少年殴打，重伤昏迷，12 月 4 日不治。三名未成年人被捕，其中 17 岁嫌犯已被以谋杀罪起诉。截至 12 月 19 日，没有仇恨罪指控。",
-  "en": "On the night of Nov. 25, 2026, Liang, a 42-year-old chef, was beaten by a group of teenagers on the platform of the D-line Fort Hamilton Parkway station in Brooklyn. He died of his injuries on Dec. 4. Three minors were arrested; the 17-year-old has been indicted for murder. As of Dec. 19 there are no hate-crime charges.",
-  "es": "La noche del 25 de noviembre de 2026, Liang, cocinero de 42 años, fue golpeado por un grupo de adolescentes en el andén de la estación Fort Hamilton Parkway (línea D) en Brooklyn. Murió el 4 de diciembre. Tres menores fueron detenidos; el de 17 años fue acusado de asesinato. Al 19 de diciembre no hay cargos por delito de odio.",
-  "fr": "Le soir du 25 novembre 2026, Liang, cuisinier de 42 ans, a été frappé par un groupe d'adolescents sur le quai de la station Fort Hamilton Parkway (ligne D) à Brooklyn. Il est mort le 4 décembre. Trois mineurs ont été arrêtés ; celui de 17 ans a été inculpé de meurtre. Au 19 décembre, aucune inculpation pour crime de haine.",
-  "ko": "2026년 11월 25일 밤, 42세 요리사 재키 량이 브루클린 D선 Fort Hamilton Parkway역 승강장에서 10대 무리에게 폭행당했다. 그는 12월 4일 부상으로 숨졌다. 미성년자 3명이 체포됐으며, 17세 용의자는 살인 혐의로 기소됐다. 12월 19일 현재 증오범죄 혐의는 적용되지 않았다.",
-  "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の容疑者が殺人罪で起訴された。12月19日時点でヘイトクライムの罪には問われていない。",
-  "vi": "Tối ngày 25/11/2026, Liang, một đầu bếp 42 tuổi, bị một nhóm thiếu niên đánh trên sân ga Fort Hamilton Parkway tuyến D ở Brooklyn. Ông qua đời vì thương tích vào ngày 4/12. Ba trẻ vị thành niên bị bắt; nghi phạm 17 tuổi đã bị truy tố tội giết người. Tính đến ngày 19/12, chưa có cáo buộc tội thù ghét."
+  "zh": "2026 年 11 月 25 日晚，42 岁的厨师梁杰财在布鲁克林 D 线 Fort Hamilton Parkway 站站台遭一群青少年殴打，重伤昏迷，12 月 4 日不治。三名未成年人被捕，其中 17 岁嫌犯已被以谋杀罪起诉。截至 12 月 25 日，没有仇恨罪指控。",
+  "en": "On the night of Nov. 25, 2026, Liang, a 42-year-old chef, was beaten by a group of teenagers on the platform of the D-line Fort Hamilton Parkway station in Brooklyn. He died of his injuries on Dec. 4. Three minors were arrested; the 17-year-old has been indicted for murder. As of Dec. 25 there are no hate-crime charges.",
+  "es": "La noche del 25 de noviembre de 2026, Liang, cocinero de 42 años, fue golpeado por un grupo de adolescentes en el andén de la estación Fort Hamilton Parkway (línea D) en Brooklyn. Murió el 4 de diciembre. Tres menores fueron detenidos; el de 17 años fue acusado de asesinato. Al 25 de diciembre no hay cargos por delito de odio.",
+  "fr": "Le soir du 25 novembre 2026, Liang, cuisinier de 42 ans, a été frappé par un groupe d'adolescents sur le quai de la station Fort Hamilton Parkway (ligne D) à Brooklyn. Il est mort le 4 décembre. Trois mineurs ont été arrêtés ; celui de 17 ans a été inculpé de meurtre. Au 25 décembre, aucune inculpation pour crime de haine.",
+  "ko": "2026년 11월 25일 밤, 42세 요리사 재키 량이 브루클린 D선 Fort Hamilton Parkway역 승강장에서 10대 무리에게 폭행당했다. 그는 12월 4일 부상으로 숨졌다. 미성년자 3명이 체포됐으며, 17세 용의자는 살인 혐의로 기소됐다. 12월 25일 현재 증오범죄 혐의는 적용되지 않았다.",
+  "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の容疑者が殺人罪で起訴された。12月25日時点でヘイトクライムの罪には問われていない。",
+  "vi": "Tối ngày 25/11/2026, Liang, một đầu bếp 42 tuổi, bị một nhóm thiếu niên đánh trên sân ga Fort Hamilton Parkway tuyến D ở Brooklyn. Ông qua đời vì thương tích vào ngày 4/12. Ba trẻ vị thành niên bị bắt; nghi phạm 17 tuổi đã bị truy tố tội giết người. Tính đến ngày 25/12, chưa có cáo buộc tội thù ghét."
  },
  "timeline": [
   {
@@ -155,6 +155,21 @@
    "drafted": true
   },
   {
+   "date": "2026-12-16",
+   "sources": [
+    "https://www.yahoo.com/news/us/articles/fbi-nyc-director-barnacle-says-110000072.html"
+   ],
+   "text": {
+    "zh": "FBI 纽约分局负责人 James Barnacle 在电台节目中说，联邦政府正在研究本案的各种途径，但不肯说是否会接手起诉。",
+    "en": "James Barnacle, head of the FBI's New York office, says on the radio that the federal government is looking at all avenues on this case, but will not say whether it will take over the prosecution.",
+    "es": "James Barnacle, jefe del FBI en Nueva York, dice en la radio que el gobierno federal estudia todas las vías en este caso, pero no aclara si asumirá la acusación.",
+    "fr": "James Barnacle, chef du FBI à New York, déclare à la radio que le gouvernement fédéral examine toutes les pistes dans cette affaire, sans dire s’il reprendra les poursuites.",
+    "ko": "FBI 뉴욕지부 책임자 James Barnacle이 라디오에서 연방정부가 이 사건에 대해 모든 방안을 검토하고 있다고 말했으나, 기소를 넘겨받을지는 밝히지 않았다.",
+    "ja": "FBIニューヨーク支局の責任者James Barnacle氏がラジオで、連邦政府は本件についてあらゆる手段を検討していると述べたが、訴追を引き継ぐかは明言しなかった。",
+    "vi": "James Barnacle, người đứng đầu FBI tại New York, nói trên radio rằng chính phủ liên bang đang xem xét mọi hướng trong vụ này, nhưng không cho biết có tiếp nhận việc truy tố hay không."
+   }
+  },
+  {
    "date": "2026-12-17",
    "sources": [
     "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
@@ -203,6 +218,22 @@
     "vi": "Phiên Tòa Gia đình tiếp theo của hai nghi phạm 13 và 15 tuổi."
    },
    "upcoming": true
+  },
+  {
+   "date": "2027-01-12",
+   "upcoming": true,
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/21/3460/"
+   ],
+   "text": {
+    "zh": "纽约市议会就地铁安全举行听证会，将质询市警局并听取公众意见。",
+    "en": "The New York City Council holds a hearing on subway safety, questioning the NYPD and taking public testimony.",
+    "es": "El Concejo Municipal de Nueva York celebra una audiencia sobre la seguridad en el metro, con preguntas al NYPD y testimonios del público.",
+    "fr": "Le conseil municipal de New York tient une audition sur la sécurité du métro : questions au NYPD et témoignages du public.",
+    "ko": "뉴욕시의회가 지하철 안전 청문회를 열어 뉴욕경찰에 질의하고 시민 의견을 듣는다.",
+    "ja": "ニューヨーク市議会が地下鉄の安全に関する公聴会を開き、市警への質問と市民の意見聴取を行う。",
+    "vi": "Hội đồng Thành phố New York tổ chức điều trần về an toàn tàu điện ngầm, chất vấn NYPD và lắng nghe ý kiến người dân."
+   }
   },
   {
    "date": "2027-02-08",
@@ -343,16 +374,16 @@
     "vi": "Bang New York · dự luật"
    },
    "status": {
-    "zh": "两院法典委员会审议中；参议院版本 12-16 已修订",
-    "en": "In Assembly and Senate Codes committees; Senate version amended 12-16",
-    "es": "En los comités de Códigos de ambas cámaras; versión del Senado enmendada el 12-16",
-    "fr": "En commission des codes dans les deux chambres ; version du Sénat amendée le 12-16",
-    "ko": "양원 법제위원회 심의 중, 상원안 12-16 수정",
-    "ja": "両院の法典委員会で審議中。上院版は12-16に修正",
-    "vi": "Đang ở ủy ban Bộ luật của hai viện; bản Thượng viện sửa đổi ngày 12-16"
+    "zh": "众议院版本在法典委员会；参议院版本 12-23 已终止",
+    "en": "Assembly version in Codes Committee; Senate version ended 12-23",
+    "es": "Versión de la Asamblea en el comité de Códigos; la del Senado terminó el 12-23",
+    "fr": "Version de l’Assemblée en commission des codes ; celle du Sénat close le 12-23",
+    "ko": "하원안은 법제위원회 계류, 상원안은 12-23 종료",
+    "ja": "下院版は法典委員会で審議中、上院版は12-23に終了",
+    "vi": "Bản Hạ viện ở ủy ban Bộ luật; bản Thượng viện đã chấm dứt ngày 12-23"
    },
    "state": "pending",
-   "checked": "2026-12-19",
+   "checked": "2026-12-25",
    "summary": {
     "zh": "在车站、车厢等公共交通场所犯下特定罪行的，按高一级罪名论处；新设“公共交通鲁莽危害罪”（A-I 级重罪）。",
     "en": "Specified crimes committed on public transit (stations, trains, buses) are charged one degree higher; reckless endangerment on public transit becomes a class A-I felony.",
@@ -363,13 +394,13 @@
     "vi": "Một số tội phạm trên phương tiện công cộng (nhà ga, tàu, xe buýt) bị xử nặng hơn một bậc; hành vi gây nguy hiểm liều lĩnh trên phương tiện công cộng thành trọng tội loại A-I."
    },
    "relation": {
-    "zh": "2026-05-01 提出。案发后，12-12 由州众议院主提案人更名为《梁杰财公共安全法》，并扩大适用于未成年人。12-16，州参议院版本修订为 S9938A，定名“Jacky's law”，并规定：在公共交通场所犯 B 级及以上重罪的，不得适用青少年犯（youthful offender）身份。",
-    "en": "Introduced 2026-05-01. After the attack, on 12-12, the Assembly sponsor renamed it for Jacky Liang and extended it to minors. On 12-16 the Senate version was amended (S9938A): it is now titled \"Jacky's law\" and bars youthful offender status for class B or higher felonies committed on public transit.",
-    "es": "Presentado el 2026-05-01. Tras el ataque, el 12-12, su autor en la Asamblea le dio el nombre de Jacky Liang y lo amplió a menores. El 12-16 se enmendó la versión del Senado (S9938A): ahora se titula «Jacky's law» y excluye la condición de joven infractor para delitos graves de clase B o superior cometidos en el transporte público.",
-    "fr": "Déposé le 2026-05-01. Après l’agression, le 12-12, son auteur à l’Assemblée l’a renommé d’après Jacky Liang et l’a étendu aux mineurs. Le 12-16, la version du Sénat a été amendée (S9938A) : elle s’intitule désormais « Jacky's law » et exclut le statut de jeune délinquant pour les crimes de classe B ou plus commis dans les transports publics.",
-    "ko": "2026-05-01 발의. 사건 후 12-12 주하원 대표 발의자가 재키 량의 이름으로 개칭하고 미성년자까지 적용을 넓혔습니다. 12-16 상원안이 수정(S9938A)되어 “Jacky's law”로 명명되었고, 대중교통에서 B급 이상 중범죄를 저지른 경우 청소년범(youthful offender) 지위를 인정하지 않도록 했습니다.",
-    "ja": "2026-05-01提出。事件後の12-12、州下院の提出者がジャッキー・リャンさんの名を冠し、未成年者にも適用を広げました。12-16に上院版が修正され（S9938A）、「Jacky's law」と名付けられ、公共交通機関でのB級以上の重罪には青少年犯（youthful offender）の扱いを認めないと定めました。",
-    "vi": "Đề xuất ngày 2026-05-01. Sau vụ tấn công, ngày 12-12, người đề xuất ở Hạ viện đổi tên theo Jacky Liang và mở rộng áp dụng cho trẻ vị thành niên. Ngày 12-16, bản Thượng viện được sửa đổi (S9938A): nay mang tên “Jacky's law” và không cho hưởng quy chế phạm nhân trẻ (youthful offender) với trọng tội loại B trở lên trên phương tiện công cộng."
+    "zh": "2026-05-01 提出。案发后，12-12 州众议院主提案人宣布将以梁杰财命名，并扩大适用于未成年人；截至 12-25，官方记录中的众议院版本尚未修改。12-16，州参议院版本修订为 S9938A，定名“Jacky's law”，并规定：在公共交通场所犯 B 级及以上重罪的，不得适用青少年犯（youthful offender）身份。12-23，官方记录显示 S9938A 的生效条款被删除（enacting clause stricken），这一版本不再推进；我们没有找到公开说明的原因。2026 年底前未通过的法案，须在 2027 年新会期重新提出。",
+    "en": "Introduced 2026-05-01. After the attack, on 12-12, the Assembly sponsor said he would name it for Jacky Liang and extend it to minors; as of 12-25 the official record shows no amendment to the Assembly version. On 12-16 the Senate version was amended (S9938A), titled \"Jacky's law\", to bar youthful offender status for class B or higher felonies committed on public transit. On 12-23 the official record shows S9938A's enacting clause was stricken, so that version no longer moves forward; we found no public explanation. Bills not passed by the end of 2026 must be reintroduced in the 2027 session.",
+    "es": "Presentado el 2026-05-01. Tras el ataque, el 12-12, su autor en la Asamblea dijo que le daría el nombre de Jacky Liang y lo ampliaría a menores; al 12-25 el registro oficial no muestra enmiendas a la versión de la Asamblea. El 12-16 se enmendó la versión del Senado (S9938A), titulada «Jacky's law», para excluir la condición de joven infractor en delitos graves de clase B o superior cometidos en el transporte público. El 12-23 el registro oficial muestra que se suprimió la cláusula de promulgación de la S9938A, por lo que esa versión ya no avanza; no encontramos una explicación pública. Los proyectos no aprobados antes de terminar 2026 deben presentarse de nuevo en la sesión de 2027.",
+    "fr": "Déposé le 2026-05-01. Après l’agression, le 12-12, son auteur à l’Assemblée a dit qu’il lui donnerait le nom de Jacky Liang et l’étendrait aux mineurs ; au 12-25, le registre officiel n’indique aucun amendement à la version de l’Assemblée. Le 12-16, la version du Sénat a été amendée (S9938A), intitulée « Jacky's law », pour exclure le statut de jeune délinquant pour les crimes de classe B ou plus commis dans les transports publics. Le 12-23, le registre officiel indique que la clause de promulgation de la S9938A a été supprimée : cette version n’avance plus ; nous n’avons trouvé aucune explication publique. Les projets non adoptés avant fin 2026 doivent être redéposés pour la session 2027.",
+    "ko": "2026-05-01 발의. 사건 후 12-12 주하원 대표 발의자가 재키 량의 이름을 붙이고 미성년자까지 적용을 넓히겠다고 밝혔으나, 12-25 현재 공식 기록에 하원안 수정은 없습니다. 12-16 상원안이 수정(S9938A)되어 “Jacky's law”로 명명되었고, 대중교통에서 B급 이상 중범죄를 저지른 경우 청소년범(youthful offender) 지위를 인정하지 않도록 했습니다. 12-23 공식 기록에 S9938A의 시행 조항이 삭제(enacting clause stricken)된 것으로 나와 이 안은 더 이상 진행되지 않습니다. 공개된 이유는 찾지 못했습니다. 2026년 말까지 통과되지 않은 법안은 2027년 회기에 다시 발의해야 합니다.",
+    "ja": "2026-05-01提出。事件後の12-12、州下院の提出者がジャッキー・リャンさんの名を冠し、未成年者にも適用を広げると表明しましたが、12-25時点の公式記録では下院版は修正されていません。12-16に上院版が修正され（S9938A）、「Jacky's law」と名付けられ、公共交通機関でのB級以上の重罪には青少年犯（youthful offender）の扱いを認めないと定めました。12-23の公式記録ではS9938Aの制定条項が削除（enacting clause stricken）され、この版は進まなくなりました。公表された理由は見つかっていません。2026年末までに成立しない法案は、2027年の会期に再提出が必要です。",
+    "vi": "Đề xuất ngày 2026-05-01. Sau vụ tấn công, ngày 12-12, người đề xuất ở Hạ viện nói sẽ đặt tên theo Jacky Liang và mở rộng áp dụng cho trẻ vị thành niên; đến 12-25, hồ sơ chính thức chưa ghi nhận sửa đổi nào ở bản Hạ viện. Ngày 12-16, bản Thượng viện được sửa đổi (S9938A), mang tên “Jacky's law”, không cho hưởng quy chế phạm nhân trẻ (youthful offender) với trọng tội loại B trở lên trên phương tiện công cộng. Ngày 12-23, hồ sơ chính thức cho thấy điều khoản ban hành của S9938A đã bị gạch bỏ (enacting clause stricken), nên bản này không được xúc tiến nữa; chúng tôi không tìm thấy lời giải thích công khai. Dự luật chưa thông qua trước cuối năm 2026 phải được trình lại trong kỳ họp 2027."
    },
    "people": [
     {
@@ -447,6 +478,77 @@
    "group": "new",
    "id": "",
    "name": {
+    "zh": "“Jacky's Law”（Lanza 提案）",
+    "en": "\"Jacky's Law\" (Lanza proposal)",
+    "es": "«Jacky's Law» (propuesta de Lanza)",
+    "fr": "« Jacky's Law » (proposition de Lanza)",
+    "ko": "“Jacky's Law”(란자 의원안)",
+    "ja": "「Jacky's Law」（ランザ議員案）",
+    "vi": "“Jacky's Law” (đề xuất của Lanza)"
+   },
+   "where": {
+    "zh": "纽约州 · 法案",
+    "en": "New York State · bill",
+    "es": "Estado de Nueva York · proyecto de ley",
+    "fr": "État de New York · projet de loi",
+    "ko": "뉴욕주 · 법안",
+    "ja": "ニューヨーク州・法案",
+    "vi": "Bang New York · dự luật"
+   },
+   "status": {
+    "zh": "12-16 宣布；官方网站尚未查到编号",
+    "en": "Announced 12-16; no bill number found in official records",
+    "es": "Anunciada el 12-16; sin número en los registros oficiales",
+    "fr": "Annoncée le 12-16 ; aucun numéro dans les registres officiels",
+    "ko": "12-16 발표, 공식 기록에서 법안 번호 미확인",
+    "ja": "12-16に発表。公式記録に法案番号は見当たらず",
+    "vi": "Công bố 12-16; chưa thấy số hiệu trong hồ sơ chính thức"
+   },
+   "state": "announced",
+   "checked": "2026-12-25",
+   "summary": {
+    "zh": "12 岁及以上、被控杀人或特定暴力重罪的人，一律由成人刑事法庭审理；定罪后不得适用青少年犯（youthful offender）身份。",
+    "en": "People 12 and older charged with homicide or specified violent crimes would be tried in adult criminal court, and could not receive youthful offender status if convicted.",
+    "es": "Las personas de 12 años o más acusadas de homicidio o de ciertos delitos violentos serían juzgadas en un tribunal penal de adultos y, si son condenadas, no podrían recibir la condición de joven infractor.",
+    "fr": "Les personnes de 12 ans et plus poursuivies pour homicide ou certains crimes violents seraient jugées par un tribunal pénal pour adultes et ne pourraient pas obtenir le statut de jeune délinquant en cas de condamnation.",
+    "ko": "살인이나 특정 강력범죄로 기소된 12세 이상은 성인 형사법원에서 재판하고, 유죄가 되면 청소년범(youthful offender) 지위를 인정하지 않습니다.",
+    "ja": "殺人または特定の暴力犯罪で起訴された12歳以上を成人の刑事裁判所で裁き、有罪となった場合は青少年犯（youthful offender）の扱いを認めません。",
+    "vi": "Người từ 12 tuổi trở lên bị truy tố tội giết người hoặc một số tội bạo lực sẽ bị xét xử ở tòa hình sự người lớn và không được hưởng quy chế phạm nhân trẻ (youthful offender) nếu bị kết án."
+   },
+   "relation": {
+    "zh": "以梁杰财命名，因本案提出。本案最小的嫌犯案发时 12 岁，按现行法律只能由家事法庭审理。它和上面的 S9938A 是两项不同的提案。",
+    "en": "Named for Jacky Liang and proposed because of this case. The youngest suspect was 12 at the time and, under current law, can only be tried in Family Court. It is a different proposal from S9938A above.",
+    "es": "Lleva el nombre de Jacky Liang y surge de este caso. El sospechoso más joven tenía 12 años y, según la ley actual, solo puede ser juzgado en el Tribunal de Familia. Es distinta de la S9938A anterior.",
+    "fr": "Porte le nom de Jacky Liang et découle de cette affaire. Le plus jeune suspect avait 12 ans et, selon la loi actuelle, ne peut être jugé qu’au tribunal des affaires familiales. À distinguer de la S9938A ci-dessus.",
+    "ko": "재키 량의 이름을 땄으며 이 사건을 계기로 나왔습니다. 가장 어린 용의자는 당시 12세로, 현행법상 가정법원에서만 재판할 수 있습니다. 위의 S9938A와는 다른 제안입니다.",
+    "ja": "ジャッキー・リャンさんの名を冠し、本件を受けて提案されました。最年少の容疑者は当時12歳で、現行法では家庭裁判所でしか裁けません。上のS9938Aとは別の提案です。",
+    "vi": "Mang tên Jacky Liang và ra đời vì vụ này. Nghi phạm nhỏ nhất khi đó 12 tuổi và theo luật hiện hành chỉ có thể bị xét xử ở Tòa Gia đình. Đây là đề xuất khác với S9938A ở trên."
+   },
+   "people": [
+    {
+     "role": "sponsor_senate",
+     "name": "Andrew Lanza"
+    }
+   ],
+   "links": [
+    {
+     "url": "https://www.ibtimes.co.uk/new-york-bill-adult-court-12-year-olds-homicide-1839764",
+     "label": {
+      "zh": "提案内容（新闻）",
+      "en": "What it proposes (news)",
+      "es": "Qué propone (noticia)",
+      "fr": "Contenu (article)",
+      "ko": "제안 내용(뉴스)",
+      "ja": "提案の内容（記事）",
+      "vi": "Nội dung đề xuất (tin tức)"
+     }
+    }
+   ]
+  },
+  {
+   "group": "new",
+   "id": "",
+   "name": {
     "zh": "Trump 行政令《建立打击暴力犯罪全国协定》",
     "en": "Executive order: Establishing the National Compact to Defeat Violent Crime",
     "es": "Orden ejecutiva: Pacto Nacional para Derrotar el Crimen Violento",
@@ -474,7 +576,7 @@
     "vi": "Ký ngày 2026-12-10"
    },
    "state": "done",
-   "checked": "2026-12-19",
+   "checked": "2026-12-25",
    "summary": {
     "zh": "要求司法部在 45 天内起草示范州法，各州自愿加入，加入的州在联邦拨款等方面优先。示范法包括：犯下严重暴力罪行的未成年人按成年人起诉，部分暴力重罪最低刑期 30 年，第三次严重重罪判终身监禁不得假释。行政令本身不改变任何州法。截至 12-16，11 个州的 10 位州长和 4 位候任州长已联名致信支持，其中没有纽约州。",
     "en": "Directs the Justice Department to draft model state laws within 45 days; states may join and get priority for some federal grants. The model laws include trying minors who commit serious violent crimes as adults, a 30-year minimum for some violent felonies, and life without parole for a third serious felony. The order itself changes no state law. By 12-16, 10 governors and 4 governors-elect from 11 states had signed a letter of support; New York was not among them.",
@@ -562,7 +664,7 @@
     "vi": "Đang có hiệu lực"
    },
    "state": "done",
-   "checked": "2026-12-19",
+   "checked": "2026-12-25",
    "summary": {
     "zh": "把成人刑事责任年龄提高到 18 岁：2018 年 10 月起适用于 16 岁，2019 年 10 月起适用于 17 岁。多数 16、17 岁被告的案件改由家事法庭或刑事法院的青少年庭审理。",
     "en": "Raised the age of criminal responsibility to 18: from October 2018 for 16-year-olds and October 2019 for 17-year-olds. Most cases against 16- and 17-year-olds go to Family Court or a youth part of criminal court.",
@@ -631,7 +733,7 @@
     "vi": "Đang có hiệu lực; sửa đổi năm 2020, 2022, 2023"
    },
    "state": "done",
-   "checked": "2026-12-19",
+   "checked": "2026-12-25",
    "summary": {
     "zh": "2020 年 1 月起，多数轻罪和非暴力重罪的被告不能再被判处现金保释，通常在等待审判期间获释，可附带条件。之后三次修订扩大了可以保释的罪名，并给法官更多裁量权。",
     "en": "From January 2020, judges can no longer set cash bail for most misdemeanors and non-violent felonies; those defendants are usually released before trial, sometimes with conditions. Three later amendments widened the charges that allow bail and gave judges more discretion.",
@@ -701,7 +803,7 @@
     "vi": "Thống đốc ký tháng 11/2026"
    },
    "state": "done",
-   "checked": "2026-12-19",
+   "checked": "2026-12-25",
    "summary": {
     "zh": "法官、检察官和被告三方同意、且符合“司法利益”时，法院可以接受低于法定最低刑期的认罪协议。",
     "en": "When the judge, the prosecutor and the defendant all agree and it serves the interest of justice, a court may accept a plea below the statutory minimum.",
@@ -754,8 +856,54 @@
    ]
   }
  ],
- "similar_checked": "2026-12-19",
+ "similar_checked": "2026-12-25",
  "similar_attacks": [
+  {
+   "id": "caltrain-shao",
+   "date": "2026-12-10",
+   "hate": "unknown",
+   "place": {
+    "zh": "加州 Caltrain 列车，Mountain View 开往旧金山",
+    "en": "Caltrain from Mountain View to San Francisco, California",
+    "es": "Caltrain de Mountain View a San Francisco, California",
+    "fr": "Caltrain de Mountain View à San Francisco, Californie",
+    "ko": "캘리포니아 칼트레인, 마운틴뷰발 샌프란시스코행",
+    "ja": "カリフォルニア州カルトレイン、マウンテンビュー発サンフランシスコ行き",
+    "vi": "Tàu Caltrain từ Mountain View đến San Francisco, California"
+   },
+   "title": {
+    "zh": "Oliver Shao 在列车上被踢打、威胁",
+    "en": "Oliver Shao kicked and threatened on the train",
+    "es": "Oliver Shao, pateado y amenazado en el tren",
+    "fr": "Oliver Shao frappé à coups de pied et menacé dans le train",
+    "ko": "올리버 샤오, 열차에서 발길질과 위협 당해",
+    "ja": "オリバー・シャオさん、車内で蹴られ脅される",
+    "vi": "Oliver Shao bị đá và đe dọa trên tàu"
+   },
+   "text": {
+    "zh": "旧金山居民 Oliver Shao 说，他乘车回家途中，一名女子无故踢了他三下，嘲笑他的口音，还说“你就是下一个”；他认为这是指梁杰财遇害。他用手机拍下了过程；视频中该女子否认踢人。San Mateo 县警长办公室已锁定一名相关人员，调查结束后将交检方审查。截至 12-25，未见起诉的报道。",
+    "en": "Oliver Shao, a San Francisco resident, says a woman kicked him three times without provocation on his ride home, mocked his accent and told him \"You're going to be the next one\", which he took as a reference to Liang's killing. He recorded it on his phone; she denied kicking him. The San Mateo County Sheriff's Office has identified a person of interest and will send the case to prosecutors for review. No charges had been reported as of 12-25.",
+    "es": "Oliver Shao, vecino de San Francisco, dice que una mujer le dio tres patadas sin motivo cuando volvía a casa, se burló de su acento y le dijo «tú vas a ser el siguiente», lo que él entendió como una referencia al asesinato de Liang. Lo grabó con el móvil; ella negó haberlo pateado. La Oficina del Sheriff del condado de San Mateo identificó a una persona de interés y enviará el caso a la fiscalía. Al 12-25 no se había informado de cargos.",
+    "fr": "Oliver Shao, habitant de San Francisco, dit qu’une femme lui a donné trois coups de pied sans raison sur le trajet du retour, s’est moquée de son accent et lui a dit « tu seras le prochain », ce qu’il a compris comme une allusion au meurtre de Liang. Il a filmé la scène ; elle a nié l’avoir frappé. Le bureau du shérif du comté de San Mateo a identifié une personne d’intérêt et transmettra le dossier au parquet. Au 12-25, aucune inculpation n’avait été signalée.",
+    "ko": "샌프란시스코 주민 올리버 샤오 씨는 귀갓길 열차에서 한 여성이 이유 없이 세 번 발로 차고 억양을 조롱하며 “다음은 너”라고 말했다고 합니다. 그는 이를 량 씨 피살을 가리킨 말로 받아들였습니다. 휴대전화로 촬영했으며, 여성은 발로 찬 사실을 부인했습니다. 샌머테이오 카운티 보안관실은 관련 인물을 특정했고 수사 후 검찰에 넘길 예정입니다. 12-25 현재 기소 보도는 없습니다.",
+    "ja": "サンフランシスコ在住のオリバー・シャオさんは、帰宅中の車内で女に理由なく3回蹴られ、なまりをからかわれ、「次はお前だ」と言われたと話しています。梁さんの殺害を指す言葉だと受け止めました。携帯電話で撮影しており、女は蹴ったことを否定しました。サンマテオ郡保安官事務所は関係者を特定し、捜査後に検察へ送る予定です。12-25時点で起訴の報道はありません。",
+    "vi": "Oliver Shao, cư dân San Francisco, cho biết trên đường về nhà một phụ nữ vô cớ đá anh ba lần, nhại giọng anh và nói “mày sẽ là người tiếp theo”, điều anh hiểu là nhắc đến vụ sát hại Liang. Anh đã quay lại bằng điện thoại; người phụ nữ phủ nhận việc đá anh. Văn phòng Cảnh sát trưởng quận San Mateo đã xác định một người liên quan và sẽ chuyển hồ sơ cho công tố viên. Đến 12-25 chưa có tin về việc truy tố."
+   },
+   "sources": [
+    {
+     "outlet": "KRON4",
+     "url": "https://www.yahoo.com/news/us/articles/no-speak-english-san-francisco-024024310.html"
+    },
+    {
+     "outlet": "NBC Bay Area (via Newsbeep)",
+     "url": "https://www.newsbeep.com/859429/"
+    },
+    {
+     "outlet": "AsAmNews",
+     "url": "https://sanfrancisco.asamnews.com/2026/12/17/anti-asian-harassment-caltrain-attack"
+    }
+   ]
+  },
   {
    "id": "iqbal-ahmed",
    "date": "2023-08-13",
@@ -1397,13 +1545,13 @@
    "tier": "A",
    "party": "D",
    "note": {
-    "zh": "截至 12 月 19 日未以仇恨罪起诉；检察官称目前偏见证据不足，但会审查新证据。",
-    "en": "No hate-crime charges as of Dec. 19; he said evidence of bias is insufficient so far but will review new evidence.",
-    "es": "Sin cargos por delito de odio al 19 de diciembre; afirmó que por ahora no hay pruebas suficientes de sesgo, pero revisará nuevas pruebas.",
-    "fr": "Aucune inculpation pour crime de haine au 19 décembre ; il a dit manquer de preuves de motif haineux pour l'instant, mais examinera tout nouvel élément.",
-    "ko": "12월 19일 현재 증오범죄 혐의 기소는 없음. 그는 지금까지 편견의 증거가 불충분하지만 새로운 증거를 검토하겠다고 밝혔다.",
-    "ja": "12月19日時点でヘイトクライムでの起訴はない。これまでのところ偏見の証拠は不十分だが、新たな証拠を精査するとした。",
-    "vi": "Tính đến ngày 19/12 chưa có cáo buộc tội thù ghét; ông cho biết đến nay chưa đủ bằng chứng về thiên kiến nhưng sẽ xem xét bằng chứng mới."
+    "zh": "截至 12 月 25 日未以仇恨罪起诉；检察官称目前偏见证据不足，但会审查新证据。",
+    "en": "No hate-crime charges as of Dec. 25; he said evidence of bias is insufficient so far but will review new evidence.",
+    "es": "Sin cargos por delito de odio al 25 de diciembre; afirmó que por ahora no hay pruebas suficientes de sesgo, pero revisará nuevas pruebas.",
+    "fr": "Aucune inculpation pour crime de haine au 25 décembre ; il a dit manquer de preuves de motif haineux pour l'instant, mais examinera tout nouvel élément.",
+    "ko": "12월 25일 현재 증오범죄 혐의 기소는 없음. 그는 지금까지 편견의 증거가 불충분하지만 새로운 증거를 검토하겠다고 밝혔다.",
+    "ja": "12月25日時点でヘイトクライムでの起訴はない。これまでのところ偏見の証拠は不十分だが、新たな証拠を精査するとした。",
+    "vi": "Tính đến ngày 25/12 chưa có cáo buộc tội thù ghét; ông cho biết đến nay chưa đủ bằng chứng về thiên kiến nhưng sẽ xem xét bằng chứng mới."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Eric_Gonzalez%2C_2023_%28cropped%29.jpg/250px-Eric_Gonzalez%2C_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4829,6 +4977,47 @@
      "vi": "Tôi tự hào đồng bảo trợ Đạo luật Đào tạo Cảnh sát và Xem xét Độc lập, hỗ trợ đào tạo bắt buộc và bảo đảm điều tra độc lập việc cảnh sát dùng vũ lực chết người."
     }
    }
+  },
+  {
+   "id": "takano",
+   "name": "Mark Takano",
+   "role": "us_rep",
+   "district": "CA-39",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mark_Takano_118th_Congress.jpeg/250px-Mark_Takano_118th_Congress.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Takano_118th_Congress.jpeg",
+    "author": "House Creative Services",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Mark_Takano"
+   },
+   "floyd": {
+    "date": "2020-05-27",
+    "source": "https://x.com/RepMarkTakano/status/1265786331613007872",
+    "quote": "America has a structural racism problem.",
+    "text": {
+     "zh": "时任联邦众议员，称 Floyd 本应还活着",
+     "en": "As a U.S. Representative, said Floyd should be alive today",
+     "es": "Como representante federal, dijo que Floyd debería estar vivo",
+     "fr": "Représentant fédéral, a dit que Floyd devrait être en vie",
+     "ko": "연방 하원의원으로서 플로이드는 살아 있어야 했다고 말함",
+     "ja": "連邦下院議員として、フロイド氏は生きているべきだったと述べた",
+     "vi": "Khi là Hạ nghị sĩ, nói Floyd lẽ ra vẫn còn sống"
+    },
+    "quote_tr": {
+     "zh": "美国存在结构性种族主义问题。",
+     "es": "Estados Unidos tiene un problema de racismo estructural.",
+     "fr": "L’Amérique a un problème de racisme structurel.",
+     "ko": "미국에는 구조적 인종차별 문제가 있다.",
+     "ja": "アメリカには構造的な人種差別の問題がある。",
+     "vi": "Nước Mỹ có vấn đề phân biệt chủng tộc mang tính cấu trúc."
+    }
+   }
   }
  ],
  "records": [
@@ -5580,19 +5769,20 @@
    "type": "A",
    "date": "2026-12-12",
    "summary": {
-    "zh": "将法案 A11222 更名为《梁杰财公共安全法》并扩大适用于未成年人",
-    "en": "Renamed bill A11222 the \"Jacky Liang Public Safety Law\" and extended it to minors",
-    "es": "Rebautizó el proyecto A11222 como «Ley de Seguridad Pública Jacky Liang» y lo amplió a menores",
-    "fr": "A renommé le projet A11222 « loi Jacky Liang sur la sécurité publique » et l'a étendu aux mineurs",
-    "ko": "법안 A11222를 “재키 량 공공안전법”으로 개칭하고 미성년자까지 적용 범위를 확대",
-    "ja": "法案A11222を「ジャッキー・リャン公共安全法」に改称し、対象を未成年者に拡大",
-    "vi": "Đổi tên dự luật A11222 thành “Luật An toàn Công cộng Jacky Liang” và mở rộng áp dụng cho trẻ vị thành niên"
+    "zh": "宣布将法案 A11222 命名为《梁杰财公共安全法》，并扩大适用于未成年人",
+    "en": "Announced that bill A11222 would be named the \"Jacky Liang Public Safety Law\" and extended to minors",
+    "es": "Anunció que el proyecto A11222 se llamaría «Ley de Seguridad Pública Jacky Liang» y se ampliaría a menores",
+    "fr": "A annoncé que le projet A11222 s’appellerait « loi Jacky Liang sur la sécurité publique » et serait étendu aux mineurs",
+    "ko": "법안 A11222를 “재키 량 공공안전법”으로 이름 붙이고 미성년자까지 적용을 넓히겠다고 발표",
+    "ja": "法案A11222を「ジャッキー・リャン公共安全法」と名付け、対象を未成年者に広げると発表",
+    "vi": "Công bố dự luật A11222 sẽ mang tên “Luật An toàn Công cộng Jacky Liang” và mở rộng áp dụng cho trẻ vị thành niên"
    },
    "source": "https://worldjournal.com/wj/story/121470/9936799",
    "kind": "formal",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "review_note": "As of 2026-12-25 the official record shows no amendment to A11222."
   },
   {
    "official": "chang",
@@ -10321,12 +10511,12 @@
     "ja": "Grace Mengは12月23日、Mamdaniとともに連邦政策イニシアチブ「Get Home Safe」を発表した。",
     "vi": "Grace Meng cùng Mamdani đã đưa ra sáng kiến chính sách liên bang 'Get Home Safe' vào ngày 23/12."
    },
-   "source": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfhyfr6654641.shtml",
+   "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
    "kind": "organize",
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-25",
-   "review_note": "Drafted by claude-sonnet-5-5. Article says Meng launched the 'Get Home Safe' federal policy initiative on the 23rd; no bill is mentioned, so it is recorded as a campaign."
+   "review_note": "Drafted by claude-sonnet-5-5. Article says Meng launched the 'Get Home Safe' federal policy initiative on the 23rd; no bill is mentioned, so it is recorded as a campaign. Source replaced 2026-12-25 with the official release: a framework for the new Congress, not yet a bill."
   },
   {
    "official": "mamdani",
@@ -10341,12 +10531,102 @@
     "ja": "Mamdaniは12月23日、Grace Mengとともに連邦政策イニシアチブ「Get Home Safe」を発表した。",
     "vi": "Mamdani cùng Grace Meng đã đưa ra sáng kiến chính sách liên bang 'Get Home Safe' vào ngày 23/12."
    },
-   "source": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfhyfr6654641.shtml",
+   "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
    "kind": "organize",
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-25",
-   "review_note": "Drafted by claude-sonnet-5-5. Article names Zohran Mamdani (mislabeled as a city council member) as co-launching the 'Get Home Safe' initiative on the 23rd; the name is matched to the listed mayor."
+   "review_note": "Drafted by claude-sonnet-5-5. Article names Zohran Mamdani (mislabeled as a city council member) as co-launching the 'Get Home Safe' initiative on the 23rd; the name is matched to the listed mayor. Source replaced 2026-12-25 with the official release: a framework for the new Congress, not yet a bill."
+  },
+  {
+   "official": "takano",
+   "type": "W",
+   "date": "2026-12-13",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-25",
+   "summary": {
+    "zh": "在加州 Riverside 的“Justice for Jacky”集会后表示，悼念梁杰财，谴责夺走他生命的无谓暴力",
+    "en": "After a \"Justice for Jacky\" rally in Riverside, Calif., honored Liang and condemned the senseless violence that killed him",
+    "es": "Tras un acto «Justice for Jacky» en Riverside (California), honró a Liang y condenó la violencia sin sentido que lo mató",
+    "fr": "Après un rassemblement « Justice for Jacky » à Riverside (Californie), a rendu hommage à Liang et condamné la violence insensée qui l’a tué",
+    "ko": "캘리포니아 리버사이드의 “Justice for Jacky” 집회 후 량 씨를 기리고 그의 목숨을 앗아간 무분별한 폭력을 규탄함",
+    "ja": "カリフォルニア州リバーサイドの「Justice for Jacky」集会後、梁さんを追悼し、命を奪った無分別な暴力を非難した",
+    "vi": "Sau buổi tập hợp “Justice for Jacky” ở Riverside, California, tưởng nhớ Liang và lên án bạo lực vô nghĩa đã cướp đi mạng sống của anh"
+   },
+   "source": "https://rafu.com/2026/12/takano-speaks-at-justice-for-jacky-rally/",
+   "quote": "It was an honor to stand alongside our community in downtown Riverside to honor the memory of Jacky Liang and condemn the senseless act of violence that took his life.",
+   "quote_tr": {
+    "zh": "很荣幸与社区一起站在 Riverside 市中心，悼念梁杰财，谴责夺走他生命的无谓暴行。",
+    "es": "Fue un honor estar junto a nuestra comunidad en el centro de Riverside para honrar la memoria de Jacky Liang y condenar el acto de violencia sin sentido que le quitó la vida.",
+    "fr": "Ce fut un honneur d’être aux côtés de notre communauté au centre de Riverside pour honorer la mémoire de Jacky Liang et condamner l’acte de violence insensé qui lui a coûté la vie.",
+    "ko": "리버사이드 도심에서 우리 공동체와 함께 재키 량을 기리고 그의 생명을 앗아간 무분별한 폭력을 규탄하게 되어 영광이었습니다.",
+    "ja": "リバーサイド中心部で地域の皆さんと共に、ジャッキー・リャンさんを追悼し、命を奪った無分別な暴力を非難できたことを光栄に思います。",
+    "vi": "Tôi vinh dự được đứng cùng cộng đồng ở trung tâm Riverside để tưởng nhớ Jacky Liang và lên án hành động bạo lực vô nghĩa đã cướp đi mạng sống của anh."
+   },
+   "condemn": 2,
+   "demand": 0,
+   "review_note": "\"Condemn the senseless act of violence\" with no crime or murder named: C2 (§2.1). No demand: Dm0. He speaks of discrimination in general, without naming anti-Asian prejudice: no race_candor. Moved from not_yet."
+  },
+  {
+   "official": "takano",
+   "type": "P",
+   "date": "2026-12-13",
+   "kind": "rally",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-25",
+   "summary": {
+    "zh": "在加州 Riverside 的“Justice for Jacky”集会上发言",
+    "en": "Spoke at the \"Justice for Jacky\" rally in Riverside, Calif.",
+    "es": "Habló en el acto «Justice for Jacky» en Riverside (California)",
+    "fr": "A pris la parole au rassemblement « Justice for Jacky » à Riverside (Californie)",
+    "ko": "캘리포니아 리버사이드의 “Justice for Jacky” 집회에서 연설",
+    "ja": "カリフォルニア州リバーサイドの「Justice for Jacky」集会で演説",
+    "vi": "Phát biểu tại buổi tập hợp “Justice for Jacky” ở Riverside, California"
+   },
+   "source": "https://rafu.com/2026/12/takano-speaks-at-justice-for-jacky-rally/"
+  },
+  {
+   "official": "menin",
+   "type": "A",
+   "date": "2026-12-21",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-25",
+   "summary": {
+    "zh": "宣布市议会 1 月 12 日就地铁安全举行联合听证会，质询市警局",
+    "en": "Announced a joint Council oversight hearing on subway safety for Jan. 12, to question the NYPD",
+    "es": "Anunció una audiencia conjunta del Concejo sobre la seguridad en el metro para el 12 de enero, con preguntas al NYPD",
+    "fr": "A annoncé une audition conjointe du conseil sur la sécurité du métro le 12 janvier, pour interroger le NYPD",
+    "ko": "1월 12일 지하철 안전에 관한 시의회 합동 청문회를 열어 뉴욕경찰에 질의하겠다고 발표",
+    "ja": "1月12日に地下鉄の安全に関する市議会合同公聴会を開き、市警に質問すると発表",
+    "vi": "Công bố phiên điều trần chung của Hội đồng về an toàn tàu điện ngầm ngày 12/1, chất vấn NYPD"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/21/3460/",
+   "review_note": "The release ties the hearing to Liang's killing. A hearing is listed under `formal`."
+  },
+  {
+   "official": "chang",
+   "type": "W",
+   "date": "2026-12-17",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-25",
+   "summary": {
+    "zh": "分别致信总统、州长和市长，要求加强地铁安全，并支持 A11222 号法案",
+    "en": "Wrote to the President, the governor and the mayor asking for more subway security and support for bill A11222",
+    "es": "Escribió al presidente, a la gobernadora y al alcalde para pedir más seguridad en el metro y apoyo al proyecto A11222",
+    "fr": "A écrit au président, à la gouverneure et au maire pour demander plus de sécurité dans le métro et un soutien au projet A11222",
+    "ko": "대통령·주지사·시장에게 각각 서한을 보내 지하철 안전 강화와 법안 A11222 지지를 요청",
+    "ja": "大統領、州知事、市長にそれぞれ書簡を送り、地下鉄の安全強化と法案A11222への支持を求めた",
+    "vi": "Gửi thư cho Tổng thống, thống đốc và thị trưởng, đề nghị tăng cường an ninh tàu điện ngầm và ủng hộ dự luật A11222"
+   },
+   "source": "https://www.singtaousa.com/2026/12/22/news/usa/zheng-yong-jia-appeals-trump/",
+   "condemn": 1,
+   "demand": 2,
+   "review_note": "Letters dated Dec. 17, reported Dec. 22 in Chinese only, so no English quote. Graded on the reported content: specific measures (Dm2), no condemnation wording reported (C1)."
   }
  ],
  "silence_checked": [],
@@ -10361,7 +10641,7 @@
   "梁杰财 发文"
  ],
  "not_yet": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-25",
   "people": [
    {
     "id": "obama",
@@ -10409,7 +10689,7 @@
     },
     "x": {
      "handle": "BarackObama",
-     "followers": 118487628
+     "followers": 118477857
     }
    },
    {
@@ -10456,7 +10736,7 @@
     },
     "x": {
      "handle": "MichelleObama",
-     "followers": 20595613
+     "followers": 20593442
     }
    },
    {
@@ -10504,7 +10784,7 @@
     },
     "x": {
      "handle": "JoeBiden",
-     "followers": 37680037
+     "followers": 37676085
     }
    },
    {
@@ -10551,7 +10831,7 @@
     },
     "x": {
      "handle": "KamalaHarris",
-     "followers": 20902566
+     "followers": 20901218
     },
     "heritage": {
      "group": "asian",
@@ -10647,7 +10927,7 @@
     },
     "x": {
      "handle": "BillClinton",
-     "followers": 12321658
+     "followers": 12320622
     }
    },
    {
@@ -10694,7 +10974,7 @@
     },
     "x": {
      "handle": "HillaryClinton",
-     "followers": 29217527
+     "followers": 29214967
     }
    },
    {
@@ -10734,7 +11014,7 @@
     },
     "x": {
      "handle": "ChuckGrassley",
-     "followers": 996934
+     "followers": 997497
     }
    },
    {
@@ -10775,7 +11055,7 @@
     },
     "x": {
      "handle": "IlhanMN",
-     "followers": 2818084
+     "followers": 2817713
     }
    },
    {
@@ -10815,7 +11095,7 @@
     },
     "x": {
      "handle": "SenWarren",
-     "followers": 6747701
+     "followers": 6747817
     }
    },
    {
@@ -10855,7 +11135,7 @@
     },
     "x": {
      "handle": "SpeakerPelosi",
-     "followers": 8160484
+     "followers": 8159205
     }
    },
    {
@@ -10895,7 +11175,7 @@
     },
     "x": {
      "handle": "BernieSanders",
-     "followers": 14975336
+     "followers": 14975997
     }
    },
    {
@@ -10935,7 +11215,7 @@
     },
     "x": {
      "handle": "CoryBooker",
-     "followers": 4334140
+     "followers": 4333792
     }
    },
    {
@@ -10975,7 +11255,7 @@
     },
     "x": {
      "handle": "RashidaTlaib",
-     "followers": 1403549
+     "followers": 1403295
     }
    },
    {
@@ -11015,7 +11295,7 @@
     },
     "x": {
      "handle": "RepMaxineWaters",
-     "followers": 1424883
+     "followers": 1424785
     }
    },
    {
@@ -11062,7 +11342,7 @@
     },
     "x": {
      "handle": "MittRomney",
-     "followers": 2095057
+     "followers": 2094553
     }
    },
    {
@@ -11102,7 +11382,7 @@
     },
     "x": {
      "handle": "SenatorTimScott",
-     "followers": 831418
+     "followers": 831286
     }
    },
    {
@@ -11149,7 +11429,7 @@
     },
     "x": {
      "handle": "BilldeBlasio",
-     "followers": 196038
+     "followers": 196016
     }
    },
    {
@@ -11196,7 +11476,7 @@
     },
     "x": {
      "handle": "andrewcuomo",
-     "followers": 113610
+     "followers": 113625
     }
    },
    {
@@ -11243,7 +11523,7 @@
     },
     "x": {
      "handle": "KarenBassLA",
-     "followers": 63926
+     "followers": 63902
     }
    },
    {
@@ -11290,7 +11570,7 @@
     },
     "x": {
      "handle": "Tim_Walz",
-     "followers": 1123209
+     "followers": 1122636
     }
    },
    {
@@ -11337,7 +11617,7 @@
     },
     "x": {
      "handle": "keithellison",
-     "followers": 289462
+     "followers": 289433
     }
    },
    {
@@ -11377,7 +11657,7 @@
     },
     "x": {
      "handle": "RepJamesClyburn",
-     "followers": 169483
+     "followers": 169503
     }
    },
    {
@@ -11424,7 +11704,7 @@
     },
     "x": {
      "handle": "GovWhitmer",
-     "followers": 509544
+     "followers": 509477
     }
    },
    {
@@ -11471,7 +11751,7 @@
     },
     "x": {
      "handle": "GovPritzker",
-     "followers": 374169
+     "followers": 374157
     }
    },
    {
@@ -11511,7 +11791,7 @@
     },
     "x": {
      "handle": "ChrisMurphyCT",
-     "followers": 1119040
+     "followers": 1118879
     }
    },
    {
@@ -11558,7 +11838,7 @@
     },
     "x": {
      "handle": "Mike_Pence",
-     "followers": 5751738
+     "followers": 5750812
     }
    },
    {
@@ -11598,7 +11878,7 @@
     },
     "x": {
      "handle": "lisamurkowski",
-     "followers": 336267
+     "followers": 336255
     }
    },
    {
@@ -11636,7 +11916,7 @@
     },
     "x": {
      "handle": "KingJames",
-     "followers": 55236365
+     "followers": 55240321
     }
    },
    {
@@ -11674,7 +11954,7 @@
     },
     "x": {
      "handle": "Kaepernick7",
-     "followers": 1952307
+     "followers": 1951938
     }
    },
    {
@@ -11712,7 +11992,7 @@
     },
     "x": {
      "handle": "Beyonce",
-     "followers": 15230052
+     "followers": 15249576
     }
    },
    {
@@ -11750,7 +12030,7 @@
     },
     "x": {
      "handle": "taylorswift13",
-     "followers": 83894818
+     "followers": 83906623
     }
    },
    {
@@ -11822,7 +12102,7 @@
     },
     "x": {
      "handle": "iamcardib",
-     "followers": 37483934
+     "followers": 37477871
     }
    },
    {
@@ -11902,7 +12182,7 @@
     },
     "x": {
      "handle": "Oprah",
-     "followers": 34994505
+     "followers": 34999757
     }
    },
    {
@@ -11974,7 +12254,7 @@
     },
     "x": {
      "handle": "rihanna",
-     "followers": 98668898
+     "followers": 98685478
     }
    },
    {
@@ -12012,7 +12292,7 @@
     },
     "x": {
      "handle": "ladygaga",
-     "followers": 75437888
+     "followers": 75450313
     }
    },
    {
@@ -12058,7 +12338,7 @@
     },
     "x": {
      "handle": "KimKardashian",
-     "followers": 70791449
+     "followers": 70805443
     }
    },
    {
@@ -12096,7 +12376,7 @@
     },
     "x": {
      "handle": "tim_cook",
-     "followers": 20422932
+     "followers": 20434038
     }
    },
    {
@@ -12134,7 +12414,7 @@
     },
     "x": {
      "handle": "JeffBezos",
-     "followers": 10281107
+     "followers": 10283051
     }
    },
    {
@@ -12172,7 +12452,7 @@
     },
     "x": {
      "handle": "finkd",
-     "followers": 2567570
+     "followers": 2570048
     }
    },
    {
@@ -12218,7 +12498,7 @@
     },
     "x": {
      "handle": "TheEllenShow",
-     "followers": 62040878
+     "followers": 62035535
     }
    },
    {
@@ -12256,7 +12536,7 @@
     },
     "x": {
      "handle": "johnlegend",
-     "followers": 11752354
+     "followers": 11751240
     }
    },
    {
@@ -12294,7 +12574,7 @@
     },
     "x": {
      "handle": "StephenCurry30",
-     "followers": 24642884
+     "followers": 24649621
     }
    },
    {
@@ -12332,7 +12612,7 @@
     },
     "x": {
      "handle": "billieeilish",
-     "followers": 11429126
+     "followers": 11443895
     }
    },
    {
@@ -12350,7 +12630,7 @@
     },
     "x": {
      "handle": "RepBera",
-     "followers": 47962
+     "followers": 47957
     },
     "heritage": {
      "group": "asian",
@@ -12394,7 +12674,7 @@
     },
     "x": {
      "handle": "RoKhanna",
-     "followers": 492967
+     "followers": 492926
     },
     "heritage": {
      "group": "asian",
@@ -12424,50 +12704,6 @@
     }
    },
    {
-    "id": "takano",
-    "name": "Mark Takano",
-    "role": "us_rep",
-    "district": "CA-39",
-    "category": "politician",
-    "party": "D",
-    "photo": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mark_Takano_118th_Congress.jpeg/250px-Mark_Takano_118th_Congress.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "source": "https://commons.wikimedia.org/wiki/File:Mark_Takano_118th_Congress.jpeg",
-     "author": "House Creative Services",
-     "license": "Public domain"
-    },
-    "x": {
-     "handle": "RepMarkTakano",
-     "followers": 52855
-    },
-    "heritage": {
-     "group": "asian",
-     "source": "https://en.wikipedia.org/wiki/Mark_Takano"
-    },
-    "floyd": {
-     "date": "2020-05-27",
-     "source": "https://x.com/RepMarkTakano/status/1265786331613007872",
-     "quote": "America has a structural racism problem.",
-     "text": {
-      "zh": "时任联邦众议员，称 Floyd 本应还活着",
-      "en": "As a U.S. Representative, said Floyd should be alive today",
-      "es": "Como representante federal, dijo que Floyd debería estar vivo",
-      "fr": "Représentant fédéral, a dit que Floyd devrait être en vie",
-      "ko": "연방 하원의원으로서 플로이드는 살아 있어야 했다고 말함",
-      "ja": "連邦下院議員として、フロイド氏は生きているべきだったと述べた",
-      "vi": "Khi là Hạ nghị sĩ, nói Floyd lẽ ra vẫn còn sống"
-     },
-     "quote_tr": {
-      "zh": "美国存在结构性种族主义问题。",
-      "es": "Estados Unidos tiene un problema de racismo estructural.",
-      "fr": "L’Amérique a un problème de racisme structurel.",
-      "ko": "미국에는 구조적 인종차별 문제가 있다.",
-      "ja": "アメリカには構造的な人種差別の問題がある。",
-      "vi": "Nước Mỹ có vấn đề phân biệt chủng tộc mang tính cấu trúc."
-     }
-    }
-   },
-   {
     "id": "youngkim",
     "name": "Young Kim",
     "role": "us_rep",
@@ -12482,7 +12718,7 @@
     },
     "x": {
      "handle": "RepYoungKim",
-     "followers": 60152
+     "followers": 60161
     },
     "heritage": {
      "group": "asian",
@@ -12504,7 +12740,7 @@
     },
     "x": {
      "handle": "DaveMinCA",
-     "followers": 12021
+     "followers": 12028
     },
     "heritage": {
      "group": "asian",
@@ -12548,7 +12784,7 @@
     },
     "x": {
      "handle": "RepSuhas",
-     "followers": 21054
+     "followers": 21073
     },
     "heritage": {
      "group": "asian",
@@ -12592,7 +12828,7 @@
     },
     "x": {
      "handle": "BobbyScott",
-     "followers": 42333
+     "followers": 42318
     },
     "heritage": {
      "group": "asian",
@@ -12636,7 +12872,7 @@
     },
     "x": {
      "handle": "RepVinceFong",
-     "followers": 3596
+     "followers": 3623
     },
     "heritage": {
      "group": "asian",
@@ -12644,7 +12880,7 @@
     }
    }
   ],
-  "followers_checked": "2026-12-19"
+  "followers_checked": "2026-12-25"
  },
  "floyd_checked": "2026-12-19",
  "other_incidents": [
@@ -12690,7 +12926,7 @@
  ],
  "other_checked": "2026-12-15",
  "judges": {
-  "checked": "2026-12-19",
+  "checked": "2026-12-25",
   "list": [
    {
     "id": "judge-ramseur-usher",
