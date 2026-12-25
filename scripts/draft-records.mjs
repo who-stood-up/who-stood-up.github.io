@@ -19,6 +19,7 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 import path from "node:path";
 import { findDuplicate } from "./dedupe.mjs";
+import { draftStatus } from "./status.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const args = process.argv.slice(2);
@@ -126,8 +127,9 @@ function buildPrompt(inc, lead, text, rules) {
     return `${o.id}: ${name} (${o.role}, tier ${o.tier})`;
   }).join("\n");
   const incSummary = typeof inc.summary === "string" ? inc.summary : inc.summary.en;
-  const known = inc.records.filter((r) => r.status !== "claim").map((r) =>
-    `${r.official} | ${r.type}${r.kind ? " " + r.kind : ""} | ${r.date} | ${r.summary?.en || ""}${r.quote ? ` | "${r.quote.slice(0, 80)}"` : ""}`).join("\n");
+  // Unscored claims are listed too, or the same announcement would be drafted again and scored.
+  const known = inc.records.map((r) =>
+    `${r.official} | ${r.type}${r.kind ? " " + r.kind : ""}${r.status === "claim" ? " (announced only)" : ""} | ${r.date} | ${r.summary?.en || ""}${r.quote ? ` | "${r.quote.slice(0, 80)}"` : ""}`).join("\n");
   const timeline = (inc.timeline || []).map((e) => `${e.date} | ${e.text?.en || ""}`).join("\n");
   const context = `You extract public responses to a violent incident from one news article, for a non-partisan accountability site. Party never matters.
 
@@ -136,7 +138,7 @@ INCIDENT (${inc.date}): ${incSummary}
 LISTED PEOPLE (id: name):
 ${people}
 
-ALREADY RECORDED (id | type kind | date | summary | quote). Many outlets repeat the same events; do NOT return anything already here, even if this article words it differently or gives a different date:
+ALREADY RECORDED (id | type kind | date | summary | quote). Many outlets repeat the same events; do NOT return anything already here, even if this article words it differently or gives a different date. The one exception: an item marked "(announced only)" that this article reports as now delivered (the bill was introduced, the money was spent, the officers were deployed) is a new item:
 ${known}
 
 SCORING RULES (from the site's methodology):
@@ -149,7 +151,8 @@ Find every response to this incident that the article attributes to a specific p
 - "funeral": true for a statement made at the victim's funeral or memorial service (a speech there, or remarks to reporters on site). It is shown but not scored; return at most one per person, with the passage that matters most. Attending is a separate type P item.
 - Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
 - type P: set "light" true for a photo-op without contact with the family or community.
-- type A: kind is formal | organize | resource | aid | outcome. Promises are not actions.
+- type A: kind is formal | organize | resource | aid | outcome. A bare promise is not an action.
+- "announced_only": for type A, true when the article shows only an announcement and nothing to check yet: forming a task force or working group, asking for bids, a publicity or awareness campaign, a policy framework or initiative with no introduced bill, a pledge of future money, or a program paid from money already budgeted. False only when the article reports something concrete: charges, a signed order, a formal letter that was sent, a scheduled hearing, a named bill or amendment, new money approved, officers or staff deployed, a rally organized, a donation made. If unsure, true. It is shown but not scored.
 - type D: kind is blame | excuse | false_claim. "excuse" = the person never condemns the attack and instead pleads for the attackers, asks sympathy or leniency for them, or explains the attack away; not mourning, not stating the law, not a defense lawyer.
 - A reply or quote-post counts as a statement; grade it together with the post it answers.
 - If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person". For an elected official, "role" is the office and "district" is the state and district, e.g. "NY-11" for a U.S. Representative or state legislator, "NYC-43" for a city council member, "NY" for a U.S. Senator; leave "district" empty for anyone else.
@@ -166,7 +169,7 @@ ${timeline}
 Also return "case_updates": developments in the legal case that this article reports and the timeline above does not have yet: arrests, charges, court rulings (name the judge and the court when the article does), pleas, custody decisions, and scheduled court dates. One item per event, dated the day it happened or is scheduled (YYYY-MM-DD). "text": one neutral, factual sentence in all of: ${LANGS.join(", ")}. Do not name suspects who are minors. Empty list if none.
 
 Return JSON only, no other text:
-{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"funeral":false,"kind":"","pressure":false,"translated":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}`;
+{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"funeral":false,"kind":"","announced_only":false,"pressure":false,"translated":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}`;
   const article = `ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
 ${text}`;
   return { context, article };
@@ -210,7 +213,7 @@ function toRecord(item, lead, model) {
   else if (item.type === "W") { r.condemn = item.condemn; if (item.demand) r.demand = item.demand; }
   if (item.type === "P" && item.light) r.light = true;
   if (item.type === "A" || item.type === "D") r.kind = item.kind;
-  r.status = funeral ? "excluded" : "unverified"; // funeral remarks are shown, not scored (METHODOLOGY §2.1)
+  r.status = draftStatus(item);
   r.collected_by = "auto";
   r.retrieved = today;
   r.review_note = `Drafted by ${model}${item.pressure ? "; article reports public pressure before this response, check under_pressure" : ""}. ${String(item.reason || "").slice(0, 200)}`.trim();

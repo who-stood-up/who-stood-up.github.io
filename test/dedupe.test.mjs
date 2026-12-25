@@ -43,3 +43,13 @@ test("funeral remarks: one record per person", () => {
 test("new items are not flagged as duplicates", () => {
   for (const d of fresh) assert.strictEqual(findDuplicate(d, existing), null, `false match: ${d.official} ${d.summary.en || d.quote}`);
 });
+
+test("a kept promise is not a duplicate of its announcement, a repeat of the announcement is", () => {
+  const claim = { official: "mamdani", type: "A", kind: "organize", status: "claim", date: "2026-12-23", source: "https://a.example/1", summary: { en: "Launched the 'Get Home Safe' federal policy initiative" } };
+  const draft = (o) => ({ official: "mamdani", type: "A", kind: "organize", status: "unverified", date: "2027-02-01", source: "https://b.example/2", summary: { en: "The 'Get Home Safe' federal policy initiative was introduced as a bill" }, ...o });
+  assert.strictEqual(findDuplicate(draft(), [claim]), null);
+  assert.strictEqual(findDuplicate(draft({ date: "2026-12-24", summary: { en: "Organized a rally at City Hall" } }), [claim]), null);
+  assert.ok(findDuplicate(draft({ status: "claim" }), [claim]));
+  assert.ok(findDuplicate(draft({ date: "2026-12-24" }), [claim]));
+  assert.ok(findDuplicate(draft({ source: claim.source }), [claim]));
+});

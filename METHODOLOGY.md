@@ -1,4 +1,4 @@
-# Methodology (v0.30)
+# Methodology (v0.31)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -106,6 +106,7 @@ Showing up is weighted by responsibility. Not showing up is never penalized by i
 For politicians every action counts, up to the cap, and the action must be within their own powers. For public figures each kind counts its best two records (§2.8).
 A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting or granting visas, counts as `aid`. It is worth less than acting against the crime: it comforts the family but does nothing for the law or public safety. For public figures `aid` and `resource` share one slot, so together they count at most two records. A public figure has no powers, so a donation is the main thing they can do, and their `aid` counts 15. Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
 Promises without a document to check are recorded as claims and **not scored**. They are rechecked after 30 days.
+The same goes for an announcement with nothing concrete behind it: forming a task force, asking for bids, a publicity campaign, a policy framework with no bill, or a program paid from money already budgeted. It is scored once there is something to check, such as an introduced bill, new money, a signed order, or staff deployed.
 
 ### 2.4 Timeliness, T
 

@@ -47,6 +47,13 @@ export function findDuplicate(draft, records) {
       if (q && eq && (eq.includes(q) || q.includes(eq) || overlap(q, eq) >= 0.6)) return e;
       continue;
     }
+    // A scored action after an unscored announcement is news (the promise was kept), unless it is
+    // the same event: same article, or similar wording within 3 days.
+    if (e.status === "claim" && draft.status && draft.status !== "claim") {
+      if (e.source && e.source === draft.source) return e;
+      if (days(draft.date, e.date) <= 3 && overlap(textOf(draft), textOf(e)) >= 0.5) return e;
+      continue;
+    }
     if ((draft.type === "A" || draft.type === "D") && e.kind === draft.kind && draft.date && e.date && days(draft.date, e.date) <= 3) return e;
     if ((draft.type === "A" || draft.type === "D") && e.kind === draft.kind && sharesNumber(textOf(draft), textOf(e))) return e;
     if (overlap(textOf(draft), textOf(e)) >= 0.5) return e;

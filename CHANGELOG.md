@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.31 (2026-12-25)
+
+- §2.3: an announcement with nothing concrete behind it (a task force, a request for bids, a publicity campaign, a policy framework with no bill, a program paid from money already budgeted) is a claim, not scored, for everyone. The daily collector applies the same test.
+- Effect: Mamdani 61.9 to 26.9 (three records), Meng 44.8 to 29.8 (one record).
+
 ## v0.30 (2026-12-19)
 
 - Remarks made at the victim's funeral are shown but not scored, for everyone; one record per person. Attending still counts as showing up.
