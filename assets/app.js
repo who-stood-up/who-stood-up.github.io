@@ -279,7 +279,12 @@ function renderStatic() {
   document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.cat === state.cat && (b.dataset.asian === "1") === state.asian));
 }
 
-const claims = (o) => state.inc.records.filter((r) => r.official === o.id && r.status === "claim").length;
+// A claim is labelled "announced only" unless the record says the person reports it as already done.
+const statusKey = (r) => (r.status === "claim" && r.self_reported ? "self_reported" : r.status);
+const claimLines = (o) => ["claim", "self_reported"].map((k) => {
+  const n = state.inc.records.filter((r) => r.official === o.id && r.status === "claim" && statusKey(r) === k).length;
+  return n ? `<br><span class="status">+${n} ${esc(I18n.t("status")[k])}</span>` : "";
+}).join("");
 const unscored = (x) => x.status === "claim" || x.status === "excluded";
 const scoreOf = (o) => Score.scoreOfficial(o, state.inc);
 
@@ -327,7 +332,7 @@ function render() {
         <td>${esc(I18n.role(o.role, o.district))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
         <td class="num">${fmt(s.Wx + s.S)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
-        <td class="num total">${s.checked ? s.total.toFixed(1).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
+        <td class="num total">${s.checked ? s.total.toFixed(1).replace("-", "−") : "—"}${claimLines(o)}</td>
       </tr>`;
   }).join("");
 
@@ -613,7 +618,7 @@ function renderPanel() {
         <b>${esc(typeLabel[x.type] || x.type)}</b>
         ${condemnTag(x, t)}
         ${x.type === "W" && x.demand ? `<span class="grade">${esc(t("demand")[x.demand])}</span>` : ""}
-        ${!unscored(x) ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
+        ${!unscored(x) ? "" : `<span class="status">${esc(t("status")[statusKey(x)] || x.status)}</span>`}
         ${x.under_pressure ? link(x.pressure_source, esc(t("pressure")), "pressure") : ""}
       </div>
       ${x.quote ? `<blockquote>${esc(x.quote)}${quoteTr(x.quote_tr)}</blockquote>` : ""}

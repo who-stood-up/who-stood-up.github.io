@@ -5637,7 +5637,8 @@
    "kind": "aid",
    "status": "claim",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "self_reported": true
   },
   {
    "official": "zhuang",
@@ -5899,7 +5900,8 @@
    "review_note": "Credited by Assembly Member Chang, not independently confirmed.",
    "status": "claim",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "self_reported": true
   },
   {
    "official": "lander",
@@ -7150,7 +7152,8 @@
     "ko": "우리는 들어 달라고 요구했다. 순찰 강화를 요구했다. 화요일까지 우리는 이 대응을 이끌어 냈다.",
     "ja": "私たちは声を聞くよう求めた。巡回強化を求めた。火曜日までにこの対応を勝ち取った。",
     "vi": "Chúng tôi đòi được lắng nghe. Chúng tôi đòi tăng tuần tra. Đến thứ Ba, chúng tôi đã buộc họ phải phản hồi."
-   }
+   },
+   "self_reported": true
   },
   {
    "official": "zhuang",
@@ -9906,7 +9909,8 @@
     "ja": "ブルックリンの追悼集会の写真を投稿",
     "vi": "Đăng ảnh từ lễ tưởng niệm ở Brooklyn"
    },
-   "review_note": "Posted 16:08 ET with crowd photos: \"A lot of people out in Brooklyn today for a vigil.\" He does not say he attended and no report places him there, so it is kept as a claim and not scored."
+   "review_note": "Posted 16:08 ET with crowd photos: \"A lot of people out in Brooklyn today for a vigil.\" He does not say he attended and no report places him there, so it is kept as a claim and not scored.",
+   "self_reported": true
   },
   {
    "official": "gonzalez",

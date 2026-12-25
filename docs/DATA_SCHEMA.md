@@ -64,6 +64,7 @@ Missing languages fall back to `en`, then to the first value.
 | `source` | url | Primary source or a mainstream report. |
 | `archive` | url | archive.org snapshot of `source`. |
 | `status` | `unverified` \| `claim` \| `excluded` | Every record except `claim` and `excluded` is scored. `excluded`: kept for the record but matches no scoring rule (say why in `review_note`). `verified` is still accepted but means the same as `unverified`. |
+| `self_reported` | bool | Optional, `claim` only. The person says it is already done but there is nothing to check; changes the label from "announced only" to "self-reported claim". |
 | `reviewers` | string[] | Optional: who checked the record, if anyone did. |
 | `under_pressure` | bool | Made only after documented public pressure on this person (METHODOLOGY §2.5a). |
 | `pressure_source` | url | Required with `under_pressure`: the source for the pressure event, dated before the record. |
