@@ -10479,10 +10479,10 @@
    },
    "source": "https://www.ftnn.com.tw/news/606829",
    "kind": "formal",
-   "status": "unverified",
+   "status": "claim",
    "collected_by": "auto",
    "retrieved": "2026-12-21",
-   "review_note": "Drafted by claude-sonnet-5-5. The article says the city formed an interagency task force on responses and told public schools to tally chronic absence. The date is not given, so 2026-12-20 is used."
+   "review_note": "Drafted by claude-sonnet-5-5. The article says the city formed an interagency task force on responses and told public schools to tally chronic absence. The date is not given, so 2026-12-20 is used. Not scored (§2.3): a task force matches no action kind, and there is no document or date to check, only one line in a secondhand report."
   },
   {
    "official": "wong",
@@ -10521,10 +10521,10 @@
    },
    "source": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
    "kind": "resource",
-   "status": "unverified",
+   "status": "claim",
    "collected_by": "auto",
    "retrieved": "2026-12-23",
-   "review_note": "Drafted by claude-sonnet-5-5. The $2M anti-hate campaign is a solicitation issued via the City Record, funded from the $26M hate crimes prevention budget, in the wake of the Liang killing. The exact date is not given, so the publi"
+   "review_note": "Drafted by claude-sonnet-5-5. The $2M anti-hate campaign is a solicitation issued via the City Record, funded from the $26M hate crimes prevention budget, in the wake of the Liang killing. The exact date is not given, so the publi Not scored (§2.3): a request for proposals for a publicity campaign, paid from money already budgeted in May; nothing has been delivered and it does not fund patrols or public safety."
   },
   {
    "official": "williams",
@@ -10563,10 +10563,10 @@
    },
    "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
    "kind": "organize",
-   "status": "unverified",
+   "status": "claim",
    "collected_by": "auto",
    "retrieved": "2026-12-25",
-   "review_note": "Drafted by claude-sonnet-5-5. Article says Meng launched the 'Get Home Safe' federal policy initiative on the 23rd; no bill is mentioned, so it is recorded as a campaign. Source replaced 2026-12-25 with the official release: a framework for the new Congress, not yet a bill."
+   "review_note": "Drafted by claude-sonnet-5-5. Article says Meng launched the 'Get Home Safe' federal policy initiative on the 23rd; no bill is mentioned, so it is recorded as a campaign. Source replaced 2026-12-25 with the official release: a framework for the new Congress, not yet a bill. Not scored (§2.3): a policy framework to pursue in the next Congress. No bill has been introduced and no money committed."
   },
   {
    "official": "mamdani",
@@ -10583,10 +10583,10 @@
    },
    "source": "https://meng.house.gov/media-center/press-releases/meng-joined-mayor-mamdani-and-local-community-organizations-announce",
    "kind": "organize",
-   "status": "unverified",
+   "status": "claim",
    "collected_by": "auto",
    "retrieved": "2026-12-25",
-   "review_note": "Drafted by claude-sonnet-5-5. Article names Zohran Mamdani (mislabeled as a city council member) as co-launching the 'Get Home Safe' initiative on the 23rd; the name is matched to the listed mayor. Source replaced 2026-12-25 with the official release: a framework for the new Congress, not yet a bill."
+   "review_note": "Drafted by claude-sonnet-5-5. Article names Zohran Mamdani (mislabeled as a city council member) as co-launching the 'Get Home Safe' initiative on the 23rd; the name is matched to the listed mayor. Source replaced 2026-12-25 with the official release: a framework for the new Congress, not yet a bill. Not scored (§2.3): a policy framework to pursue in the next Congress. No bill has been introduced and no money committed."
   },
   {
    "official": "takano",
