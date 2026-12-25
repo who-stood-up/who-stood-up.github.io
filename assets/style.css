@@ -297,6 +297,7 @@ html { scroll-behavior: smooth; }
 .judges > p { margin: 0 0 .5rem; font-size: .78rem; }
 .judges article { margin: 0 0 .8rem; scroll-margin-top: 70px; }
 .judges article h3 { font-size: .86rem; margin: 0; }
+.judges .jhead { display: flex; gap: .6rem; align-items: flex-start; margin-bottom: .3rem; }
 .judges .jcourt { margin: .1rem 0 .4rem; font-size: .78rem; }
 .judges .jasked { display: block; color: var(--muted); }
 .judges .jruled { display: block; }

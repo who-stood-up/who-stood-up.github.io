@@ -133,8 +133,8 @@ function judges(j) {
         ${(r.sources || []).map((u) => link(u, esc(host(u)), "src")).join(" ")}</span>
     </li>`;
   const card = (x) => `<article id="${esc(x.id)}">
-      <h3>${esc(x.name)}</h3>
-      <p class="muted jcourt">${esc(pick(x.court))}${x.note ? ` ${esc(pick(x.note))}` : ""}</p>
+      <div class="jhead">${avatar(x)}<div><h3>${esc(x.name)}</h3>
+      <p class="muted jcourt">${esc(pick(x.court))}${x.note ? ` ${esc(pick(x.note))}` : ""}</p></div></div>
       ${x.rulings.length > 2 ? `<details class="tearly"><summary>${esc(t("timelineEarlier").replace("{n}", x.rulings.length - 2))}</summary><ol>${x.rulings.slice(0, -2).map(ruling).join("")}</ol></details>` : ""}
       <ol>${x.rulings.slice(-2).map(ruling).join("")}${x.next ? `<li class="upcoming"><span class="tdate">${esc(x.next)} · ${esc(t("upcoming"))}</span><span class="ttext">${esc(t("judgeNext"))}</span></li>` : ""}</ol>
     </article>`;
@@ -335,7 +335,7 @@ function render() {
   renderNotYet();
   fitBoxes();
 
-  const people = [inc.victim, ...inc.officials, ...(inc.not_yet?.people || [])].filter((p) => p?.photo?.src);
+  const people = [inc.victim, ...inc.officials, ...(inc.not_yet?.people || []), ...(inc.judges?.list || [])].filter((p) => p?.photo?.src);
   document.querySelector(".credits").hidden = people.length === 0;
   // Folded to save space; the heading stays visible and one click opens every author and license.
   document.getElementById("creditsShow").textContent = t("creditsShow").replace("{n}", people.length);

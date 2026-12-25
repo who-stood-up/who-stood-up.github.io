@@ -169,6 +169,8 @@ States not in the file show as "Other states (coming)" in the picker.
 
 ## What the judges did (`judges` on the incident)
 
+Each judge may have an optional `photo` (same shape as for listed people); without one the page shows initials. Check the identity: at least one outlet ran a photo of the wrong person as Judge Ramseur-Usher.
+
 Each judge's rulings in this case, shown under the case timeline. Facts only: no rating, no score, nothing about
 the judge's past. Never name minor suspects; refer to them by age.
 
