@@ -13214,7 +13214,14 @@
        "vi": "Bác; bị xét xử như người lớn. Thẩm phán nêu việc Liang bị đánh mạnh mười lần và cho rằng vụ án quá nghiêm trọng để đưa sang Tòa Gia đình"
       }
      }
-    ]
+    ],
+    "photo": {
+     "src": "assets/photos/judge-walker.jpg",
+     "source": "https://www.yahoo.com/news/us/articles/nyc-judge-reassures-teen-charged-205811390.html",
+     "author": "LinkedIn / Hon. Craig Walker, via New York Post",
+     "license": "Not freely licensed; shown with credit by owner's decision",
+     "note": "Square crop of the photo as published by the New York Post (Yahoo News), saved 2026-12-25."
+    }
    }
   ]
  }
