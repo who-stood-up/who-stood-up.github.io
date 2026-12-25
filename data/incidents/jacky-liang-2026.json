@@ -1296,7 +1296,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-24",
+ "last_collected": "2026-12-25",
  "officials": [
   {
    "id": "mamdani",
@@ -10307,6 +10307,46 @@
    "collected_by": "auto",
    "retrieved": "2026-12-23",
    "review_note": "Drafted by claude-sonnet-5-5. No violence named in the quote; he said the Office of Community Safety should have been part of the response to Liang's killing (specific measure). Exact date unknown, so the default 2026-12-22 is use"
+  },
+  {
+   "official": "meng",
+   "type": "A",
+   "date": "2026-12-23",
+   "summary": {
+    "zh": "孟昭文于12月23日与马姆达尼共同推出“平安回家”联邦政策倡议。",
+    "en": "Grace Meng, together with Mamdani, launched the 'Get Home Safe' federal policy initiative on Dec. 23.",
+    "es": "Grace Meng, junto con Mamdani, lanzó el 23 de diciembre la iniciativa de política federal 'Get Home Safe'.",
+    "fr": "Grace Meng a lancé le 23 décembre, avec Mamdani, l'initiative de politique fédérale « Get Home Safe ».",
+    "ko": "Grace Meng은 12월 23일 Mamdani와 함께 연방 정책 이니셔티브 'Get Home Safe'를 발표했다.",
+    "ja": "Grace Mengは12月23日、Mamdaniとともに連邦政策イニシアチブ「Get Home Safe」を発表した。",
+    "vi": "Grace Meng cùng Mamdani đã đưa ra sáng kiến chính sách liên bang 'Get Home Safe' vào ngày 23/12."
+   },
+   "source": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfhyfr6654641.shtml",
+   "kind": "organize",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-25",
+   "review_note": "Drafted by claude-sonnet-5-5. Article says Meng launched the 'Get Home Safe' federal policy initiative on the 23rd; no bill is mentioned, so it is recorded as a campaign."
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-23",
+   "summary": {
+    "zh": "马姆达尼于12月23日与孟昭文共同推出“平安回家”联邦政策倡议。",
+    "en": "Mamdani, together with Grace Meng, launched the 'Get Home Safe' federal policy initiative on Dec. 23.",
+    "es": "Mamdani, junto con Grace Meng, lanzó el 23 de diciembre la iniciativa de política federal 'Get Home Safe'.",
+    "fr": "Mamdani a lancé le 23 décembre, avec Grace Meng, l'initiative de politique fédérale « Get Home Safe ».",
+    "ko": "Mamdani는 12월 23일 Grace Meng과 함께 연방 정책 이니셔티브 'Get Home Safe'를 발표했다.",
+    "ja": "Mamdaniは12月23日、Grace Mengとともに連邦政策イニシアチブ「Get Home Safe」を発表した。",
+    "vi": "Mamdani cùng Grace Meng đã đưa ra sáng kiến chính sách liên bang 'Get Home Safe' vào ngày 23/12."
+   },
+   "source": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfhyfr6654641.shtml",
+   "kind": "organize",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-25",
+   "review_note": "Drafted by claude-sonnet-5-5. Article names Zohran Mamdani (mislabeled as a city council member) as co-launching the 'Get Home Safe' initiative on the 23rd; the name is matched to the listed mayor."
   }
  ],
  "silence_checked": [],
