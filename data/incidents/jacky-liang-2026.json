@@ -1494,7 +1494,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-27",
+ "last_collected": "2026-12-28",
  "officials": [
   {
    "id": "mamdani",
@@ -10681,6 +10681,89 @@
    "condemn": 1,
    "demand": 2,
    "review_note": "Letters dated Dec. 17, reported Dec. 22 in Chinese only, so no English quote. Graded on the reported content: specific measures (Dm2), no condemnation wording reported (C1)."
+  },
+  {
+   "official": "wong",
+   "type": "P",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "Phil Wong参加了12月5日跨越布鲁克林大桥前往市政厅的游行。",
+    "en": "Phil Wong joined the Dec. 5 march across the Brooklyn Bridge to City Hall.",
+    "es": "Phil Wong participó en la marcha del 5 de diciembre por el puente de Brooklyn hasta el Ayuntamiento.",
+    "fr": "Phil Wong a participé à la marche du 5 décembre sur le pont de Brooklyn jusqu'à l'hôtel de ville.",
+    "ko": "Phil Wong은 12월 5일 브루클린 브리지를 건너 시청까지 행진에 참여했다.",
+    "ja": "Phil Wongは12月5日のブルックリン橋を渡って市庁舎に向かう行進に参加した。",
+    "vi": "Phil Wong tham gia cuộc tuần hành ngày 5 tháng 12 qua cầu Brooklyn đến Tòa thị chính."
+   },
+   "source": "https://emeraldbook.org/news/dec-2526-3/",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-28",
+   "review_note": "Drafted by claude-sonnet-5-5. Article says Wong joined the Dec. 5 march across the Brooklyn Bridge to City Hall demanding hate-crime charges."
+  },
+  {
+   "official": "wong",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "Phil Wong在媒体上称梁被“残忍屠杀”,并呼吁将未成年人作为成年人审判、废除Raise the Age并增加警力。",
+    "en": "Phil Wong said in media appearances that Liang was \"barbarically butchered\" and called for trying minors as adults, repealing Raise the Age and hiring more police.",
+    "es": "Phil Wong dijo en medios que Liang fue \"barbarically butchered\" y pidió juzgar a menores como adultos, derogar Raise the Age y contratar más policías.",
+    "fr": "Phil Wong a déclaré dans les médias que Liang avait été \"barbarically butchered\" et a demandé de juger les mineurs comme des adultes, d'abroger Raise the Age et d'embaucher plus de policiers.",
+    "ko": "Phil Wong은 언론에서 Liang이 \"barbarically butchered\" 당했다고 말하고, 미성년자를 성인으로 재판하고 Raise the Age를 폐지하며 경찰을 늘릴 것을 촉구했다.",
+    "ja": "Phil Wongはメディアでリャンが\"barbarically butchered\"されたと述べ、未成年者の成人としての裁判、Raise the Ageの廃止、警官増員を求めた。",
+    "vi": "Phil Wong nói trên truyền thông rằng Liang bị \"barbarically butchered\" và kêu gọi xét xử trẻ vị thành niên như người lớn, bãi bỏ Raise the Age và tuyển thêm cảnh sát."
+   },
+   "source": "https://emeraldbook.org/news/dec-2526-3/",
+   "quote": "barbarically butchered",
+   "condemn": 2,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-28",
+   "review_note": "Drafted by claude-sonnet-5-5. Descriptive language about the act (C2); demands trying minors as adults, more police, and rollback of Raise the Age (Dm2). Exact date of media appearances unclear; the article says 'immediately' afte"
+  },
+  {
+   "official": "wong",
+   "type": "W",
+   "date": "2026-12-20",
+   "summary": {
+    "zh": "Phil Wong在12月20日的宣布中呼吁社区团结,要求修改Raise the Age和保释改革法、增加警力。",
+    "en": "At his Dec. 20 announcement Wong urged communities to unite and demanded changes to Raise the Age and bail reform laws, more NYPD officers and stricter penalties.",
+    "es": "En su anuncio del 20 de diciembre, Wong pidió unidad y exigió cambios a Raise the Age y la reforma de fianzas, más policías y penas más duras.",
+    "fr": "Lors de son annonce du 20 décembre, Wong a appelé à l'unité et réclamé des changements à Raise the Age et à la réforme de la caution, plus de policiers et des peines plus sévères.",
+    "ko": "Wong은 12월 20일 발표에서 공동체의 단결을 촉구하며 Raise the Age와 보석 개혁 법 변경, 경찰 증원, 상습범 처벌 강화를 요구했다.",
+    "ja": "Wongは12月20日の発表で団結を呼びかけ、Raise the Ageと保釈改革法の変更、警官増員、常習犯への厳罰化を求めた。",
+    "vi": "Trong thông báo ngày 20/12, Wong kêu gọi đoàn kết và đòi thay đổi luật Raise the Age và cải cách tiền bảo lãnh, thêm cảnh sát và hình phạt nghiêm hơn."
+   },
+   "source": "https://emeraldbook.org/news/dec-2526-3/",
+   "quote": "to demand real change from our government",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-28",
+   "review_note": "Drafted by claude-sonnet-5-5. Announcement calls for unity plus specific changes (Raise the Age, bail reform, lower age of responsibility, more NYPD); no violence named in the quote (C1, demand Dm2)."
+  },
+  {
+   "official": "wong",
+   "type": "A",
+   "date": "2026-12-20",
+   "summary": {
+    "zh": "Phil Wong宣布将于1月16日举办黑人与亚裔社区的“疗愈峰会”。",
+    "en": "Phil Wong announced a Black-Asian \"healing summit\" scheduled for Jan. 16.",
+    "es": "Phil Wong anunció una \"cumbre de sanación\" entre comunidades negra y asiática programada para el 16 de enero.",
+    "fr": "Phil Wong a annoncé un \"sommet de guérison\" entre communautés noire et asiatique prévu le 16 janvier.",
+    "ko": "Phil Wong은 1월 16일 흑인과 아시아계 공동체를 위한 \"치유 정상회의\"를 열겠다고 발표했다.",
+    "ja": "Phil Wongは1月16日に黒人とアジア系コミュニティの「ヒーリング・サミット」を開催すると発表した。",
+    "vi": "Phil Wong thông báo tổ chức \"hội nghị chữa lành\" giữa cộng đồng người Da đen và gốc Á vào ngày 16/1."
+   },
+   "source": "https://emeraldbook.org/news/dec-2526-3/",
+   "kind": "organize",
+   "status": "claim",
+   "collected_by": "auto",
+   "retrieved": "2026-12-28",
+   "review_note": "Drafted by claude-sonnet-5-5. Announced a Black-Asian 'healing summit' for Jan. 16; event not yet held."
   }
  ],
  "silence_checked": [],
