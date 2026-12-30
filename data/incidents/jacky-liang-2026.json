@@ -1494,7 +1494,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-29",
+ "last_collected": "2026-12-30",
  "officials": [
   {
    "id": "mamdani",
@@ -10764,6 +10764,47 @@
    "collected_by": "auto",
    "retrieved": "2026-12-28",
    "review_note": "Drafted by claude-sonnet-5-5. Announced a Black-Asian 'healing summit' for Jan. 16; event not yet held."
+  },
+  {
+   "official": "zhuang",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "Zhuang 在12月5日游行中说华裔纽约人辛勤工作、乘坐地铁，“我们都是Jacky”，称这起悲剧令人心痛。",
+    "en": "At the Dec. 5 march, Zhuang said Asian New Yorkers work long hours and ride the subway, that \"We are Jacky,\" and that the tragedy felt like a punch to the stomach.",
+    "es": "En la marcha del 5 de dic., Zhuang dijo que trabajan duro y usan el metro, que \"Somos Jacky\" y que la tragedia se siente como un puñetazo en el estómago.",
+    "fr": "Lors de la marche du 5 déc., Zhuang a dit que les New-Yorkais travaillent dur et prennent le métro, \"Nous sommes Jacky\", et que la tragédie était comme un coup de poing dans le ventre.",
+    "ko": "Zhuang은 12월 5일 행진에서 열심히 일하고 지하철을 타는 우리가 모두 Jacky라고 말하며 이 비극이 배를 얻어맞은 듯하다고 했다.",
+    "ja": "Zhuangは12月5日の行進で、懸命に働き地下鉄に乗る私たちは皆Jackyだと述べ、この悲劇は腹を殴られたようだと語った。",
+    "vi": "Tại cuộc tuần hành 5/12, Zhuang nói họ làm việc chăm chỉ, đi tàu điện ngầm, \"Chúng tôi là Jacky\", và bi kịch này như một cú đấm vào bụng."
+   },
+   "source": "https://www.news8000.com/news/national-world/another-subway-killing-shocks-a-nation-why-does-this-keep-happening/article_9ebab4e3-73cb-533d-a587-318b75ad2342.html",
+   "quote": "We work hard, we work long hours, we take the subway",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-30",
+   "review_note": "Drafted by claude-sonnet-5-5. At the Dec. 5 march she identified with Liang and called it a tragedy. No violence is named as a crime and no demand is made in the quote, so C1. Her other statements are already recorded, so this is"
+  },
+  {
+   "official": "hochul",
+   "type": "A",
+   "date": "2026-12-24",
+   "summary": {
+    "zh": "重复",
+    "en": "duplicate",
+    "es": "duplicado",
+    "fr": "doublon",
+    "ko": "중복",
+    "ja": "重複",
+    "vi": "trùng lặp"
+   },
+   "source": "https://www.news8000.com/news/national-world/another-subway-killing-shocks-a-nation-why-does-this-keep-happening/article_9ebab4e3-73cb-533d-a587-318b75ad2342.html",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-30",
+   "review_note": "Drafted by claude-sonnet-5-5. Already recorded as $77M for NYPD subway patrols on 2026-12-08, so this is a duplicate and should be ignored."
   }
  ],
  "silence_checked": [],
