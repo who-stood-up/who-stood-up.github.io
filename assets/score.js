@@ -155,6 +155,12 @@
     return out;
   }
 
+  // Whole days from an incident date (YYYY-MM-DD) to today's date in New York.
+  function daysSince(date, now = new Date()) {
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+    return Math.round((Date.parse(today) - Date.parse(date)) / 86400000);
+  }
+
   // Band keys; labels live in i18n.js.
   function band(s) {
     if (!s.checked) return "unchecked";
@@ -164,7 +170,7 @@
     return "fail";
   }
 
-  const api = { RULES, scoreOfficial, band, category };
+  const api = { RULES, scoreOfficial, band, category, daysSince };
   if (typeof module !== "undefined") module.exports = api;
   else root.Score = api;
 })(this);

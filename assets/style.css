@@ -129,6 +129,8 @@ body.panel-open { overflow: hidden; }
 
 /* Not yet heard from: plain list under the ranking, not scored. */
 /* Scrolling list boxes (ranking, not yet heard from): height set in app.js to fit 15 entries. */
+.ny-days { font-size: 1.1rem; font-weight: 600; margin: .3rem 0 .5rem; }
+.ny-days b { font-size: 2rem; font-variant-numeric: tabular-nums; }
 .scrollbox { position: relative; overflow-y: auto; }
 .scrollbox[style*="max-height"] { border-bottom: 1px solid var(--line); }
 /* macOS hides scrollbars until you scroll, which makes a long list look cut off: draw our own, always visible. */

@@ -551,6 +551,8 @@ function renderNotYet() {
   const sec = document.getElementById("notyet");
   sec.hidden = people.length === 0;
   if (!people.length) return;
+  // Counts up on its own; the intro below says when the list was last checked.
+  document.getElementById("notYetDays").innerHTML = esc(t("notYetDays")).replace("{n}", `<b>${Score.daysSince(state.inc.date)}</b>`);
   document.getElementById("notYetIntro").textContent = t("notYetIntro").replace("{date}", ny.checked);
   document.getElementById("notYetOrder").textContent = t("notYetOrder").replace("{date}", ny.followers_checked || ny.checked);
   sec.querySelector("ul").innerHTML = people.map((p) => `

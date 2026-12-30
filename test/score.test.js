@@ -242,3 +242,10 @@ test("deflecting costs 10, the same for politicians and public figures", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, i).D, 10);
   assert.strictEqual(score({ id: "x", tier: "P" }, i).D, 10);
 });
+
+test("days since the attack follow the New York calendar, across midnight and clock changes", () => {
+  const { daysSince } = require("../assets/score.js");
+  assert.strictEqual(daysSince("2026-11-25", new Date("2026-12-31T04:59:00Z")), 35); // 23:59 on Dec. 30
+  assert.strictEqual(daysSince("2026-11-25", new Date("2026-12-31T05:01:00Z")), 36);
+  assert.strictEqual(daysSince("2026-11-25", new Date("2027-03-15T16:00:00Z")), 110);
+});
