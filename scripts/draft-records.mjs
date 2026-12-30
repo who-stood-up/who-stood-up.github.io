@@ -19,7 +19,7 @@ import fs from "node:fs";
 import crypto from "node:crypto";
 import path from "node:path";
 import { findDuplicate } from "./dedupe.mjs";
-import { draftStatus } from "./status.mjs";
+import { draftStatus, selfDeclaredDuplicate } from "./status.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const args = process.argv.slice(2);
@@ -161,6 +161,7 @@ Find every response to this incident that the article attributes to a specific p
 - "date": the day the person said or did it (YYYY-MM-DD, US Eastern time: a post at 00:30 Eastern on Dec. 9 is Dec. 9 even though it is still Dec. 8 elsewhere), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
 - type A kind: "formal" = an official act within their own powers (charges, an order, a formal request or letter, a bill); "resource" = money, staff or patrols for public safety; "aid" = comfort for the victim's family (visas, a donation, aid funds in the victim's name); "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
 - Return each event once per person, even if the article mentions it several times.
+- If an event is already recorded, leave it out of "items" entirely; never return an item just to say it is a duplicate.
 - If the article has no such responses, return {"items": []}.
 
 CASE TIMELINE (already recorded):
@@ -197,6 +198,7 @@ function validate(item, ids, inc, lead, text) {
   if (t === "A" && !["formal", "organize", "resource", "aid", "outcome"].includes(item.kind)) return "bad action kind";
   if (t === "D" && !["blame", "excuse", "false_claim"].includes(item.kind)) return "bad deduction kind";
   if (!item.summary || !item.summary.en) return "no summary";
+  if (selfDeclaredDuplicate(item)) return "the model says it is already recorded";
   if (item.person_id && !ids.has(item.person_id)) return `unknown person ${item.person_id}`;
   item._quote = quoteOk ? quote : "";
   item._date = inRange(item.date, inc.date, today) ? item.date : lead.published;
