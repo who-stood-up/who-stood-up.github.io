@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.31",
+    version: "0.32",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -28,7 +28,8 @@
     // aid = comfort for the victim's family (visas, donations, aid funds). It shares the resource slot,
     // so only the better of the two counts. For politicians it is worth less than fighting the crime;
     // a public figure has no powers, so their aid counts as a full resource (tier P aid).
-    actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20, aid: 5 }, actionCap: 50,
+    // letter = asking someone else to investigate or act, or offering help, in writing.
+    actionPts: { formal: 15, letter: 5, organize: 15, resource: 15, outcome: 20, aid: 5 }, actionCap: 50,
     // Public figures speak instead of legislating: each extra day with a statement adds, capped.
     sustainedPts: 2, sustainedCap: 10,
     // r = multiplier on words; p = multiplier on showing up (expected of A and B, extra effort for C);

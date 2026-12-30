@@ -5533,7 +5533,7 @@
     "vi": "Gửi thư cho thị trưởng đề nghị hỗ trợ đặc vụ liên bang và Vệ binh Quốc gia"
    },
    "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
-   "kind": "resource",
+   "kind": "letter",
    "review_note": "An offer, not a deployment. Reviewer decides whether it counts as resource. Find the letter itself.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -6972,7 +6972,7 @@
    },
    "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
    "quote": "I strongly urge federal prosecutors to independently examine whether the circumstances of this heinous crime",
-   "kind": "formal",
+   "kind": "letter",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
@@ -10805,7 +10805,7 @@
   {
    "official": "wong",
    "type": "A",
-   "kind": "formal",
+   "kind": "letter",
    "date": "2026-12-22",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -10820,7 +10820,7 @@
     "vi": "Gửi thư cho giám đốc sở giáo dục và ủy viên điều tra đặc biệt, yêu cầu điều tra cách Sở Giáo dục xử lý các vụ bạo lực học đường trước đây của nghi phạm và xem xét lại chính sách kỷ luật"
    },
    "source": "https://www.yahoo.com/news/us/articles/nyc-councilman-demands-doe-discipline-125837267.html",
-   "review_note": "Letter requesting an investigation = formal (§2.3). Dated Dec. 22 per The Epoch Times, as cited in later reports; the NY Post (Dec. 26) says \"this week\"."
+   "review_note": "Letter requesting an investigation = letter (§2.3). Dated Dec. 22 per The Epoch Times, as cited in later reports; the NY Post (Dec. 26) says \"this week\"."
   },
   {
    "official": "joetsai",

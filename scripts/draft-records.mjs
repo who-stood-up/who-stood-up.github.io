@@ -151,7 +151,7 @@ Find every response to this incident that the article attributes to a specific p
 - "funeral": true for a statement made at the victim's funeral or memorial service (a speech there, or remarks to reporters on site). It is shown but not scored; return at most one per person, with the passage that matters most. Attending is a separate type P item.
 - Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
 - type P: set "light" true for a photo-op without contact with the family or community.
-- type A: kind is formal | organize | resource | aid | outcome. A bare promise is not an action.
+- type A: kind is formal | letter | organize | resource | aid | outcome. A bare promise is not an action.
 - "announced_only": for type A, true when the article shows only an announcement and nothing to check yet: forming a task force or working group, asking for bids, a publicity or awareness campaign, a policy framework or initiative with no introduced bill, a pledge of future money, or a program paid from money already budgeted. False only when the article reports something concrete: charges, a signed order, a formal letter that was sent, a scheduled hearing, a named bill or amendment, new money approved, officers or staff deployed, a rally organized, a donation made. If unsure, true. It is shown but not scored.
 - type D: kind is blame | excuse | false_claim. "excuse" = the person never condemns the attack and instead pleads for the attackers, asks sympathy or leniency for them, or explains the attack away; not mourning, not stating the law, not a defense lawyer.
 - A reply or quote-post counts as a statement; grade it together with the post it answers.
@@ -159,7 +159,7 @@ Find every response to this incident that the article attributes to a specific p
 - "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
 - "summary": one neutral sentence describing what they said or did, no adjectives about the person, in all of: ${LANGS.join(", ")}. Keep people’s names in their own spelling (e.g. Trump, Hochul) in every language; do not transliterate them into Chinese, Korean or Japanese script.
 - "date": the day the person said or did it (YYYY-MM-DD, US Eastern time: a post at 00:30 Eastern on Dec. 9 is Dec. 9 even though it is still Dec. 8 elsewhere), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
-- type A kind: "formal" = an official act within their own powers (charges, an order, a formal request or letter, a bill); "resource" = money, staff or patrols for public safety; "aid" = comfort for the victim's family (visas, a donation, aid funds in the victim's name); "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
+- type A kind: "formal" = an official act within their own powers (charges, a signed order, a hearing, a bill or amendment); "letter" = a formal letter asking someone else to investigate or act, or offering help, whatever the letter is about; "resource" = money, staff or patrols for public safety; "aid" = comfort for the victim's family (visas, a donation, aid funds in the victim's name); "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
 - Return each event once per person, even if the article mentions it several times.
 - If an event is already recorded, leave it out of "items" entirely; never return an item just to say it is a duplicate.
 - If the article has no such responses, return {"items": []}.
@@ -195,7 +195,7 @@ function validate(item, ids, inc, lead, text) {
     if (![0, 1, 2, 3, 4].includes(item.condemn) || ![0, 1, 2].includes(item.demand)) return "bad grade";
     if (item.condemn === 0 && item.demand === 0 && !item.funeral) return "statement with no grade";
   }
-  if (t === "A" && !["formal", "organize", "resource", "aid", "outcome"].includes(item.kind)) return "bad action kind";
+  if (t === "A" && !["formal", "letter", "organize", "resource", "aid", "outcome"].includes(item.kind)) return "bad action kind";
   if (t === "D" && !["blame", "excuse", "false_claim"].includes(item.kind)) return "bad deduction kind";
   if (!item.summary || !item.summary.en) return "no summary";
   if (selfDeclaredDuplicate(item)) return "the model says it is already recorded";

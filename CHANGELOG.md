@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.32 (2026-12-30)
+
+- New action kind `letter`, 5 points for everyone: a formal letter asking someone else to investigate or act, or offering help. It used to count as `formal` or `resource` (15).
+- Effect: Malliotakis 42.7 to 32.7, Wong 34.8 to 24.8, Blanche 15.0 to 5.0.
+
 ## v0.31 (2026-12-25)
 
 - §2.3: an announcement with nothing concrete behind it (a task force, a request for bids, a publicity campaign, a policy framework with no bill, a program paid from money already budgeted) is a claim, not scored, for everyone. The daily collector applies the same test.

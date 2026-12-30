@@ -118,6 +118,12 @@ test("action cap and timeliness", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
 });
 
+test("a letter asking others to act is 5 for everyone, and every letter counts for politicians", () => {
+  const letter = (date) => rec({ official: "x", type: "A", kind: "letter", date });
+  for (const tier of ["A", "B", "C", "P"]) assert.strictEqual(score({ id: "x", tier }, inc([], [letter("2026-01-02")])).A, 5);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [letter("2026-01-02"), letter("2026-01-03")])).A, 10);
+});
+
 test("aid to the family: 5 for politicians, full for public figures", () => {
   const aid = rec({ official: "x", type: "A", kind: "aid", date: "2026-01-02" });
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid])).A, 5);

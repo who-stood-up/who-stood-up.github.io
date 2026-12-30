@@ -1,4 +1,4 @@
-# Methodology (v0.31)
+# Methodology (v0.32)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -97,12 +97,14 @@ Showing up is weighted by responsibility. Not showing up is never penalized by i
 
 | Kind | Examples | Points |
 |---|---|---|
-| `formal` | Filing charges, a formal letter requesting an investigation, a hearing, introducing a bill | 15 |
+| `formal` | Filing charges, a signed order, a hearing, introducing or amending a bill | 15 |
+| `letter` | A formal letter asking someone else to investigate or act, or offering help | **5** (everyone) |
 | `organize` | Organizing a rally, campaign, or fundraiser | 15 |
 | `resource` | Deploying patrols or staff, funding public safety | 15 |
 | `aid` | Comfort for the victim's family: visas, a donation, aid funds in the victim's name | **5** (public figures 15) |
 | `outcome` | A verifiable result: hate-crime charges, a bill passed, a measure in place with data, funds delivered | 20 |
 
+A letter asks others to act, so it is worth less than using one's own powers. If the request is carried out, the result is scored separately.
 For politicians every action counts, up to the cap, and the action must be within their own powers. For public figures each kind counts its best two records (§2.8).
 A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting or granting visas, counts as `aid`. It is worth less than acting against the crime: it comforts the family but does nothing for the law or public safety. For public figures `aid` and `resource` share one slot, so together they count at most two records. A public figure has no powers, so a donation is the main thing they can do, and their `aid` counts 15. Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
 Promises without a document to check are recorded as claims and **not scored**. They are rechecked after 30 days.
