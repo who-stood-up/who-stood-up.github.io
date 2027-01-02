@@ -398,7 +398,7 @@
     "ja": "2026年会期は終了。新会期（1-6開会）に再提出が必要",
     "vi": "Kỳ họp 2026 đã kết thúc; phải trình lại trong kỳ họp mới (khai mạc 1-6)"
    },
-   "state": "pending",
+   "state": "lapsed",
    "checked": "2027-01-02",
    "summary": {
     "zh": "在车站、车厢等公共交通场所犯下特定罪行的，按高一级罪名论处；新设“公共交通鲁莽危害罪”（A-I 级重罪）。",
@@ -487,8 +487,7 @@
       "vi": "Bản sửa đổi S9938A"
      }
     }
-   ],
-   "friend": true
+   ]
   },
   {
    "group": "new",
